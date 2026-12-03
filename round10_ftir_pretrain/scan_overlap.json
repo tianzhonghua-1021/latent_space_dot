@@ -1,0 +1,26 @@
+{
+ "broad": {
+  "n_external_spectra": 10157,
+  "n_Bath_individual_spectra": 811,
+  "nearest_full_spectral_cosine_q": [
+   0.8373872075631074,
+   0.9778590148559217,
+   0.991246274863883,
+   0.9949901033716778
+  ],
+  "candidate_pairs_at_both_thresholds": 0,
+  "candidate_external_rows": 0
+ },
+ "large": {
+  "n_external_spectra": 20239,
+  "n_Bath_individual_spectra": 811,
+  "nearest_full_spectral_cosine_q": [
+   0.8930242412947536,
+   0.9754140353099958,
+   0.9930040302549553,
+   0.9975474715015535
+  ],
+  "candidate_pairs_at_both_thresholds": 49,
+  "candidate_external_rows": 33
+ }
+}
