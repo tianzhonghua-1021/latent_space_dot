@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同距离，不同方向 | Fine FTIR 3D</title>
+<style>
+:root{color-scheme:light;--navy:#3c5488;--red:#e64b35;--cyan:#4dbbd5;--green:#00a087;--salmon:#f39b7f;--brown:#7e6148;--ink:#172638;--mute:#55657a;--line:#d6dfeb;--paper:#f5f7fa}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}button{font:inherit}main{max-width:1200px;margin:auto;padding:22px 28px 42px}header{padding:15px 0 20px;border-bottom:1px solid var(--line)}.over{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--navy)}h1{font-size:clamp(28px,5vw,50px);line-height:1.1;letter-spacing:-.035em;margin:12px 0;font-weight:780}h2{margin:0;font-size:18px}p{margin:7px 0;color:var(--mute)}.tiny{font-size:12px}.layout{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(0,1fr);gap:18px;margin-top:16px}.card{border:1px solid var(--line);border-radius:22px;background:#fff;overflow:hidden}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;background:var(--accent)}.tabs{display:flex;gap:7px;margin-top:17px;flex-wrap:wrap}.tabs button,.tools button{cursor:pointer; border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);padding:6px 12px;font-size:13px}.tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}.tools button[aria-pressed=true]{border-color:#a0b2cb;background:#eaf1fa}.tools{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 14px}.stage{display:block;width:100%;height:auto;max-height:560px;background:radial-gradient(ellipse at 54% 41%,#fff 15%,#edf3f9 94%);touch-action:none;cursor:grab}.stage:active{cursor:grabbing}.stage:focus-visible,button:focus-visible{outline:3px solid #2f6889;outline-offset:-3px}.compare{padding:18px}.metricRow{display:flex;justify-content:space-between;gap:10px;align-items:baseline;border-bottom:1px solid var(--line);padding:9px 0}.result{border-radius:13px;padding:9px 12px;background:#eef4fb;color:var(--navy);font-weight:700;margin:14px 0}.legs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.leg{border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:8px 10px;font-size:13px}.leg b{font-size:17px}.leg .val{font-variant-numeric:tabular-nums}.sidecap{font-weight:750;font-size:11px;letter-spacing:.06em;color:#506279;text-transform:uppercase}.barline{display:grid;grid-template-columns:32px 1fr 46px;align-items:center;gap:7px;margin:5px 0;font-size:13px;font-variant-numeric:tabular-nums}.barbg{height:12px;border-radius:4px;background:#edf1f6;overflow:hidden}.bar{height:100%;background:var(--accent);border-radius:4px}.tag{border:1px solid var(--line);border-radius:20px;padding:2px 9px;font-size:11px;color:var(--navy);white-space:nowrap}.stats{margin-top:14px;padding:14px 17px 16px}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}.sbox{padding:10px 12px;background:#f3f7fc;border-radius:12px}.num{font-size:24px;font-weight:780;color:var(--navy);letter-spacing:-.03em}.sbox small{color:var(--mute);display:block}.note{margin-top:11px}details{padding:12px 0}summary{cursor:pointer;color:var(--navy);font-weight:700}a{color:var(--navy)}footer{margin-top:14px;border-top:1px solid var(--line);font-size:13px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:760px){main{padding:12px}.layout{grid-template-columns:1fr;gap:12px}.panel-head{padding:10px 11px 0}.compare{padding:13px}.stat-grid{gap:7px}.num{font-size:20px}}@media(prefers-reduced-motion:no-preference){.bar{transition:width .22s ease}}
+</style></head>
+<body><main><header><div class="over">BATH · FINE FTIR · PROPERTY-ORIENTED COORDINATES</div><h1>距离相近，方向不同</h1><p>在两个几乎等长的潜空间位移里，哪一个对应更大的实测 CO₂ 渗透率变化？</p></header>
+<nav class="tabs" id="tabs" aria-label="切换真实案例"></nav>
+<div class="layout">
+<section class="card" aria-labelledby="plotHeading"><div class="panel-head"><h2 id="plotHeading">三维证据图</h2><span class="tag" id="fold"></span></div>
+<p class="tiny" style="padding:0 16px">拖动旋转 · 滚轮缩放 · 或用方向键 / +−</p>
+<svg class="stage" id="plot" viewBox="0 0 680 458" tabindex="0" role="img" aria-label="交互式三维图，显示同一锚点与两条连线" aria-describedby="sceneDesc"></svg>
+<span class="sr" id="sceneDesc"></span>
+<div class="tools">
+<button id="home">默认视角</button><button id="side">侧视性质轴</button><button id="end">沿轴看</button>
+<button id="shell" aria-pressed="true">等距球面</button><button id="projections" aria-pressed="true">垂直投影</button>
+</div></section>
+<aside class="card compare" aria-labelledby="outcomeHeading"><div class="sidecap">HELD-OUT MATCH</div><h2 id="outcomeHeading">看这一个案例</h2><div class="result" id="result" aria-live="polite"></div>
+<div class="metricRow"><span>两条连线的相对长度差</span><strong id="dDiff"></strong></div>
+<div class="legs" style="margin-top:13px">
+<div class="leg" style="--accent:var(--red)"><b>AB</b> · 更贴近性质轴<div class="val" id="B"></div></div>
+<div class="leg" style="--accent:var(--navy)"><b>AC</b> · 更偏横向<div class="val" id="C"></div></div>
+</div>
+<p class="sidecap" style="margin:15px 0 5px">实测 |Δlog₁₀ P|</p>
+<div class="barline"><span>AB</span><div class="barbg"><div class="bar" id="barB" style="--accent:var(--red)"></div></div><b id="valB"></b></div>
+<div class="barline"><span>AC</span><div class="barbg"><div class="bar" id="barC" style="--accent:var(--navy)"></div></div><b id="valC"></b></div>
+<p class="tiny" id="caseNote"></p></aside>
+</div>
+<section class="card stats"><h2>别只看这三个例子</h2><p class="tiny" id="n"></p><div class="stat-grid" id="stats"></div>
+<p class="tiny note">“胜率”指在等距匹配中，更贴近性质轴的一对具有更大的实测性质差。三维是在投影后重新匹配，不是高维的同一组配对；两套划分使用相同材料，不是外部验证。</p></section>
+<footer><details><summary>图怎么读 · 数据与方法</summary>
+<p>球面以 A 为中心，半径是 AB 和 AC 的平均长度；它只是等距离的几何参考，不是材料分布或渗透率响应面。虚线把 B、C 垂直投影到性质轴。沿性质轴移动得远不等于实验性质一定变得多，反例专门展示这一点。</p>
+<p>第一轴是训练折 Fine FTIR Ridge1；另外两轴是与 Ridge1 正交的两个训练折 PCA 方向。保留原三维欧氏距离，统一除以同折训练材料的跨组距离中位数；每个案例只平移到 A，不独立拉伸坐标轴。夹角取正负轴中较小的那个。括注的案例数是匹配记录数，不是独立样本数。</p>
+<p>案例来自严格划分 A 的不同测试化学簇。正例与反例选自长度差 ≤3%、夹角相差 ≥18° 的真实匹配，各取接近各自组中位效应的例子；「最近等距」在余下合格案例中只按长度差选择，不看性质差。A/B/C 为匿名点，不导出其他样本或完整潜空间。</p>
+<p><a href="https://github.com/tianzhonghua-1021/latent_space_dot/blob/1ec5114f7601b4dd634bcf244269179ab1e0c784/round17_angle_matched/README.zh.md">查看完整测试与统计方法</a></p>
+</details></footer></main>
+<script>
+"use strict";
+const data=/*__DATA__*/;
+const el=id=>document.getElementById(id);
+const S=el('plot'),rootNS='http://www.w3.org/2000/svg';
+const red='#e64b35',navy='#3c5488',green='#008478',gray='#667d98';
+const state={idx:0,yaw:-.60,pitch:.32,zoom:1,shell:true,proj:true};
+const range=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+const add=(a,b)=>a.map((q,i)=>q+b[i]), mul=(a,b)=>a.map(q=>q*b);
+const norm=v=>Math.hypot(...v);
+const pct=(v,n=1)=>(100*v).toFixed(n)+'%';
+const tinyPct=v=>pct(v,v<.0001?4:2);
+const signed=(v,n=2)=>(v>=0?'+':'−')+Math.abs(v).toFixed(n);
+function svg(t,a,text){const x=document.createElementNS(rootNS,t);for(const [k,v] of Object.entries(a))x.setAttribute(k,String(v));if(text!==undefined)x.textContent=text;return x}
+function draw(){
+ const case0=data.cases[state.idx];const R=(case0.distances[0]+case0.distances[1])/2;
+ const factor=151*state.zoom/R;
+ const cy=Math.cos(state.yaw),sy=Math.sin(state.yaw),cp=Math.cos(state.pitch),sp=Math.sin(state.pitch);
+ function project([x,y,z]){const a=x*cy+y*sy,b=-x*sy+y*cy;return [340+factor*a,229-factor*(z*cp-b*sp),b*cp+z*sp]}
+ function piece(parent,a,b,opt){const [x1,y1]=project(a),[x2,y2]=project(b);parent.append(svg('line',{x1,y1,x2,y2,...opt}))}
+ function curve(parent,vertices,opt){const d=vertices.map((p,i)=>{const [x,y]=project(p);return(i===0?'M':'L')+x.toFixed(2)+','+y.toFixed(2)}).join(' ');parent.append(svg('path',{d,fill:'none',...opt}))}
+ S.replaceChildren();
+ const defs=svg('defs',{});const grad=svg('radialGradient',{id:'sphereFill',cx:'35%',cy:'24%',r:'76%'});
+ for(const [offset,color,p] of [['0%','#c9f7ee',.24],['73%','#5bacb4',.07],['100%','#00978d',.14]])grad.append(svg('stop',{offset,'stop-color':color,'stop-opacity':p}));
+ defs.append(grad);
+ const arrow=svg('marker',{id:'arrow',markerWidth:9,markerHeight:7,refX:7,refY:3.5,orient:'auto',markerUnits:'userSpaceOnUse'});arrow.append(svg('path',{d:'M0 0L8 3.5L0 7Z',fill:green}));defs.append(arrow);S.append(defs);
+ const grid=svg('g',{id:'grid'});S.append(grid);
+ for(let i=-4;i<=4;i++){const a=i*R*.28;piece(grid,[-1.12*R,a,0],[1.12*R,a,0],{stroke:'#c6d4e2','stroke-width':0.9,'stroke-opacity':.75});piece(grid,[a,-1.12*R,0],[a,1.12*R,0],{stroke:'#c6d4e2','stroke-width':0.9,'stroke-opacity':.75})}
+ const sh=svg('g',{id:'equal-sphere'});if(state.shell){
+  sh.append(svg('circle',{cx:340,cy:229,r:(R*factor).toFixed(2),fill:'url(#sphereFill)',stroke:green,'stroke-opacity':.45,'stroke-width':1.35}));
+  for(const axis of [0,1,2]){let vv=range(121,i=>{const n=i*Math.PI/60,A=R*Math.cos(n),B=R*Math.sin(n);return axis===0?[0,A,B]:axis===1?[A,0,B]:[A,B,0]});curve(sh,vv,{stroke:green,'stroke-opacity':.23,'stroke-dasharray':'4 4','stroke-width':1})}
+  S.append(sh)
+ }
+ const axes=svg('g',{id:'axes'});S.append(axes);
+ for(const [end,name] of [[[0,R*1.27,0],'残余 PC1'],[[0,0,R*1.27],'残余 PC2']]){
+   piece(axes,mul(end,-.89),end,{stroke:gray,'stroke-width':1.2,'stroke-dasharray':'4 4'});
+   const [x,y,d]=project(end);if(norm([x-340,y-229])>27) axes.append(svg('text',{x:x+(x>340?7:-7),y:y-7,'text-anchor':x>340?'start':'end',fill:gray,'font-size':11},name));
+ }
+ piece(axes,[-1.44*R,0,0],[1.44*R,0,0],{stroke:green,'stroke-width':2.5,'marker-end':'url(#arrow)'});
+ let [lx,ly]=project([1.44*R,0,0]);if(norm([lx-340,ly-229])>35)axes.append(svg('text',{x:lx+(lx>340?8:-8),y:ly+16,fill:green,stroke:'#f7fafa','stroke-width':3,'paint-order':'stroke','text-anchor':lx>340?'start':'end','font-weight':700,'font-size':12},'CO₂ 性质轴（Ridge1）'));
+ const marks=svg('g',{id:'marks'}); S.append(marks);
+ const seq=case0.vectors.map((v,i)=>[v,i]).sort((a,b)=>project(a[0])[2]-project(b[0])[2]);
+ for(const [v,i] of seq){
+   const color=i===0?red:navy;
+   if(state.proj){
+    piece(marks,[v[0],0,0],v,{stroke:color,'stroke-width':1.45,'stroke-dasharray':'5 4','stroke-opacity':.70});
+    const [a,b]=project([v[0],0,0]); marks.append(svg('circle',{cx:a,cy:b,r:3.5,fill:'#fff',stroke:color,'stroke-width':1.5}));
+   }
+   piece(marks,[0,0,0],v,{id:i===0?'edgeB':'edgeC',stroke:color,'stroke-width':3.4});
+   let a=Math.sign(v[0])||1;const r=(i===0?.28:.40)*R, theta=case0.angles[i]*Math.PI/180, [_,j,k]=v;
+   if(Math.hypot(j,k)>1e-9){
+    const f=Math.hypot(j,k);const arc=range(28,n=>{const t=theta*n/27;return[r*a*Math.cos(t),r*j/f*Math.sin(t),r*k/f*Math.sin(t)]});
+    curve(marks,arc,{stroke:color,'stroke-width':1.9});
+   }
+   const [x,y]=project(v);const dot=svg('circle',{cx:x,cy:y,r:8,fill:color,stroke:'#fff','stroke-width':2});
+   dot.append(svg('title',{},i===0?'B：更贴近性质轴':'C：更偏横向'));marks.append(dot);
+   marks.append(svg('text',{x:x+(x>340?13:-13),y:y-12,fill:color,'text-anchor':x>340?'start':'end',
+      stroke:'#fff','stroke-width':4,'paint-order':'stroke','font-size':16,'font-weight':800},i===0?'B':'C'))
+ }
+ marks.append(svg('circle',{cx:340,cy:229,r:6.2,fill:'#172638',stroke:'#fff','stroke-width':1.5}));
+ marks.append(svg('text',{x:329,y:247,fill:'#172638','text-anchor':'end','font-size':15,'font-weight':800,stroke:'#fff','stroke-width':4,'paint-order':'stroke'},'A'));
+}
+function show(idx){
+ state.idx=idx;
+ const c=data.cases[idx];
+ document.querySelectorAll('#tabs button').forEach((b,i)=>b.setAttribute('aria-pressed',i===idx));
+ el('fold').textContent='严格划分 A · seed '+c.seed+' / fold '+c.fold;
+ const pos=c.advantage>0;
+ el('result').textContent=pos?'这个案例支持假设：AB 实测差更大':'这是反例：AC 实测差更大';
+ el('dDiff').textContent=tinyPct(c.mismatch);
+ for(let i=0;i<2;i++){
+   const k=i===0?'B':'C';
+   el(k).textContent='长度 '+c.distances[i].toFixed(3)+' · 夹角 '+c.angles[i].toFixed(1)+'°';
+   el('val'+k).textContent=c.gaps[i].toFixed(2);
+   el('bar'+k).style.width=(100*c.gaps[i]/Math.max(3,...data.cases.flatMap(q=>q.gaps)))+'%';
+ }
+ el('caseNote').textContent='AB 的实测差减去 AC 的实测差：'+signed(c.advantage,2)+' log₁₀ Barrer。';
+ el('sceneDesc').textContent='将 A 置于原点。AB 夹角 '+c.angles[0].toFixed(1)+' 度；AC '+c.angles[1].toFixed(1)+' 度。两条连线的相对长度差 '+tinyPct(c.mismatch)+'。';
+ draw();
+}
+for(let i=0;i<data.cases.length;i++){
+ const b=document.createElement('button');b.textContent=data.cases[i].mode;b.addEventListener('click',()=>show(i));el('tabs').append(b);
+}
+el('n').textContent=data.n+' 个聚合物 Item · '+data.groups+' 个化学簇 · 测试材料从未用于拟合自身所在折的性质轴';
+for(const [key,label] of [['Fine aligned 3D','性质对齐三维'],['FTIR fine_full','原高维 Fine FTIR']]){
+ const v=data.scores.map(s=>s[key]);
+ const node=document.createElement('div');node.className='sbox';
+ const b=document.createElement('strong');b.textContent=label;
+ const t=document.createElement('div');t.className='num';t.textContent=v.map(q=>pct(q.hit)).join(' / ')+' 胜率';
+ const z=document.createElement('small');z.textContent='两套严格划分，差幅增量 '+v.map(q=>signed(q.delta)).join(' / ')+' log₁₀ Barrer';
+ node.append(b,t,z);el('stats').append(node)
+}
+function orient(y,p,z=1){state.yaw=y;state.pitch=p;state.zoom=z;draw()}
+el('home').onclick=()=>orient(-.60,.32);
+el('side').onclick=()=>orient(0,0);
+el('end').onclick=()=>orient(Math.PI/2,0);
+for(const [id,st] of [['shell','shell'],['projections','proj']]) el(id).onclick=()=>{state[st]=!state[st];el(id).setAttribute('aria-pressed',state[st]);draw()};
+let origin=null;
+S.addEventListener('pointerdown', e=>{if(origin)return;S.setPointerCapture(e.pointerId);origin=[e.clientX,e.clientY,e.pointerId]});
+S.addEventListener('pointermove',e=>{if(!origin||origin[2]!==e.pointerId)return;state.yaw+=(e.clientX-origin[0])*.008;state.pitch=Math.max(-1.53,Math.min(1.53,state.pitch+(e.clientY-origin[1])*.008));origin=[e.clientX,e.clientY,e.pointerId];draw()});
+for(const event of ['pointerup','pointercancel','lostpointercapture'])S.addEventListener(event,()=>{origin=null});
+function zoom(q){state.zoom=Math.min(1.42,Math.max(.57,state.zoom*q));draw()}
+S.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0017))},{passive:false});
+S.addEventListener('keydown',e=>{const d=.11;
+ if(e.key==='ArrowLeft')state.yaw-=d;else if(e.key==='ArrowRight')state.yaw+=d;
+ else if(e.key==='ArrowUp')state.pitch=Math.min(1.53,state.pitch+d);else if(e.key==='ArrowDown')state.pitch=Math.max(-1.53,state.pitch-d);
+ else if(['+','='].includes(e.key)){e.preventDefault();zoom(1.09);return}
+ else if(e.key==='-'){e.preventDefault();zoom(.92);return}
+ else return;e.preventDefault();draw()
+});
+show(0);
+</script></body></html>
