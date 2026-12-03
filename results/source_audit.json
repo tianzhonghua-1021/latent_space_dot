@@ -1,0 +1,84 @@
+{
+ "raw_hash_matches": {
+  "Dataset.csv": "matches_after_CRLF_normalization",
+  "graphs.csv": "matches_after_CRLF_normalization"
+ },
+ "verified_original_FTIR_files": 860,
+ "raw_target_matches_all_items": true,
+ "n_exact_cross_group_rows_by_modality": {
+  "full": 0,
+  "rdkit": 14,
+  "polymer": 0,
+  "chain": 0
+ },
+ "n_cross_group_FTIR_pearson_gt_0p98": 8,
+ "proxy_groups_with_distinct_source_names": 7,
+ "spectra_count_target_spearman": -0.2009015875794603,
+ "spectrum_count_used_as_feature": false,
+ "min_target_polymer_public_source_name": "Poly(vinyl alcohol), PVOH, PVA",
+ "n_family_by_source_label": {
+  "Other": 41,
+  "Polyolefin": 13,
+  "Acrylic": 38,
+  "Polyacetal": 1,
+  "Fluoropolymer": 3,
+  "Polystyrene": 12,
+  "Polysulfone": 2,
+  "Polyvinyl": 1,
+  "Polyamide": 6,
+  "Phenolic": 1,
+  "Polyester": 6
+ },
+ "named_family_holdout": {
+  "Polyolefin": {
+   "n_test_items": 13,
+   "n_test_groups": 13,
+   "n_train_items": 110,
+   "n_extra_rows_embargoed": 1,
+   "mae": 0.783569254558371,
+   "r2_within_family_descriptive": -0.301127993069527,
+   "model": "fullC_chain35_0.1",
+   "alpha": 0.025
+  },
+  "Acrylic": {
+   "n_test_items": 38,
+   "n_test_groups": 37,
+   "n_train_items": 85,
+   "n_extra_rows_embargoed": 1,
+   "mae": 0.6432239958915253,
+   "r2_within_family_descriptive": 0.09423630309111464,
+   "model": "fullR_chain35_0.35",
+   "alpha": 0.002
+  },
+  "Polystyrene": {
+   "n_test_items": 12,
+   "n_test_groups": 9,
+   "n_train_items": 112,
+   "n_extra_rows_embargoed": 0,
+   "mae": 0.5665406069408672,
+   "r2_within_family_descriptive": 0.03334228371367998,
+   "model": "fullC_fineR",
+   "alpha": 0.002
+  },
+  "Polyamide": {
+   "n_test_items": 6,
+   "n_test_groups": 6,
+   "n_train_items": 118,
+   "n_extra_rows_embargoed": 0,
+   "mae": 0.31839999973757943,
+   "r2_within_family_descriptive": -0.1691988283729584,
+   "model": "fullC_chain35_0.1",
+   "alpha": 0.08
+  },
+  "Polyester": {
+   "n_test_items": 6,
+   "n_test_groups": 6,
+   "n_train_items": 118,
+   "n_extra_rows_embargoed": 0,
+   "mae": 0.434713151193956,
+   "r2_within_family_descriptive": -0.2852868399230619,
+   "model": "fullW_fineL",
+   "alpha": 0.002
+  }
+ }
+}

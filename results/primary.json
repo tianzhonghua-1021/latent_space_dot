@@ -1,0 +1,2113 @@
+{
+ "mode": "primary",
+ "summary": {
+  "metrics": {
+   "null": {
+    "mean_R2": -0.01663220508668619,
+    "R2_by_seed": [
+     -0.0539731141610611,
+     -0.00417373583191516,
+     -0.017574450857371193,
+     -0.0062142330569190385,
+     -0.0012254915261644683
+    ],
+    "R2_conditional_CI90": [
+     -0.05379775159593692,
+     -0.012612564318375995
+    ],
+    "MAE": 0.8568150774855942,
+    "mean_Spearman": -0.16762879491377736
+   },
+   "single": {
+    "mean_R2": 0.31809061825401563,
+    "R2_by_seed": [
+     0.37861700641130613,
+     0.3344790538022382,
+     0.3110893734461053,
+     0.31203526572792584,
+     0.2542323918825027
+    ],
+    "R2_conditional_CI90": [
+     0.21028748518139057,
+     0.4007959860832984
+    ],
+    "MAE": 0.6532323789804729,
+    "mean_Spearman": 0.642168015770549
+   },
+   "anchor": {
+    "mean_R2": 0.44895549525756023,
+    "R2_by_seed": [
+     0.42839197013285857,
+     0.4893032526820569,
+     0.3733041108457613,
+     0.49218057745073085,
+     0.46159756517639394
+    ],
+    "R2_conditional_CI90": [
+     0.29007989791059,
+     0.5490640933207691
+    ],
+    "MAE": 0.6038843181881696,
+    "mean_Spearman": 0.7018637298646432
+   },
+   "fusion": {
+    "mean_R2": 0.470117257918114,
+    "R2_by_seed": [
+     0.38687391145464844,
+     0.5108601972149824,
+     0.4545884774491864,
+     0.5756907312520041,
+     0.42257297221974854
+    ],
+    "R2_conditional_CI90": [
+     0.35507439507291816,
+     0.5468225644241979
+    ],
+    "MAE": 0.5960650351574333,
+    "mean_Spearman": 0.7298226313336821
+   },
+   "axis_fine": {
+    "mean_R2": 0.43482620290597057,
+    "R2_by_seed": [
+     0.4505348675528671,
+     0.44769452105253515,
+     0.42821784454656164,
+     0.4712699945427441,
+     0.3764137868351447
+    ],
+    "R2_conditional_CI90": [
+     0.3371801517489301,
+     0.525285356799374
+    ],
+    "MAE": 0.5778812737249859,
+    "mean_Spearman": 0.7300674983336698
+   },
+   "axis_rdkit": {
+    "mean_R2": 0.4074547156683682,
+    "R2_by_seed": [
+     0.3909184055604925,
+     0.4598529958977914,
+     0.343661968331995,
+     0.4323306618847157,
+     0.41050954666684614
+    ],
+    "R2_conditional_CI90": [
+     0.2596133772123493,
+     0.506574927285551
+    ],
+    "MAE": 0.6207596005160222,
+    "mean_Spearman": 0.6935432876902521
+   },
+   "axis_polymer": {
+    "mean_R2": 0.3596574414592572,
+    "R2_by_seed": [
+     0.33001587235850416,
+     0.3740770893185752,
+     0.3292502579850429,
+     0.4289494417184263,
+     0.33599454591573763
+    ],
+    "R2_conditional_CI90": [
+     0.1711319453369396,
+     0.47393376958161465
+    ],
+    "MAE": 0.6592438449184728,
+    "mean_Spearman": 0.647039959949647
+   },
+   "axis_chain": {
+    "mean_R2": 0.15755010263223787,
+    "R2_by_seed": [
+     0.11387830168638768,
+     0.18371502512793514,
+     0.18705193332994885,
+     0.18608128440730576,
+     0.11702396860961195
+    ],
+    "R2_conditional_CI90": [
+     -0.08481997261746048,
+     0.30727651522340665
+    ],
+    "MAE": 0.747948274624946,
+    "mean_Spearman": 0.5893426222841521
+   },
+   "omit_1120": {
+    "mean_R2": 0.346713397450929,
+    "R2_by_seed": [
+     0.28976576509020235,
+     0.40203889076448385,
+     0.2852851153661159,
+     0.4047327312051642,
+     0.3517444848286788
+    ],
+    "R2_conditional_CI90": [
+     0.18519900871612593,
+     0.4534483395906438
+    ],
+    "MAE": 0.6449182508858828,
+    "mean_Spearman": 0.6462140846180688
+   },
+   "omit_1740": {
+    "mean_R2": 0.4134606819101199,
+    "R2_by_seed": [
+     0.3959686386039566,
+     0.4615976293541596,
+     0.3628099857884214,
+     0.4239438235713071,
+     0.4229833322327551
+    ],
+    "R2_conditional_CI90": [
+     0.2561062633490066,
+     0.5128933971588602
+    ],
+    "MAE": 0.6225553558054353,
+    "mean_Spearman": 0.6825400096445299
+   },
+   "omit_3200": {
+    "mean_R2": 0.3511309076579913,
+    "R2_by_seed": [
+     0.30669289034510594,
+     0.35517044148349053,
+     0.2930801661354777,
+     0.41766237853820865,
+     0.3830486617876738
+    ],
+    "R2_conditional_CI90": [
+     0.21305862225986202,
+     0.44260761124775616
+    ],
+    "MAE": 0.6532077216351293,
+    "mean_Spearman": 0.6585493384272205
+   },
+   "restore_1120": {
+    "mean_R2": 0.40243642532656515,
+    "R2_by_seed": [
+     0.35953317189022327,
+     0.45074001581065226,
+     0.3306084279028505,
+     0.44282171818568716,
+     0.4284787928434123
+    ],
+    "R2_conditional_CI90": [
+     0.2249646338636599,
+     0.5139071284555841
+    ],
+    "MAE": 0.6289312980291865,
+    "mean_Spearman": 0.6757063948582392
+   },
+   "restore_1740": {
+    "mean_R2": 0.4611275311633333,
+    "R2_by_seed": [
+     0.4330038943436497,
+     0.5071609791845418,
+     0.38650067033944924,
+     0.49058301399116044,
+     0.4883890979578652
+    ],
+    "R2_conditional_CI90": [
+     0.3080580204491532,
+     0.5663752480033702
+    ],
+    "MAE": 0.5847994255396579,
+    "mean_Spearman": 0.7023647944713021
+   },
+   "restore_3200": {
+    "mean_R2": 0.4545522829173073,
+    "R2_by_seed": [
+     0.4210234234225434,
+     0.4876394984114558,
+     0.39010921458121406,
+     0.503871022095542,
+     0.4701182560757815
+    ],
+    "R2_conditional_CI90": [
+     0.2958098649016952,
+     0.5517583066277773
+    ],
+    "MAE": 0.6081083175557674,
+    "mean_Spearman": 0.6941073001118178
+   }
+  },
+  "contrasts": {
+   "fusion_minus_anchor": {
+    "delta_R2": 0.02116176266055375,
+    "CI90": [
+     -0.026411147290256076,
+     0.08712150080203522
+    ],
+    "one_sided_90_lower": -0.017715207692686384,
+    "simultaneous_90_lower_directions": null
+   },
+   "fusion_minus_single": {
+    "delta_R2": 0.15202663966409835,
+    "CI90": [
+     0.07783224312933672,
+     0.21667511794136549
+    ],
+    "one_sided_90_lower": 0.09564531897766168,
+    "simultaneous_90_lower_directions": null
+   },
+   "axis_fine_minus_anchor": {
+    "delta_R2": -0.014129292351589662,
+    "CI90": [
+     -0.111816654538672,
+     0.12845975875637
+    ],
+    "one_sided_90_lower": -0.09477887432806632,
+    "simultaneous_90_lower_directions": -0.14137929178033068
+   },
+   "axis_rdkit_minus_anchor": {
+    "delta_R2": -0.041500779589192016,
+    "CI90": [
+     -0.06416739134948671,
+     -0.010763476629515607
+    ],
+    "one_sided_90_lower": -0.05966125153739703,
+    "simultaneous_90_lower_directions": -0.16875077901793303
+   },
+   "axis_polymer_minus_anchor": {
+    "delta_R2": -0.08929805379830302,
+    "CI90": [
+     -0.17696024391914134,
+     -0.018733588137765638
+    ],
+    "one_sided_90_lower": -0.1540267279491693,
+    "simultaneous_90_lower_directions": -0.21654805322704404
+   },
+   "axis_chain_minus_anchor": {
+    "delta_R2": -0.2914053926253224,
+    "CI90": [
+     -0.4490389022854231,
+     -0.1775202749400097
+    ],
+    "one_sided_90_lower": -0.4073872817413799,
+    "simultaneous_90_lower_directions": -0.41865539205406344
+   },
+   "axis_restore_1120": {
+    "delta_R2": 0.055723027875636155,
+    "CI90": [
+     -0.008890858146559072,
+     0.09781612431166867
+    ],
+    "one_sided_90_lower": 0.007846744508495042,
+    "simultaneous_90_lower_directions": -0.07152697155310486
+   },
+   "axis_restore_1740": {
+    "delta_R2": 0.047666849253213406,
+    "CI90": [
+     -0.01807277644524216,
+     0.13589647406784924
+    ],
+    "one_sided_90_lower": -0.004184663425222055,
+    "simultaneous_90_lower_directions": -0.07958315017552761
+   },
+   "axis_restore_3200": {
+    "delta_R2": 0.103421375259316,
+    "CI90": [
+     0.04950535136081115,
+     0.14683564424612783
+    ],
+    "one_sided_90_lower": 0.060055465240616994,
+    "simultaneous_90_lower_directions": -0.023828624169425022
+   }
+  }
+ },
+ "fold_counts": {
+  "40": [
+   24,
+   25,
+   25,
+   25,
+   25
+  ],
+  "42": [
+   25,
+   25,
+   25,
+   25,
+   24
+  ],
+  "123": [
+   25,
+   25,
+   24,
+   25,
+   25
+  ],
+  "2025": [
+   25,
+   25,
+   25,
+   24,
+   25
+  ],
+  "2026": [
+   24,
+   25,
+   25,
+   25,
+   25
+  ]
+ },
+ "selection": {
+  "40": [
+   {
+    "fold": 0,
+    "selected": {
+     "single": {
+      "model": "single_fineS",
+      "alpha": 0.08,
+      "inner_rmse": 0.9931066018909425
+     },
+     "fusion": {
+      "model": "fullW_fineL",
+      "alpha": 0.002,
+      "inner_rmse": 0.8924287320936395
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.008,
+      "inner_rmse": 0.9596815750267985
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 0.002,
+      "inner_rmse": 0.9197178288890369
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.002,
+      "inner_rmse": 0.9879859169628838
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.008,
+      "inner_rmse": 0.9461741490014709
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.008,
+      "inner_rmse": 1.0181492161508225
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.002,
+      "inner_rmse": 1.0440232441217914
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.008,
+      "inner_rmse": 0.9591621343714591
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.002,
+      "inner_rmse": 1.0077236081393282
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.008,
+      "inner_rmse": 0.9676948614599358
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.008,
+      "inner_rmse": 0.9904953429368276
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.9618337210329659
+     }
+    }
+   },
+   {
+    "fold": 1,
+    "selected": {
+     "single": {
+      "model": "single_rdkitS",
+      "alpha": 0.08,
+      "inner_rmse": 0.8356712221048171
+     },
+     "fusion": {
+      "model": "fullN_chain35_1",
+      "alpha": 0.08,
+      "inner_rmse": 0.7883428895621158
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.025,
+      "inner_rmse": 0.8102517055707987
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.8921396290091158
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.025,
+      "inner_rmse": 0.7963341014566969
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.008,
+      "inner_rmse": 0.8586355120253361
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.008,
+      "inner_rmse": 0.8899452338267341
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.08,
+      "inner_rmse": 0.8878233479774928
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.8235486358349586
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.8417665113404447
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.025,
+      "inner_rmse": 0.8299996472422597
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.025,
+      "inner_rmse": 0.8152438406903809
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.8198171898693264
+     }
+    }
+   },
+   {
+    "fold": 2,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 0.7228617287651383
+     },
+     "fusion": {
+      "model": "fullD_chain35_0.35",
+      "alpha": 0.008,
+      "inner_rmse": 0.6777262332182895
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.002,
+      "inner_rmse": 0.7877710936760581
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.7268442618633226
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.002,
+      "inner_rmse": 0.778060797828725
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 0.825468337670642
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 0.9447864464112808
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.08,
+      "inner_rmse": 0.8088632548396
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.7904673016712364
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.8403224474911453
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.002,
+      "inner_rmse": 0.7741500473929465
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.008,
+      "inner_rmse": 0.7839475975358992
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.7836122288694082
+     }
+    }
+   },
+   {
+    "fold": 3,
+    "selected": {
+     "single": {
+      "model": "single_fullC",
+      "alpha": 0.25,
+      "inner_rmse": 0.9516802650945122
+     },
+     "fusion": {
+      "model": "spectral_plus_structure",
+      "alpha": 0.002,
+      "inner_rmse": 0.9133791381683649
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.002,
+      "inner_rmse": 0.9427574089551771
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.9787938624850906
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.002,
+      "inner_rmse": 0.9731990802032163
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 1.0218321080702844
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.1154229230571422
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.002,
+      "inner_rmse": 1.0132333088025107
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.9963355689865601
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.9564146867976488
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.002,
+      "inner_rmse": 0.9151364191595811
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.9539006447122937
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.9237917916989374
+     }
+    }
+   },
+   {
+    "fold": 4,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.25,
+      "inner_rmse": 0.9516896665381682
+     },
+     "fusion": {
+      "model": "fullC_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 0.9242349135852235
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.8,
+      "inner_rmse": 1.0576298566607194
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.968218171143159
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.25,
+      "inner_rmse": 1.094932373687209
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 2.5,
+      "inner_rmse": 1.1272417287781904
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.083895029390891
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.8,
+      "inner_rmse": 1.071773273473449
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.8,
+      "inner_rmse": 1.0704152955459818
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.8,
+      "inner_rmse": 1.107528362670846
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.25,
+      "inner_rmse": 1.079024389820375
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.8,
+      "inner_rmse": 1.014467872078797
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.8,
+      "inner_rmse": 1.0700276917096374
+     }
+    }
+   }
+  ],
+  "42": [
+   {
+    "fold": 0,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 1.0280917795836917
+     },
+     "fusion": {
+      "model": "fullR_chainG_1",
+      "alpha": 0.25,
+      "inner_rmse": 0.9967218752586484
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.08,
+      "inner_rmse": 1.0877544782787756
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 1.0583392036364592
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.08,
+      "inner_rmse": 1.0979399661170957
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.025,
+      "inner_rmse": 1.1697532999348963
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.2118148809121847
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 2.5,
+      "inner_rmse": 1.1200498079950751
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.25,
+      "inner_rmse": 1.1161048239568434
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 2.5,
+      "inner_rmse": 1.1483839035959762
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.25,
+      "inner_rmse": 1.1199478303236179
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.08,
+      "inner_rmse": 1.069320631369303
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.25,
+      "inner_rmse": 1.1036785157921918
+     }
+    }
+   },
+   {
+    "fold": 1,
+    "selected": {
+     "single": {
+      "model": "single_fullW",
+      "alpha": 0.08,
+      "inner_rmse": 0.9827178913783663
+     },
+     "fusion": {
+      "model": "fullC_fineL",
+      "alpha": 0.002,
+      "inner_rmse": 0.8771300064889997
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.08,
+      "inner_rmse": 0.8971586011634602
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 1.0108221709405447
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.025,
+      "inner_rmse": 0.9370774271020796
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 1.0326960448015516
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.1394946619099948
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.9754159674659478
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.928847808401469
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.9739144048487924
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.08,
+      "inner_rmse": 0.9354828449913014
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.8850951091040876
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.9050808829138749
+     }
+    }
+   },
+   {
+    "fold": 2,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.25,
+      "inner_rmse": 0.9859184816943675
+     },
+     "fusion": {
+      "model": "fullC_fineL",
+      "alpha": 0.002,
+      "inner_rmse": 0.8207304705532394
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.002,
+      "inner_rmse": 0.89987002498067
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 0.002,
+      "inner_rmse": 0.8868520009165739
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.002,
+      "inner_rmse": 0.9367918312933989
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 0.9961032069949435
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.002,
+      "inner_rmse": 0.994793185162563
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.002,
+      "inner_rmse": 0.9421513822857555
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.8885855801674533
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.9753379105699411
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.002,
+      "inner_rmse": 0.936544898501946
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.9312034656742846
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.8845806846412986
+     }
+    }
+   },
+   {
+    "fold": 3,
+    "selected": {
+     "single": {
+      "model": "single_fullC",
+      "alpha": 0.08,
+      "inner_rmse": 0.8055600895576334
+     },
+     "fusion": {
+      "model": "fullC_fineL",
+      "alpha": 0.025,
+      "inner_rmse": 0.7531797584620351
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.025,
+      "inner_rmse": 0.7940881809074907
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 0.002,
+      "inner_rmse": 0.788909428059739
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.025,
+      "inner_rmse": 0.8128202587464552
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 0.8983238717798933
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 0.8884119028566307
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.025,
+      "inner_rmse": 0.8128827312948724
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.025,
+      "inner_rmse": 0.781313713932987
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.8,
+      "inner_rmse": 0.9094486164275749
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.025,
+      "inner_rmse": 0.8039169503207706
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.025,
+      "inner_rmse": 0.7619602673633964
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.7971411194184258
+     }
+    }
+   },
+   {
+    "fold": 4,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 0.7593516371632462
+     },
+     "fusion": {
+      "model": "fullD_chain35_1",
+      "alpha": 0.002,
+      "inner_rmse": 0.7221111505201772
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.25,
+      "inner_rmse": 0.804159281817258
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.7786308220349096
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.08,
+      "inner_rmse": 0.8004746253389842
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.08,
+      "inner_rmse": 0.8823176357233101
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 0.8922900338292532
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.8543460507118744
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.8215718532485681
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.25,
+      "inner_rmse": 0.8267208682869351
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.08,
+      "inner_rmse": 0.8269664529440812
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.7964650264303202
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.25,
+      "inner_rmse": 0.824956506125518
+     }
+    }
+   }
+  ],
+  "123": [
+   {
+    "fold": 0,
+    "selected": {
+     "single": {
+      "model": "single_rdkitS",
+      "alpha": 0.25,
+      "inner_rmse": 0.9564399699513617
+     },
+     "fusion": {
+      "model": "fullC_chainG_0.35",
+      "alpha": 0.025,
+      "inner_rmse": 0.8371166746961218
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.25,
+      "inner_rmse": 0.9798972606176467
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.9664662294488774
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.25,
+      "inner_rmse": 0.9709455247235035
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.008,
+      "inner_rmse": 1.005912032487163
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.1404653013546453
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.8,
+      "inner_rmse": 1.0386707547893108
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.989570085555259
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.25,
+      "inner_rmse": 1.0465231466036573
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.002,
+      "inner_rmse": 0.984758195515105
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.8,
+      "inner_rmse": 0.9959821819753704
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.8,
+      "inner_rmse": 0.9998770602051104
+     }
+    }
+   },
+   {
+    "fold": 1,
+    "selected": {
+     "single": {
+      "model": "single_fineS",
+      "alpha": 0.8,
+      "inner_rmse": 0.9497941843392259
+     },
+     "fusion": {
+      "model": "fullW_fineR",
+      "alpha": 0.002,
+      "inner_rmse": 0.8777138895735882
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.08,
+      "inner_rmse": 0.9414823700793034
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.9337537847670876
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.08,
+      "inner_rmse": 0.9641262350524468
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.008,
+      "inner_rmse": 1.0397507702953772
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.162223251399272
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 1.0070039946235558
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.944886968076325
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.25,
+      "inner_rmse": 1.0058137414400783
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.9815393847619835
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.9531457064037271
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.08,
+      "inner_rmse": 0.9461592011023963
+     }
+    }
+   },
+   {
+    "fold": 2,
+    "selected": {
+     "single": {
+      "model": "single_rdkitS",
+      "alpha": 0.25,
+      "inner_rmse": 0.9291432045029785
+     },
+     "fusion": {
+      "model": "fullW_chainR_0.1",
+      "alpha": 0.002,
+      "inner_rmse": 0.7710132917921979
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.002,
+      "inner_rmse": 0.778512822091661
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.9680823408885554
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.002,
+      "inner_rmse": 0.776696911292192
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 0.8242378430600046
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.002,
+      "inner_rmse": 1.1519371545999402
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.008,
+      "inner_rmse": 0.8625088151724137
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.7850662277210648
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.8520359001486346
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.002,
+      "inner_rmse": 0.7907986813394956
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.8016141828281264
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.7830460795315063
+     }
+    }
+   },
+   {
+    "fold": 3,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 0.952030155687549
+     },
+     "fusion": {
+      "model": "fullW_fineL",
+      "alpha": 0.002,
+      "inner_rmse": 0.8725297106022545
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.008,
+      "inner_rmse": 0.9083343500279595
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 0.002,
+      "inner_rmse": 0.9337792945195857
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.002,
+      "inner_rmse": 0.9436255281417528
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 0.9838208184923475
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.002,
+      "inner_rmse": 1.0342917200723232
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.008,
+      "inner_rmse": 1.0102958869544718
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.008,
+      "inner_rmse": 0.9472494254677596
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.008,
+      "inner_rmse": 1.0047099931891808
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.025,
+      "inner_rmse": 0.9779293885715222
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.8868867287955724
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.9029068300546198
+     }
+    }
+   },
+   {
+    "fold": 4,
+    "selected": {
+     "single": {
+      "model": "single_fineS",
+      "alpha": 0.08,
+      "inner_rmse": 0.7800051722568714
+     },
+     "fusion": {
+      "model": "fullW_fineL",
+      "alpha": 0.025,
+      "inner_rmse": 0.7348469252328128
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.25,
+      "inner_rmse": 0.7672067771614453
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.7516845200250837
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.08,
+      "inner_rmse": 0.7828813472733009
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.08,
+      "inner_rmse": 0.8208525210490368
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 0.9203061419394197
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.7950812884571359
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.7932686101714559
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.25,
+      "inner_rmse": 0.7771788498863333
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.08,
+      "inner_rmse": 0.8009457184684788
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.792062788242204
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.08,
+      "inner_rmse": 0.7557295132110365
+     }
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fold": 0,
+    "selected": {
+     "single": {
+      "model": "single_rdkitR",
+      "alpha": 0.008,
+      "inner_rmse": 0.8182256618911754
+     },
+     "fusion": {
+      "model": "fullC_fineL",
+      "alpha": 0.002,
+      "inner_rmse": 0.8224324139313308
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.025,
+      "inner_rmse": 0.9152051173189083
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 1.003045672456156
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.025,
+      "inner_rmse": 0.9005237771092425
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 1.0696279390066756
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 0.9833449986697547
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.9947060505982778
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.025,
+      "inner_rmse": 0.9172057292732207
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.9948443273436699
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.008,
+      "inner_rmse": 0.9417127471771978
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.025,
+      "inner_rmse": 0.9669419199898776
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.9218907873706754
+     }
+    }
+   },
+   {
+    "fold": 1,
+    "selected": {
+     "single": {
+      "model": "single_fullC",
+      "alpha": 0.25,
+      "inner_rmse": 0.9427605677135427
+     },
+     "fusion": {
+      "model": "fullC_chain35_0.1",
+      "alpha": 0.08,
+      "inner_rmse": 0.8325067996984705
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.08,
+      "inner_rmse": 0.9485102182650902
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.9720149026824091
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.08,
+      "inner_rmse": 0.9429334952546212
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.08,
+      "inner_rmse": 1.015622662295383
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.076941577914016
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.9888250738963312
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.9812787426606333
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.25,
+      "inner_rmse": 1.0016688538131695
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.9824948348489112
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.9437406096282874
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.08,
+      "inner_rmse": 0.9668692547354466
+     }
+    }
+   },
+   {
+    "fold": 2,
+    "selected": {
+     "single": {
+      "model": "single_fullW",
+      "alpha": 0.08,
+      "inner_rmse": 0.9732079023745492
+     },
+     "fusion": {
+      "model": "fullW_fineL",
+      "alpha": 0.002,
+      "inner_rmse": 0.8369355988467583
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.025,
+      "inner_rmse": 0.9018915438261379
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 0.008,
+      "inner_rmse": 0.9313620079045888
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.025,
+      "inner_rmse": 0.9221423857107511
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.025,
+      "inner_rmse": 1.0452039902718895
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.008,
+      "inner_rmse": 0.9897106877201428
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.025,
+      "inner_rmse": 0.9176860101451703
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.025,
+      "inner_rmse": 0.8850042786526635
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.9496555794292062
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.025,
+      "inner_rmse": 0.9212718648315956
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.9572790681454499
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.9086600167995129
+     }
+    }
+   },
+   {
+    "fold": 3,
+    "selected": {
+     "single": {
+      "model": "single_rdkitS",
+      "alpha": 0.25,
+      "inner_rmse": 0.9874014042202879
+     },
+     "fusion": {
+      "model": "fullW_fineL",
+      "alpha": 0.002,
+      "inner_rmse": 0.8927262122806239
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.002,
+      "inner_rmse": 0.9583442848550824
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 1.0521148168277499
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.002,
+      "inner_rmse": 0.9873903710962735
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 1.0137338662304418
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.002,
+      "inner_rmse": 1.1411455047687282
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.002,
+      "inner_rmse": 1.0409214861844458
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.9656906283012785
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.002,
+      "inner_rmse": 1.048721335893303
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.002,
+      "inner_rmse": 0.9765377884496063
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.9824642592309115
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.9531249213447684
+     }
+    }
+   },
+   {
+    "fold": 4,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 0.6795929515041199
+     },
+     "fusion": {
+      "model": "fullC_fineL",
+      "alpha": 0.008,
+      "inner_rmse": 0.6673110184962023
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.08,
+      "inner_rmse": 0.7485431613269287
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.6860550433176218
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.25,
+      "inner_rmse": 0.7398925504738251
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.008,
+      "inner_rmse": 0.7713395755144276
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.008,
+      "inner_rmse": 0.9439415984946478
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.7829819973309357
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.7708337679707649
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.08,
+      "inner_rmse": 0.7709710275891255
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.025,
+      "inner_rmse": 0.7888394435031691
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.7390239494735734
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.008,
+      "inner_rmse": 0.7777406491154801
+     }
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fold": 0,
+    "selected": {
+     "single": {
+      "model": "single_rdkitS",
+      "alpha": 0.8,
+      "inner_rmse": 0.8879373500612698
+     },
+     "fusion": {
+      "model": "fullW_chain35_0.35",
+      "alpha": 0.002,
+      "inner_rmse": 0.7864842648672613
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.002,
+      "inner_rmse": 0.7956727484734311
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.9115646476341894
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.002,
+      "inner_rmse": 0.8026604189286385
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.002,
+      "inner_rmse": 0.8789514078628536
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.002,
+      "inner_rmse": 0.8790587527918688
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.08,
+      "inner_rmse": 0.8816018331984067
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.008,
+      "inner_rmse": 0.8029743242133099
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.002,
+      "inner_rmse": 0.9151860420398163
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.008,
+      "inner_rmse": 0.8308216011233793
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.002,
+      "inner_rmse": 0.7790132020174185
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.008,
+      "inner_rmse": 0.8166946475268977
+     }
+    }
+   },
+   {
+    "fold": 1,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 0.7833817841181353
+     },
+     "fusion": {
+      "model": "fullN_chain35_0.35",
+      "alpha": 0.25,
+      "inner_rmse": 0.7533138708033561
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.08,
+      "inner_rmse": 0.8145722237198124
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.7962252832178136
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.08,
+      "inner_rmse": 0.85646176629743
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 2.5,
+      "inner_rmse": 0.9633003337512897
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.0304063409451836
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.88493869277053
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.8468100364969807
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.08,
+      "inner_rmse": 0.844153616170354
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.025,
+      "inner_rmse": 0.8768545389120703
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.7772391544962364
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.08,
+      "inner_rmse": 0.8550317244836562
+     }
+    }
+   },
+   {
+    "fold": 2,
+    "selected": {
+     "single": {
+      "model": "single_fullC",
+      "alpha": 0.08,
+      "inner_rmse": 0.9059907172809825
+     },
+     "fusion": {
+      "model": "fullC_chain35_0.1",
+      "alpha": 0.025,
+      "inner_rmse": 0.8322389509010564
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.025,
+      "inner_rmse": 0.935545666720307
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 1.055968931641566
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.025,
+      "inner_rmse": 0.9506194968799121
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.008,
+      "inner_rmse": 1.020286662195463
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 0.008,
+      "inner_rmse": 1.0488722388710874
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 1.0126454152562727
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.025,
+      "inner_rmse": 0.9501524071757249
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.008,
+      "inner_rmse": 0.9852970944970274
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.08,
+      "inner_rmse": 0.9620772391619865
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.025,
+      "inner_rmse": 0.9249210247922454
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.025,
+      "inner_rmse": 0.9196479296365465
+     }
+    }
+   },
+   {
+    "fold": 3,
+    "selected": {
+     "single": {
+      "model": "single_fineS",
+      "alpha": 0.08,
+      "inner_rmse": 0.9437967221198632
+     },
+     "fusion": {
+      "model": "fullC_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 0.8674754925614238
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.25,
+      "inner_rmse": 0.9617167623571731
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.9383622592699468
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.25,
+      "inner_rmse": 1.0085164883131625
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.025,
+      "inner_rmse": 1.1026937048185084
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.0550108355605288
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.8,
+      "inner_rmse": 1.010612234992307
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.9704172918183113
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.25,
+      "inner_rmse": 1.030934867663114
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.25,
+      "inner_rmse": 1.0166525677426759
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.25,
+      "inner_rmse": 0.9556865241091441
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.25,
+      "inner_rmse": 0.9607951328416878
+     }
+    }
+   },
+   {
+    "fold": 4,
+    "selected": {
+     "single": {
+      "model": "single_fineL",
+      "alpha": 0.25,
+      "inner_rmse": 0.9047382855035442
+     },
+     "fusion": {
+      "model": "fullC_fineL",
+      "alpha": 0.08,
+      "inner_rmse": 0.8514664043400557
+     },
+     "anchor": {
+      "model": "anchor",
+      "alpha": 0.08,
+      "inner_rmse": 0.8828377426814652
+     },
+     "axis_fine": {
+      "model": "axis_fine",
+      "alpha": 2.5,
+      "inner_rmse": 0.8787311254916748
+     },
+     "axis_rdkit": {
+      "model": "axis_rdkit",
+      "alpha": 0.08,
+      "inner_rmse": 0.9078450267367156
+     },
+     "axis_polymer": {
+      "model": "axis_polymer",
+      "alpha": 0.008,
+      "inner_rmse": 0.9134759511979788
+     },
+     "axis_chain": {
+      "model": "axis_chain",
+      "alpha": 2.5,
+      "inner_rmse": 1.1042122427066532
+     },
+     "omit_1120": {
+      "model": "omit_1120",
+      "alpha": 0.25,
+      "inner_rmse": 0.9330696603214665
+     },
+     "omit_1740": {
+      "model": "omit_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.8931815669517963
+     },
+     "omit_3200": {
+      "model": "omit_3200",
+      "alpha": 0.25,
+      "inner_rmse": 0.9342821711047569
+     },
+     "restore_1120": {
+      "model": "restore_1120",
+      "alpha": 0.08,
+      "inner_rmse": 0.8800710882001802
+     },
+     "restore_1740": {
+      "model": "restore_1740",
+      "alpha": 0.08,
+      "inner_rmse": 0.8507972432088933
+     },
+     "restore_3200": {
+      "model": "restore_3200",
+      "alpha": 0.08,
+      "inner_rmse": 0.882409908007045
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,747 @@
+{
+ "exploratory": true,
+ "paired": {
+  "anchor": {
+   "mean_R2": 0.44895549525756023,
+   "seeds": [
+    0.42839197013285857,
+    0.4893032526820569,
+    0.3733041108457613,
+    0.49218057745073085,
+    0.46159756517639394
+   ],
+   "delta_vs_anchor": 0.0,
+   "CI90_delta": [
+    -4.630392287277449e-16,
+    8.540282781802528e-16
+   ]
+  },
+  "new_selector": {
+   "mean_R2": 0.42639202009436294,
+   "seeds": [
+    0.39776359329494215,
+    0.4769635477344356,
+    0.36872608949163965,
+    0.5130439237659123,
+    0.37546294618488496
+   ],
+   "delta_vs_anchor": -0.022563475163197365,
+   "CI90_delta": [
+    -0.09414977160989575,
+    0.07681868750791396
+   ]
+  },
+  "chem_selector": {
+   "mean_R2": 0.4369523458894438,
+   "seeds": [
+    0.41279076902452827,
+    0.4649546973766755,
+    0.3481616596112955,
+    0.534124980852596,
+    0.4247296225821239
+   ],
+   "delta_vs_anchor": -0.012003149368116483,
+   "CI90_delta": [
+    -0.05564455157144608,
+    0.05061451548476283
+   ]
+  },
+  "aux_selector": {
+   "mean_R2": 0.40390010736652115,
+   "seeds": [
+    0.40618908783683316,
+    0.4477121902345148,
+    0.3612881282802981,
+    0.45345255837772147,
+    0.3508585721032381
+   ],
+   "delta_vs_anchor": -0.045055387891039175,
+   "CI90_delta": [
+    -0.1192491506564326,
+    0.056051676093418365
+   ]
+  },
+  "interaction_selector": {
+   "mean_R2": 0.4379959352014776,
+   "seeds": [
+    0.3863985646581284,
+    0.47507807237070665,
+    0.38794641611653147,
+    0.5024172318185475,
+    0.438139391043474
+   ],
+   "delta_vs_anchor": -0.010959560056082718,
+   "CI90_delta": [
+    -0.036853338645028204,
+    0.01967154512791825
+   ]
+  }
+ },
+ "selections": {
+  "40": [
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.008
+    ],
+    "new_selector": [
+     "aux_all",
+     0.002
+    ],
+    "chem_selector": [
+     "chemL_0.3",
+     0.008
+    ],
+    "aux_selector": [
+     "aux_all",
+     0.002
+    ],
+    "interaction_selector": [
+     "xfullRchemR_0.12",
+     0.002
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.025
+    ],
+    "new_selector": [
+     "chemL_1.0",
+     0.025
+    ],
+    "chem_selector": [
+     "chemL_1.0",
+     0.025
+    ],
+    "aux_selector": [
+     "rdkitaux_1.0",
+     0.008
+    ],
+    "interaction_selector": [
+     "xfullRchemR_0.12",
+     0.08
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.002
+    ],
+    "new_selector": [
+     "fineaux_0.08",
+     0.25
+    ],
+    "chem_selector": [
+     "chem_all",
+     0.008
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.25
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.12",
+     0.002
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.002
+    ],
+    "new_selector": [
+     "fp_1.0",
+     0.002
+    ],
+    "chem_selector": [
+     "fp_1.0",
+     0.002
+    ],
+    "aux_selector": [
+     "fullaux_0.08",
+     0.002
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.12",
+     0.002
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.8
+    ],
+    "new_selector": [
+     "chemL_1.0",
+     0.25
+    ],
+    "chem_selector": [
+     "chemL_1.0",
+     0.25
+    ],
+    "aux_selector": [
+     "fineaux_0.3",
+     2.5
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.45",
+     0.25
+    ]
+   }
+  ],
+  "42": [
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.08
+    ],
+    "new_selector": [
+     "chem_all",
+     0.025
+    ],
+    "chem_selector": [
+     "chem_all",
+     0.025
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.025
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.12",
+     0.025
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.08
+    ],
+    "new_selector": [
+     "chemL_0.08",
+     0.08
+    ],
+    "chem_selector": [
+     "chemL_0.08",
+     0.08
+    ],
+    "aux_selector": [
+     "rdkitaux_0.08",
+     0.08
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.12",
+     0.025
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.002
+    ],
+    "new_selector": [
+     "chemL_1.0",
+     0.008
+    ],
+    "chem_selector": [
+     "chemL_1.0",
+     0.008
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.002
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.45",
+     0.002
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.025
+    ],
+    "new_selector": [
+     "fineaux_0.08",
+     0.002
+    ],
+    "chem_selector": [
+     "fp_0.08",
+     0.008
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.002
+    ],
+    "interaction_selector": [
+     "xfullWchain35_0.12",
+     0.025
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.25
+    ],
+    "new_selector": [
+     "chem_all",
+     0.08
+    ],
+    "chem_selector": [
+     "chem_all",
+     0.08
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.8
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.12",
+     0.08
+    ]
+   }
+  ],
+  "123": [
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.25
+    ],
+    "new_selector": [
+     "chemL_1.0",
+     0.25
+    ],
+    "chem_selector": [
+     "chemL_1.0",
+     0.25
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.008
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.12",
+     0.25
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.08
+    ],
+    "new_selector": [
+     "chemR_1.0",
+     0.08
+    ],
+    "chem_selector": [
+     "chemR_1.0",
+     0.08
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.8
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.12",
+     0.08
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.002
+    ],
+    "new_selector": [
+     "chemL_0.08",
+     0.002
+    ],
+    "chem_selector": [
+     "chemL_0.08",
+     0.002
+    ],
+    "aux_selector": [
+     "rdkitaux_0.08",
+     0.002
+    ],
+    "interaction_selector": [
+     "xfullWchain35_0.12",
+     0.002
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.008
+    ],
+    "new_selector": [
+     "xfullWchainT_0.12",
+     0.002
+    ],
+    "chem_selector": [
+     "chemL_0.08",
+     0.002
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.002
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.12",
+     0.002
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.25
+    ],
+    "new_selector": [
+     "aux_all",
+     0.8
+    ],
+    "chem_selector": [
+     "chemR_0.3",
+     0.25
+    ],
+    "aux_selector": [
+     "aux_all",
+     0.8
+    ],
+    "interaction_selector": [
+     "xfullRchemR_0.12",
+     0.25
+    ]
+   }
+  ],
+  "2025": [
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.025
+    ],
+    "new_selector": [
+     "chemL_1.0",
+     0.008
+    ],
+    "chem_selector": [
+     "chemL_1.0",
+     0.008
+    ],
+    "aux_selector": [
+     "rdkitaux_1.0",
+     0.008
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.12",
+     0.025
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.08
+    ],
+    "new_selector": [
+     "chemL_0.3",
+     0.025
+    ],
+    "chem_selector": [
+     "chemL_0.3",
+     0.025
+    ],
+    "aux_selector": [
+     "rdkitaux_0.08",
+     0.08
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.12",
+     0.25
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.025
+    ],
+    "new_selector": [
+     "chemL_1.0",
+     0.025
+    ],
+    "chem_selector": [
+     "chemL_1.0",
+     0.025
+    ],
+    "aux_selector": [
+     "rdkitaux_0.08",
+     0.025
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.12",
+     0.025
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.002
+    ],
+    "new_selector": [
+     "chemL_0.3",
+     0.002
+    ],
+    "chem_selector": [
+     "chemL_0.3",
+     0.002
+    ],
+    "aux_selector": [
+     "rdkitaux_0.08",
+     0.002
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.12",
+     0.002
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.08
+    ],
+    "new_selector": [
+     "fineaux_0.08",
+     0.8
+    ],
+    "chem_selector": [
+     "chemL_0.08",
+     0.25
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.8
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.12",
+     0.008
+    ]
+   }
+  ],
+  "2026": [
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.002
+    ],
+    "new_selector": [
+     "chemL_0.08",
+     0.002
+    ],
+    "chem_selector": [
+     "chemL_0.08",
+     0.002
+    ],
+    "aux_selector": [
+     "rdkitaux_0.08",
+     0.002
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.12",
+     0.002
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.08
+    ],
+    "new_selector": [
+     "fineaux_0.08",
+     0.25
+    ],
+    "chem_selector": [
+     "chem_all",
+     0.08
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.25
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.12",
+     0.025
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.025
+    ],
+    "new_selector": [
+     "chemL_1.0",
+     0.025
+    ],
+    "chem_selector": [
+     "chemL_1.0",
+     0.025
+    ],
+    "aux_selector": [
+     "rdkitaux_0.08",
+     0.025
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.45",
+     0.008
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.25
+    ],
+    "new_selector": [
+     "fp_1.0",
+     0.025
+    ],
+    "chem_selector": [
+     "fp_1.0",
+     0.025
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.8
+    ],
+    "interaction_selector": [
+     "xfullWchainT_0.45",
+     0.08
+    ]
+   },
+   {
+    "anchor": [
+     "fixed_anchor",
+     0.08
+    ],
+    "new_selector": [
+     "chemL_1.0",
+     0.08
+    ],
+    "chem_selector": [
+     "chemL_1.0",
+     0.08
+    ],
+    "aux_selector": [
+     "fineaux_0.08",
+     0.8
+    ],
+    "interaction_selector": [
+     "xfullWfp_0.45",
+     0.002
+    ]
+   }
+  ]
+ },
+ "aux_coverage": {
+  "He": 124,
+  "H2": 124,
+  "O2": 124,
+  "N2": 124,
+  "CH4": 123
+ },
+ "auxiliary_inputs_at_prediction": false,
+ "chemical_graph_coverage": 124,
+ "new_feature_names": [
+  "oxygen",
+  "nitrogen",
+  "halogen",
+  "aromatic",
+  "carbonyl",
+  "hydroxyl",
+  "ether",
+  "amide",
+  "ester",
+  "shared ring",
+  "Hbond donor",
+  "Hbond acceptor",
+  "TPSA",
+  "fraction sp3",
+  "rings",
+  "rotatable",
+  "sulfone"
+ ],
+ "chemical_blocked_paired": {
+  "anchor": {
+   "mean_R2": 0.41850892022561964,
+   "seeds": [
+    0.4516339159988165,
+    0.4157720723626738,
+    0.43100295002703337,
+    0.38846460615125,
+    0.4056710565883247
+   ],
+   "delta_vs_anchor": 0.0,
+   "CI90_delta": [
+    -5.447477058143708e-16,
+    8.531324691829597e-16
+   ]
+  },
+  "new_selector": {
+   "mean_R2": 0.403357386926671,
+   "seeds": [
+    0.42055843169384777,
+    0.4482382688516764,
+    0.3856960609686688,
+    0.3981051698379309,
+    0.36418900328123094
+   ],
+   "delta_vs_anchor": -0.015151533298948716,
+   "CI90_delta": [
+    -0.05588188425407335,
+    0.031998869834686194
+   ]
+  },
+  "chem_selector": {
+   "mean_R2": 0.42699477368715905,
+   "seeds": [
+    0.41848720691687513,
+    0.4427129282498746,
+    0.4172569265196895,
+    0.4442042765296589,
+    0.41231253021969716
+   ],
+   "delta_vs_anchor": 0.008485853461539383,
+   "CI90_delta": [
+    -0.041213525919888104,
+    0.05967666029473393
+   ]
+  },
+  "aux_selector": {
+   "mean_R2": 0.35242512333411824,
+   "seeds": [
+    0.42810379172919344,
+    0.37868849738196164,
+    0.27802057928485624,
+    0.37632990293471347,
+    0.3009828453398664
+   ],
+   "delta_vs_anchor": -0.06608379689150143,
+   "CI90_delta": [
+    -0.11396746096465149,
+    -0.032377171750839054
+   ]
+  },
+  "interaction_selector": {
+   "mean_R2": 0.4160640779092975,
+   "seeds": [
+    0.45536218860908473,
+    0.433985858651907,
+    0.40335433499024753,
+    0.38296653208009934,
+    0.404651475215149
+   ],
+   "delta_vs_anchor": -0.00244484231632216,
+   "CI90_delta": [
+    -0.03590717563090531,
+    0.040719238923938625
+   ]
+  }
+ }
+}

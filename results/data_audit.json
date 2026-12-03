@@ -1,0 +1,51 @@
+{
+ "commit": "41a4f0f0be81e208abc978e8ede9af6dfb2fbdb6",
+ "artifact_hashes": {
+  "5_latent_1a_outputs/5_latent_1a_data_space_audit.json": "0112fd2a2bf2147749385e29cfbf1c8bdd8cee7b998f3d2e45dfb96a285155bc",
+  "5_latent_3a_outputs/5_latent_3a_common_scale_geometry.json": "8bc26096801c5f328463d235ebd6dbd68332cd5c83b217033e1eaf83baab9d7f"
+ },
+ "source_items": 129,
+ "source_spectra": 854,
+ "retained_spectra": 811,
+ "model_items": 124,
+ "canonical_groups": 116,
+ "unresolved_groups": 0,
+ "excluded_items": [
+  "160",
+  "2",
+  "7",
+  "40",
+  "1"
+ ],
+ "target_range_log10_barrer": [
+  -5.698970004336019,
+  2.4771212547196626
+ ],
+ "modality_missingness": {
+  "full": {
+   "columns": 714,
+   "missing_fraction": 0.0,
+   "complete_rows": 124
+  },
+  "rdkit": {
+   "columns": 10,
+   "missing_fraction": 0.0,
+   "complete_rows": 124
+  },
+  "polymer": {
+   "columns": 128,
+   "missing_fraction": 0.0,
+   "complete_rows": 124
+  },
+  "chain": {
+   "columns": 291,
+   "missing_fraction": 0.09322691497616672,
+   "complete_rows": 0
+  },
+  "fine": {
+   "columns": 90,
+   "missing_fraction": 0.1431899641577061,
+   "complete_rows": 3
+  }
+ }
+}
