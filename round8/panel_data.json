@@ -1,0 +1,79 @@
+{
+ "style": {
+  "font": "Liberation Sans",
+  "palette": [
+   "#E64B35",
+   "#4DBBD5",
+   "#00A087",
+   "#3C5488",
+   "#F39B7F",
+   "#7E6148"
+  ],
+  "dpi": 600
+ },
+ "panel_data": {
+  "a": {
+   "splits": [
+    "Canonical groups",
+    "Chemical clusters"
+   ],
+   "models": {
+    "Locked R3": [
+     0.6394066752365947,
+     0.5961798672628317
+    ],
+    "Stricter screen only": [
+     0.6294129605370633,
+     0.5783319427520025
+    ],
+    "Periodic prior": [
+     0.607458036932546,
+     0.5433445484831958
+    ]
+   },
+   "threshold": 0.7
+  },
+  "b": [
+   {
+    "comparison": "vs. locked R3",
+    "split": "Canonical groups",
+    "delta": -0.031948638304048704,
+    "CI90": [
+     -0.07530436763919518,
+     0.014815414013136683
+    ],
+    "y": -0.105
+   },
+   {
+    "comparison": "vs. matched screen",
+    "split": "Canonical groups",
+    "delta": -0.02195492360451734,
+    "CI90": [
+     -0.04242598639118415,
+     0.005597922687082386
+    ],
+    "y": 0.105
+   },
+   {
+    "comparison": "vs. locked R3",
+    "split": "Chemical clusters",
+    "delta": -0.052835318779635876,
+    "CI90": [
+     -0.1294700806284762,
+     0.021406287790184813
+    ],
+    "y": 0.895
+   },
+   {
+    "comparison": "vs. matched screen",
+    "split": "Chemical clusters",
+    "delta": -0.034987394268806704,
+    "CI90": [
+     -0.06672913705923993,
+     -0.0012011406431497802
+    ],
+    "y": 1.105
+   }
+  ]
+ }
+}

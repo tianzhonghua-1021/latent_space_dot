@@ -1,0 +1,181 @@
+{
+ "method": "Canonical Morgan screen and additional periodic cosine >=.95 against all parseable Bath molecules; compare both priors on the same screened external set.",
+ "external_original": 167,
+ "external_retained": 163,
+ "external_chemical_groups": 102,
+ "periodic_coverage_external": 141,
+ "periodic_coverage_Bath_items": 124,
+ "external_models": {
+  "new_screen_only": {
+   "descriptor_weight_alpha_periodic_weight": [
+    0.3,
+    0.008,
+    0.0
+   ],
+   "chemical_CV_for_model_selection_R2": 0.7236339759943932
+  },
+  "periodic_transfer": {
+   "descriptor_weight_alpha_periodic_weight": [
+    0.7,
+    0.025,
+    0.6
+   ],
+   "chemical_CV_for_model_selection_R2": 0.7691044601083314
+  }
+ },
+ "prior_correlation": 0.9178989142125231,
+ "canonical": {
+  "against_locked": {
+   "locked": {
+    "mean_r2": 0.6394066752365947,
+    "by_seed_r2": [
+     0.704303562629699,
+     0.6008769865977525,
+     0.6728660171979635,
+     0.5493717957544217,
+     0.6696150140031367
+    ],
+    "mae": 0.5171349888686918,
+    "delta_r2_from_locked": 0.0,
+    "paired_fixed_OOF_delta_CI90": [
+     0.0,
+     0.0
+    ],
+    "simultaneous_one_sided_95_lower_delta": null
+   },
+   "new_screen_only": {
+    "mean_r2": 0.6294129605370633,
+    "by_seed_r2": [
+     0.6806701853445545,
+     0.6090579454167593,
+     0.6152753818261009,
+     0.5902459665372064,
+     0.6518153235606958
+    ],
+    "mae": 0.5149048021880934,
+    "delta_r2_from_locked": -0.009993714699531364,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.04793223952244843,
+     0.025148296840991728
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.055648807035770076
+   },
+   "periodic_transfer": {
+    "mean_r2": 0.607458036932546,
+    "by_seed_r2": [
+     0.6958320515696537,
+     0.5803239111955676,
+     0.5619959280757003,
+     0.5619531096598556,
+     0.6371851841619531
+    ],
+    "mae": 0.5301057335869392,
+    "delta_r2_from_locked": -0.031948638304048704,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.07530436763919518,
+     0.014815414013136683
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.07760373064028742
+   }
+  },
+  "against_matched_screen": {
+   "mean_r2": 0.607458036932546,
+   "by_seed_r2": [
+    0.6958320515696537,
+    0.5803239111955676,
+    0.5619959280757003,
+    0.5619531096598556,
+    0.6371851841619531
+   ],
+   "mae": 0.5301057335869392,
+   "delta_r2_from_locked": -0.02195492360451734,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.04242598639118415,
+    0.005597922687082386
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.04242598639118415
+  }
+ },
+ "chemical": {
+  "against_locked": {
+   "locked": {
+    "mean_r2": 0.5961798672628317,
+    "by_seed_r2": [
+     0.6439659056100274,
+     0.582895234077075,
+     0.6036647774498591,
+     0.5643879293551728,
+     0.5859854898220244
+    ],
+    "mae": 0.5689388524275387,
+    "delta_r2_from_locked": 0.0,
+    "paired_fixed_OOF_delta_CI90": [
+     0.0,
+     0.0
+    ],
+    "simultaneous_one_sided_95_lower_delta": null
+   },
+   "new_screen_only": {
+    "mean_r2": 0.5783319427520025,
+    "by_seed_r2": [
+     0.6524118491899324,
+     0.5515191223556957,
+     0.566447322421521,
+     0.5368076000301842,
+     0.5844738197626789
+    ],
+    "mae": 0.5559983955214666,
+    "delta_r2_from_locked": -0.017847924510829172,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.08043858484001391,
+     0.03854139280807354
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.09616304379409542
+   },
+   "periodic_transfer": {
+    "mean_r2": 0.5433445484831958,
+    "by_seed_r2": [
+     0.609878463596585,
+     0.5945166385559337,
+     0.4762818051076112,
+     0.5047403805363297,
+     0.5313054546195197
+    ],
+    "mae": 0.5710461898000672,
+    "delta_r2_from_locked": -0.052835318779635876,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.1294700806284762,
+     0.021406287790184813
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.1311504380629021
+   }
+  },
+  "against_matched_screen": {
+   "mean_r2": 0.5433445484831958,
+   "by_seed_r2": [
+    0.609878463596585,
+    0.5945166385559337,
+    0.4762818051076112,
+    0.5047403805363297,
+    0.5313054546195197
+   ],
+   "mae": 0.5710461898000672,
+   "delta_r2_from_locked": -0.034987394268806704,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.06672913705923993,
+    -0.0012011406431497802
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.06672913705923994
+  }
+ },
+ "same_periodic_vector_cross_canonical_Bath_items": [
+  {
+   "items": [
+    "45",
+    "48"
+   ],
+   "crosses_chemical_groups": false
+  }
+ ],
+ "external_sha256": "7c73cc4c401ad70563c4d00efa7c72330bb1bc8d170a5612be0b5f6a510dbd1c"
+}
