@@ -1,0 +1,211 @@
+{
+ "font": "Liberation Sans",
+ "dpi": 600,
+ "palette": [
+  "#E64B35",
+  "#4DBBD5",
+  "#00A087",
+  "#3C5488",
+  "#F39B7F",
+  "#7E6148"
+ ],
+ "panel_data": {
+  "a": {
+   "nominal_identities": [
+    "PE",
+    "PP",
+    "PS",
+    "PVC",
+    "PET",
+    "PLA",
+    "PA6",
+    "PA66",
+    "PBT",
+    "PTFE",
+    "PVA",
+    "PAN"
+   ],
+   "sources": {
+    "PA6": 2,
+    "PA66": 2,
+    "PBT": 2,
+    "PE": 7,
+    "PET": 4,
+    "PLA": 3,
+    "PP": 7,
+    "PS": 7,
+    "PTFE": 2,
+    "PVA": 2,
+    "PVC": 5
+   },
+   "priority": {
+    "PVA": 2,
+    "PLA": 3,
+    "PA6": 2,
+    "PA66": 2,
+    "PAN": 0
+   }
+  },
+  "b": {
+   "PCA": {
+    "identity_relations": [
+     0.375,
+     0.8333333333333333,
+     0.9444444444444445
+    ],
+    "held_libraries": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "Identity only": {
+    "identity_relations": [
+     0.575,
+     1.0,
+     0.7361111111111112
+    ],
+    "held_libraries": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "Cross-source": {
+    "identity_relations": [
+     0.45,
+     1.0,
+     0.8194444444444445
+    ],
+    "held_libraries": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "c": {
+   "splits": [
+    "Repeat-unit grouping",
+    "Chemical clusters"
+   ],
+   "means": {
+    "Locked R3": [
+     0.6394066752365947,
+     0.5961798672628317
+    ],
+    "Locked R11": [
+     0.6529933142560229,
+     0.6143156982072769
+    ],
+    "R3 + aligned": [
+     0.6391332353658774,
+     0.596056861675558
+    ],
+    "R11 + aligned": [
+     0.6492962882403184,
+     0.6099285327073906
+    ],
+    "R11 & separate aligned": [
+     0.6527434729851785,
+     0.6141992677577954
+    ]
+   },
+   "threshold": 0.7
+  },
+  "d": [
+   {
+    "label": "PCA",
+    "split": "Repeat-unit grouping",
+    "y": -0.1,
+    "delta": -0.0032712265523121564,
+    "interval90": [
+     -0.005715788546605318,
+     -0.0018170802050284233
+    ]
+   },
+   {
+    "label": "PCA",
+    "split": "Chemical clusters",
+    "y": 0.1,
+    "delta": -0.0020440866955778736,
+    "interval90": [
+     -0.004103350775349184,
+     -0.0005870516768733922
+    ]
+   },
+   {
+    "label": "Identity only",
+    "split": "Repeat-unit grouping",
+    "y": 0.9,
+    "delta": -0.003287368649202538,
+    "interval90": [
+     -0.006685573422407151,
+     -0.0013526886611075883
+    ]
+   },
+   {
+    "label": "Identity only",
+    "split": "Chemical clusters",
+    "y": 1.1,
+    "delta": -0.004050922118441158,
+    "interval90": [
+     -0.00687842007454294,
+     -0.0020558328384102076
+    ]
+   },
+   {
+    "label": "Cross-source",
+    "split": "Repeat-unit grouping",
+    "y": 1.9,
+    "delta": -0.003697026015704541,
+    "interval90": [
+     -0.007353338561391844,
+     -0.0016212101664820064
+    ]
+   },
+   {
+    "label": "Cross-source",
+    "split": "Chemical clusters",
+    "y": 2.1,
+    "delta": -0.004387165499886381,
+    "interval90": [
+     -0.007208512641378259,
+     -0.0022919196228494906
+    ]
+   },
+   {
+    "label": "Cross-source (separate)",
+    "split": "Repeat-unit grouping",
+    "y": 2.9,
+    "delta": -0.00024984127084437535,
+    "interval90": [
+     -0.0003888285941584407,
+     -5.5485393520503836e-05
+    ]
+   },
+   {
+    "label": "Cross-source (separate)",
+    "split": "Chemical clusters",
+    "y": 3.1,
+    "delta": -0.00011643044948150827,
+    "interval90": [
+     -0.0002764099377382315,
+     1.0332803711795049e-05
+    ]
+   }
+  ]
+ }
+}
