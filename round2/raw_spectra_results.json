@@ -1,0 +1,2507 @@
+{
+ "exploratory_only": true,
+ "source_commit": "41a4f0f0be81e208abc978e8ede9af6dfb2fbdb6",
+ "provenance": {
+  "raw_trace_count": 811,
+  "items_ge3_replicates": 78,
+  "items_single_trace": 28,
+  "cached_mean_max_absolute_difference": 5.000000080634948e-09,
+  "grid": {
+   "start_cm1": 700.0,
+   "end_cm1": 3900.0,
+   "step_cm1": 5.0
+  },
+  "history_replay": "Original Bath SID→Item table, SHA256-verified records, no spectra outside cohort. Legacy near interpolation and extrapolation replayed solely to confirm cached means; new blocks use linear interpolation without any extrapolation on fixed grid.",
+  "replicate_caveat": "Spectra sharing Item need not be true repeated measurements under identical conditions. Dispersion may reflect sample source, protocol, or processing differences, not just experimental noise."
+ },
+ "analysis_note": "Compared with the full nonablated FTIR-weighted plus Chain35 anchor in identical nested folds. Feature forms, added weights and regularization selected only in grouped inner CV per family; paired 90% group bootstrap across fixed cross-fitted predictions averaged over same seeds. Post-screening on reused cohort, no multiplicity adjustment or independent confirmation. Group bootstrap conditional on trained predictions. For replicate-IQR, kernels center on eligible items; unavailable IQR contributes zero kernel rows. Count residualization is linear only.",
+ "canonical": {
+  "scores": {
+   "anchor": {
+    "mean_R2": 0.44895549525756023,
+    "seeds": [
+     0.42839197013285857,
+     0.4893032526820569,
+     0.3733041108457613,
+     0.49218057745073085,
+     0.46159756517639394
+    ],
+    "delta_vs_anchor": 0.0,
+    "CI90_delta": [
+     -4.630392287277449e-16,
+     8.540282781802528e-16
+    ]
+   },
+   "any_raw_feature": {
+    "mean_R2": 0.39921799174484207,
+    "seeds": [
+     0.3293247865182001,
+     0.48902357630703186,
+     0.3763989027862432,
+     0.42317848265888314,
+     0.3781642104538522
+    ],
+    "delta_vs_anchor": -0.04973750351271822,
+    "CI90_delta": [
+     -0.08629642330557505,
+     -0.011665363467473414
+    ]
+   },
+   "count_control": {
+    "mean_R2": 0.4323963248788251,
+    "seeds": [
+     0.4207632003564109,
+     0.47183764973678366,
+     0.352775493736901,
+     0.46455224853776345,
+     0.4520530320262667
+    ],
+    "delta_vs_anchor": -0.016559170378735177,
+    "CI90_delta": [
+     -0.031053948250225696,
+     -0.006331953421189467
+    ]
+   },
+   "mean": {
+    "mean_R2": 0.42053648694730494,
+    "seeds": [
+     0.42291280613567983,
+     0.4707832412622295,
+     0.3293569018223005,
+     0.4988685797361415,
+     0.38076090578017374
+    ],
+    "delta_vs_anchor": -0.0284190083102553,
+    "CI90_delta": [
+     -0.06234995558040065,
+     0.017618770617534103
+    ]
+   },
+   "median_shape": {
+    "mean_R2": 0.4301816094689448,
+    "seeds": [
+     0.34378181007160735,
+     0.47231362314206027,
+     0.39852711816267383,
+     0.5009306611519302,
+     0.4353548348164522
+    ],
+    "delta_vs_anchor": -0.01877388578861554,
+    "CI90_delta": [
+     -0.06267912249530735,
+     0.00937273020418598
+    ]
+   },
+   "median_derivative": {
+    "mean_R2": 0.4416373548145163,
+    "seeds": [
+     0.332553850610532,
+     0.5100809051576081,
+     0.396555290564091,
+     0.49716026735415275,
+     0.47183646038619786
+    ],
+    "delta_vs_anchor": -0.007318140443043975,
+    "CI90_delta": [
+     -0.04033577966325363,
+     0.026166731272419374
+    ]
+   },
+   "derivative_of_mean": {
+    "mean_R2": 0.4528378718821845,
+    "seeds": [
+     0.34621525511799955,
+     0.4725497269215361,
+     0.4124434790974225,
+     0.5427169051883598,
+     0.49026399308560475
+    ],
+    "delta_vs_anchor": 0.0038823766246242285,
+    "CI90_delta": [
+     -0.030859101011538218,
+     0.045926234092741006
+    ]
+   },
+   "replicate_shape_iqr": {
+    "mean_R2": 0.4357453722781459,
+    "seeds": [
+     0.40389404969683684,
+     0.443514271650958,
+     0.3640337407555234,
+     0.48551176925336614,
+     0.48177303003404504
+    ],
+    "delta_vs_anchor": -0.013210122979414419,
+    "CI90_delta": [
+     -0.06237662690588531,
+     0.022887956542688784
+    ]
+   },
+   "replicate_derivative_iqr": {
+    "mean_R2": 0.40353422708979086,
+    "seeds": [
+     0.3567472009437337,
+     0.44272184791843916,
+     0.31708839153902835,
+     0.4567499599235626,
+     0.4443637351241905
+    ],
+    "delta_vs_anchor": -0.04542126816776946,
+    "CI90_delta": [
+     -0.0870931183181917,
+     -0.01773548998122119
+    ]
+   },
+   "replicate_window_iqr": {
+    "mean_R2": 0.42834157867314093,
+    "seeds": [
+     0.3914982236933643,
+     0.4765650739740488,
+     0.3643411819048311,
+     0.47283935531520305,
+     0.43646405847825753
+    ],
+    "delta_vs_anchor": -0.020613916584419356,
+    "CI90_delta": [
+     -0.043208891081580623,
+     -0.007627376051079143
+    ]
+   }
+  },
+  "selected": {
+   "40": [
+    {
+     "anchor": [
+      "anchor",
+      0.008
+     ],
+     "any_raw_feature": [
+      "replicate_derivative_iqraxis:0.12",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.008
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.008
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.008
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.008
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.008
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.35",
+      0.002
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqraxis:0.12",
+      0.008
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.008
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.008
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.002
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanaxis:0.12",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.008
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeR:0.35",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeaxis:0.12",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanaxis:0.12",
+      0.002
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.008
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.35",
+      0.002
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.002
+     ],
+     "any_raw_feature": [
+      "median_derivativeR:0.35",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.002
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeR:0.35",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.35",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.35",
+      0.002
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.35",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.002
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.8
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.8
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.8
+     ],
+     "median_shape": [
+      "median_shapeL:0.35",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.8
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.8
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.8
+     ]
+    }
+   ],
+   "42": [
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqrL:0.35",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeaxis:0.12",
+      2.5
+     ],
+     "median_derivative": [
+      "median_derivativeaxis:0.12",
+      2.5
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanaxis:0.12",
+      2.5
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.002
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.35",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.35",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.12",
+      0.002
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.002
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqraxis:0.35",
+      0.008
+     ],
+     "count_control": [
+      "count_control",
+      0.002
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.12",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.12",
+      0.002
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.35",
+      0.008
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.002
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "replicate_window_iqraxis:0.12",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.12",
+      0.025
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.12",
+      0.025
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.025
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.35",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.25
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.35",
+      0.08
+     ]
+    }
+   ],
+   "123": [
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanL:0.35",
+      0.25
+     ],
+     "count_control": [
+      "count_control",
+      0.8
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.25
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.25
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqraxis:0.12",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.35",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.002
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanL:0.12",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.002
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.002
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.008
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.002
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.008
+     ],
+     "any_raw_feature": [
+      "meanL:0.35",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.008
+     ],
+     "mean": [
+      "meanL:0.35",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.12",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.025
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.008
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.008
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.008
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.25
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.25
+     ]
+    }
+   ],
+   "2025": [
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "median_derivativeaxis:0.12",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.008
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeaxis:0.12",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.025
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqraxis:0.35",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.12",
+      0.025
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.025
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.35",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.35",
+      0.025
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.002
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqraxis:0.12",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.002
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.002
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.002
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "meanR:0.35",
+      0.008
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.008
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.08
+     ]
+    }
+   ],
+   "2026": [
+    {
+     "anchor": [
+      "anchor",
+      0.002
+     ],
+     "any_raw_feature": [
+      "replicate_window_iqraxis:0.12",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.008
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.008
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.008
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.002
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "meanR:0.35",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.35",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.35",
+      0.025
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "median_derivativeaxis:0.12",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanaxis:0.12",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeaxis:0.12",
+      0.025
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.025
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanR:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.25
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.35",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.25
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "replicate_window_iqrR:0.12",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.12",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.12",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.08
+     ]
+    }
+   ]
+  }
+ },
+ "morgan_0p70_blocks": {
+  "scores": {
+   "anchor": {
+    "mean_R2": 0.41850892022561964,
+    "seeds": [
+     0.4516339159988165,
+     0.4157720723626738,
+     0.43100295002703337,
+     0.38846460615125,
+     0.4056710565883247
+    ],
+    "delta_vs_anchor": 0.0,
+    "CI90_delta": [
+     -5.447477058143708e-16,
+     8.531324691829597e-16
+    ]
+   },
+   "any_raw_feature": {
+    "mean_R2": 0.3787249287707307,
+    "seeds": [
+     0.4530081514082901,
+     0.45712171223923936,
+     0.3606928398126099,
+     0.34274718931446413,
+     0.28005475107904976
+    ],
+    "delta_vs_anchor": -0.03978399145488902,
+    "CI90_delta": [
+     -0.07855861356779258,
+     -0.005011739163939831
+    ]
+   },
+   "count_control": {
+    "mean_R2": 0.40266486754857367,
+    "seeds": [
+     0.4196505123725066,
+     0.4206406750914081,
+     0.40809270044735135,
+     0.4086867203584189,
+     0.35625372947318357
+    ],
+    "delta_vs_anchor": -0.015844052677045962,
+    "CI90_delta": [
+     -0.04269790230117793,
+     0.0015280480400966267
+    ]
+   },
+   "mean": {
+    "mean_R2": 0.4023389406153156,
+    "seeds": [
+     0.45492706782253134,
+     0.38295809120860835,
+     0.4002231511537945,
+     0.38932832566499775,
+     0.3842580672266461
+    ],
+    "delta_vs_anchor": -0.016169979610304065,
+    "CI90_delta": [
+     -0.03746857795059519,
+     0.011549553567192018
+    ]
+   },
+   "median_shape": {
+    "mean_R2": 0.39247109138724756,
+    "seeds": [
+     0.4255677487971675,
+     0.3617194732868153,
+     0.4351107967456962,
+     0.3762868475924115,
+     0.3636705905141474
+    ],
+    "delta_vs_anchor": -0.02603782883837209,
+    "CI90_delta": [
+     -0.0625629611415172,
+     0.004308660535644514
+    ]
+   },
+   "median_derivative": {
+    "mean_R2": 0.40406193477052704,
+    "seeds": [
+     0.4722172625935205,
+     0.4598601494610616,
+     0.44058814999855667,
+     0.363928952303576,
+     0.2837151594959203
+    ],
+    "delta_vs_anchor": -0.014446985455092664,
+    "CI90_delta": [
+     -0.052506990315606496,
+     0.0331898780487308
+    ]
+   },
+   "derivative_of_mean": {
+    "mean_R2": 0.4406224881894638,
+    "seeds": [
+     0.49472125326746086,
+     0.514909867407584,
+     0.4575711295943704,
+     0.37438706854216797,
+     0.3615231221357357
+    ],
+    "delta_vs_anchor": 0.022113567963844116,
+    "CI90_delta": [
+     -0.012056646562200004,
+     0.06474688118412146
+    ]
+   },
+   "replicate_shape_iqr": {
+    "mean_R2": 0.37974210953807264,
+    "seeds": [
+     0.43008454427449516,
+     0.40829864603366506,
+     0.32703363297075827,
+     0.34609838086824807,
+     0.38719534354319685
+    ],
+    "delta_vs_anchor": -0.03876681068754699,
+    "CI90_delta": [
+     -0.09961134233460049,
+     -0.0013835828935542603
+    ]
+   },
+   "replicate_derivative_iqr": {
+    "mean_R2": 0.36688855722665614,
+    "seeds": [
+     0.4024246110270058,
+     0.4202384705562826,
+     0.3169873952805926,
+     0.3478192186799687,
+     0.34697309058943115
+    ],
+    "delta_vs_anchor": -0.05162036299896351,
+    "CI90_delta": [
+     -0.11188074543462133,
+     -0.016353423469756323
+    ]
+   },
+   "replicate_window_iqr": {
+    "mean_R2": 0.39863512306172677,
+    "seeds": [
+     0.4554166156055115,
+     0.417390005681166,
+     0.376354213429528,
+     0.36239536072408474,
+     0.38161941986834325
+    ],
+    "delta_vs_anchor": -0.01987379716389297,
+    "CI90_delta": [
+     -0.03922787514594387,
+     -0.006858268958638465
+    ]
+   }
+  },
+  "selected": {
+   "40": [
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "replicate_derivative_iqrL:0.12",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.12",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.12",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.35",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.25
+     ],
+     "median_shape": [
+      "median_shapeaxis:0.12",
+      2.5
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.35",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.25
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "replicate_window_iqraxis:0.12",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.8
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.8
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.8
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.8
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.025
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.025
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.35",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.8
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.8
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.35",
+      0.08
+     ]
+    }
+   ],
+   "42": [
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.25
+     ],
+     "median_shape": [
+      "median_shapeL:0.35",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.025
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.35",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.25
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.025
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.25
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.35",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.25
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.25
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.008
+     ],
+     "any_raw_feature": [
+      "meanL:0.12",
+      0.008
+     ],
+     "count_control": [
+      "count_control",
+      0.008
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.008
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.025
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.025
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.008
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.008
+     ]
+    }
+   ],
+   "123": [
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.12",
+      0.025
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.12",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.35",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqrR:0.35",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.35",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.35",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.35",
+      0.025
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "median_derivativeaxis:0.12",
+      0.008
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanL:0.35",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.35",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeaxis:0.12",
+      0.008
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.35",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.002
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.002
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.002
+     ]
+    }
+   ],
+   "2025": [
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqraxis:0.35",
+      0.008
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.35",
+      0.008
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.35",
+      0.008
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.35",
+      0.008
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.008
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.025
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "count_control": [
+      "count_control",
+      0.08
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.25
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.25
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrR:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrR:0.12",
+      0.25
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.002
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.12",
+      0.002
+     ],
+     "count_control": [
+      "count_control",
+      0.008
+     ],
+     "mean": [
+      "meanL:0.35",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.002
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.002
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.35",
+      0.002
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "median_derivativeL:0.35",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.008
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.025
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.025
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.025
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqrL:0.35",
+      0.25
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.25
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.25
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.25
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.35",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.8
+     ]
+    }
+   ],
+   "2026": [
+    {
+     "anchor": [
+      "anchor",
+      0.025
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqrL:0.35",
+      0.008
+     ],
+     "count_control": [
+      "count_control",
+      0.008
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.025
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.002
+     ],
+     "median_derivative": [
+      "median_derivativeR:0.12",
+      0.002
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanR:0.12",
+      0.002
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.008
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.35",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.008
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.25
+     ],
+     "any_raw_feature": [
+      "median_derivativeaxis:0.12",
+      0.25
+     ],
+     "count_control": [
+      "count_control",
+      0.25
+     ],
+     "mean": [
+      "meanR:0.12",
+      0.25
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.25
+     ],
+     "median_derivative": [
+      "median_derivativeaxis:0.12",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanaxis:0.12",
+      0.25
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.35",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrL:0.12",
+      0.25
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.25
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "replicate_derivative_iqraxis:0.35",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanL:0.12",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeR:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeaxis:0.12",
+      0.8
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.35",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqrL:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "meanL:0.35",
+      0.08
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanL:0.35",
+      0.08
+     ],
+     "median_shape": [
+      "median_shapeL:0.12",
+      0.08
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.12",
+      0.08
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.12",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqrL:0.12",
+      0.08
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqrR:0.12",
+      0.08
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.12",
+      0.08
+     ]
+    },
+    {
+     "anchor": [
+      "anchor",
+      0.08
+     ],
+     "any_raw_feature": [
+      "replicate_shape_iqraxis:0.12",
+      0.025
+     ],
+     "count_control": [
+      "count_control",
+      0.025
+     ],
+     "mean": [
+      "meanR:0.35",
+      0.002
+     ],
+     "median_shape": [
+      "median_shapeR:0.35",
+      0.025
+     ],
+     "median_derivative": [
+      "median_derivativeL:0.35",
+      0.25
+     ],
+     "derivative_of_mean": [
+      "derivative_of_meanL:0.35",
+      0.08
+     ],
+     "replicate_shape_iqr": [
+      "replicate_shape_iqraxis:0.12",
+      0.025
+     ],
+     "replicate_derivative_iqr": [
+      "replicate_derivative_iqraxis:0.12",
+      0.025
+     ],
+     "replicate_window_iqr": [
+      "replicate_window_iqraxis:0.35",
+      0.025
+     ]
+    }
+   ]
+  }
+ },
+ "named_family_holdout": {
+  "Acrylic": {
+   "n_items": 38,
+   "n_canonical_groups": 37,
+   "n_embargoed": 1,
+   "anchor_MAE_log10": 0.46837501877223486,
+   "selector_MAE_log10": 0.5271668042837263,
+   "selected": [
+    "median_shapeaxis:0.12",
+    0.002
+   ]
+  },
+  "Polyamide": {
+   "n_items": 6,
+   "n_canonical_groups": 6,
+   "n_embargoed": 0,
+   "anchor_MAE_log10": 0.14027279297781592,
+   "selector_MAE_log10": 0.22210684652171453,
+   "selected": [
+    "replicate_shape_iqrL:0.35",
+    0.08
+   ]
+  },
+  "Polyester": {
+   "n_items": 6,
+   "n_canonical_groups": 6,
+   "n_embargoed": 0,
+   "anchor_MAE_log10": 0.2745722819853542,
+   "selector_MAE_log10": 0.3099666243105377,
+   "selected": [
+    "replicate_shape_iqraxis:0.12",
+    0.25
+   ]
+  },
+  "Polyolefin": {
+   "n_items": 13,
+   "n_canonical_groups": 13,
+   "n_embargoed": 1,
+   "anchor_MAE_log10": 0.7386144597032652,
+   "selector_MAE_log10": 0.6942716619902346,
+   "selected": [
+    "median_derivativeaxis:0.12",
+    0.025
+   ]
+  },
+  "Polystyrene": {
+   "n_items": 12,
+   "n_canonical_groups": 9,
+   "n_embargoed": 0,
+   "anchor_MAE_log10": 0.564125638653959,
+   "selector_MAE_log10": 0.48680933961211337,
+   "selected": [
+    "derivative_of_meanR:0.35",
+    0.002
+   ]
+  }
+ }
+}

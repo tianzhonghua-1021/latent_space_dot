@@ -1,0 +1,237 @@
+{
+  "all_bath_rows": 204,
+  "parseable_bath_items": 196,
+  "unique_bath_iso_tokens": 181,
+  "current_bath_items_parseable": 124,
+  "rdkit": "2026.09.3",
+  "yang": {
+    "measured": 482,
+    "parsed": 482,
+    "raw_smiles": 252,
+    "unique_iso": 252,
+    "unique_noniso": 252,
+    "paper_strings": 135,
+    "log10_max_abs_rounding_error": 1.452228848286552e-07,
+    "missing_references": 0,
+    "exact": {
+      "exact_iso": {
+        "rows": 116,
+        "unique_noniso": 33
+      },
+      "exact_noniso": {
+        "rows": 123,
+        "unique_noniso": 34
+      },
+      "exact_name": {
+        "rows": 127,
+        "unique_noniso": 62
+      }
+    },
+    "retained": {
+      "1.001": {
+        "rows": 294,
+        "structures": 174,
+        "paper_strings": 97,
+        "log10_range": [
+          -3.3010299956639813,
+          4.672097857935717
+        ],
+        "structures_multiple_records": 50,
+        "median_multirecord_log10_range": 0.09180176010081875
+      },
+      "0.95": {
+        "rows": 290,
+        "structures": 170,
+        "paper_strings": 96,
+        "log10_range": [
+          -3.3010299956639813,
+          4.672097857935717
+        ],
+        "structures_multiple_records": 50,
+        "median_multirecord_log10_range": 0.09180176010081875
+      },
+      "0.9": {
+        "rows": 290,
+        "structures": 170,
+        "paper_strings": 96,
+        "log10_range": [
+          -3.3010299956639813,
+          4.672097857935717
+        ],
+        "structures_multiple_records": 50,
+        "median_multirecord_log10_range": 0.09180176010081875
+      },
+      "0.85": {
+        "rows": 290,
+        "structures": 170,
+        "paper_strings": 96,
+        "log10_range": [
+          -3.3010299956639813,
+          4.672097857935717
+        ],
+        "structures_multiple_records": 50,
+        "median_multirecord_log10_range": 0.09180176010081875
+      },
+      "0.8": {
+        "rows": 289,
+        "structures": 169,
+        "paper_strings": 95,
+        "log10_range": [
+          -3.3010299956639813,
+          4.672097857935717
+        ],
+        "structures_multiple_records": 50,
+        "median_multirecord_log10_range": 0.09180176010081875
+      },
+      "0.7": {
+        "rows": 285,
+        "structures": 167,
+        "paper_strings": 93,
+        "log10_range": [
+          -3.3010299956639813,
+          4.672097857935717
+        ],
+        "structures_multiple_records": 49,
+        "median_multirecord_log10_range": 0.09108046934733327
+      },
+      "0.6": {
+        "rows": 282,
+        "structures": 164,
+        "paper_strings": 92,
+        "log10_range": [
+          -3.3010299956639813,
+          4.672097857935717
+        ],
+        "structures_multiple_records": 49,
+        "median_multirecord_log10_range": 0.09108046934733327
+      },
+      "0.5": {
+        "rows": 274,
+        "structures": 158,
+        "paper_strings": 90,
+        "log10_range": [
+          -3.3010299956639813,
+          4.672097857935717
+        ],
+        "structures_multiple_records": 47,
+        "median_multirecord_log10_range": 0.09108046934733327
+      }
+    },
+    "condition_strings": 23
+  },
+  "dryad": {
+    "raw_published_sheet_rows": 999,
+    "positive_experimental_rows": 807,
+    "parseable_rows": 807,
+    "structures_capped": 601,
+    "resolved_ref_rows": 807,
+    "raw_ref_ids": 248,
+    "distinct_temperature_tokens": 11,
+    "distinct_pressure_tokens": 54,
+    "temperature_missing": 35,
+    "pressure_missing": 241,
+    "raw_log10_range": [
+      -5.920818753952375,
+      4.672097857935717
+    ],
+    "exact_capped_rows": 63,
+    "exact_capped_structures": 32,
+    "exact_name_rows": 39,
+    "exact_name_structures": 30,
+    "retained": {
+      "0.85": {
+        "rows": 716,
+        "structures": 550,
+        "paper_strings": 218,
+        "doi_resolved_rows": 3
+      },
+      "0.7": {
+        "rows": 687,
+        "structures": 533,
+        "paper_strings": 211,
+        "doi_resolved_rows": 3
+      },
+      "0.6": {
+        "rows": 667,
+        "structures": 516,
+        "paper_strings": 208,
+        "doi_resolved_rows": 3
+      }
+    }
+  },
+  "capped_combine": {
+    "0.85": {
+      "unique_combined": 628,
+      "unique_yang": 161,
+      "unique_dryad": 550,
+      "shared_capped": 83
+    },
+    "0.7": {
+      "unique_combined": 607,
+      "unique_yang": 156,
+      "unique_dryad": 533,
+      "shared_capped": 82
+    },
+    "0.6": {
+      "unique_combined": 588,
+      "unique_yang": 154,
+      "unique_dryad": 516,
+      "shared_capped": 82
+    }
+  },
+  "yang_blind": {
+    "positive_experimental_rows": 73,
+    "single_fragment_parsed_and_cappable": 47,
+    "isomeric_exact_overlap": 0,
+    "exact_noniso_overlap": 0,
+    "exact_capped_overlap": 0,
+    "morgan_under_0.7_both": 47
+  },
+  "source_provenance": {
+    "Yang2022": {
+      "doi": "10.22002/D1.20048",
+      "article_doi": "10.1126/sciadv.abn9545",
+      "archive_file": "all_datasets/datasetA_imputed_all.csv",
+      "source_file_sha256": "496df857061e09dcaee50c1aaeae931635cc53fe631ae1e040035569df0195b8",
+      "author_github_commit": "30981d71e1e3f12a057e009cd79f119bc659c7f5",
+      "archive_matches_github_bytes": true,
+      "dataset_license_api": "cc-zero"
+    },
+    "Shastry2024": {
+      "doi": "10.5061/dryad.5x69p8dbm",
+      "article_doi": "10.1016/j.memsci.2024.122563",
+      "dryad_version": 281147,
+      "raw_data_sha256": "6a5afa49c822b47fd6044e1d4662c80362fdc030daf343c99479daeb6de205e2",
+      "raw_references_sha256": "338ede497175e89f92dfcdd30088dddf39d3313578264846fffb5b902ed4e8b1",
+      "dataset_license_api": "CC0-1.0"
+    },
+    "Bath target": {
+      "doi": "10.15125/BATH-01709",
+      "source_git_commit": "41a4f0f0be81e208abc978e8ede9af6dfb2fbdb6",
+      "raw_metadata_sha256": "8c2e49de16cb32e201dc15ece2c1eb1fb6ff3ccb3a5610bb390f66916b0c7453"
+    }
+  },
+  "derived_training_only_sha256": {
+    "yang_structures_morgan_lt_0.70.csv": "7c73cc4c401ad70563c4d00efa7c72330bb1bc8d170a5612be0b5f6a510dbd1c",
+    "capped_combined_structures_morgan_lt_0.70.csv": "1d6e0fbe8781aabd4117ab191882b3617756ad79bdac3a0b186ff05207de2521"
+  },
+  "optional_sources": {
+    "DAM4CO2": {
+      "unique_positive_smiles_co2_pairs": 789,
+      "exact_matches_to_dryad_same_spelling_rounded_7_decimal": 786,
+      "eligible_independent": "no"
+    },
+    "PEBAX RNEW": {
+      "paired_ftir": true,
+      "num_polymer_chemistries": 1,
+      "polymer_type": "block copolymer",
+      "eligible_independent_unseen_homopolymer_r2": "no"
+    },
+    "Phan GC-MPNN supplement": {
+      "co2_measured_records": 697,
+      "co2_records_used_by_mirror_model": 644,
+      "p_exp_raw_to_log10_barrer_shift": 10,
+      "counts_admitted_to_default_transfer": 0
+    }
+  }
+}

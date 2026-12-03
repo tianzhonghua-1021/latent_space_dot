@@ -1,0 +1,192 @@
+{
+ "primary_direction_stability": {
+  "external_groups": 105,
+  "subsamples": 96,
+  "rank_correlation_P05_median_P95": [
+   0.8679155913640083,
+   0.953943475797822,
+   0.9887643985648642
+  ],
+  "support_median_Tanimoto": 0.3090185676392573,
+  "descriptive_spearman_vs_chemistry": {
+   "log heavy atom count": -0.15290667603146546,
+   "C fraction": 0.31179911672654737,
+   "N fraction": -0.09933120324503938,
+   "O fraction": -0.29035963546084215,
+   "F fraction": 0.09215577867940608,
+   "Si fraction": null,
+   "S fraction": -0.07605160252540967,
+   "Cl fraction": null,
+   "aromatic atom fraction": -0.4351857707483377,
+   "rotatable bond density": 0.42233400944485927,
+   "HBD density": -0.38563955142746925,
+   "HBA density": -0.2737837272188629,
+   "TPSA per heavy atom": -0.387005153592189,
+   "fraction sp3": 0.512912894619739,
+   "ring density": -0.37433260960367565,
+   "aromatic ring density": -0.4351857707483377,
+   "MolLogP per heavy atom": 0.558015327307199
+  },
+  "interpretation": "Perturb external training cohort with fixed hyperparameters; compare scores on fixed unlabeled Bath covariates. Associations are descriptive, correlated, and not causal."
+ },
+ "strict_060": {
+  "external_training": {
+   "external_n": 164,
+   "external_groups": 103,
+   "within_external_pooled_r2": 0.6828471734439799,
+   "RDKit_version": "2026.09.3",
+   "external_mix_weight_chem_descriptors": 0.7,
+   "regularization": 0.008,
+   "target_nearest_external_Tanimoto_min_median_max": [
+    0.18604651162790697,
+    0.280625,
+    0.5666666666666667
+   ]
+  },
+  "rank_correlation_vs_primary": 0.9509724932334612,
+  "canonical": {
+   "legacy_A": {
+    "mean_R2": 0.5178031108226667,
+    "seeds": [
+     0.5879862613644007,
+     0.5537843796690263,
+     0.49201284452800464,
+     0.48307649435496924,
+     0.47215557419693277
+    ],
+    "delta_vs_anchor": 0.0,
+    "CI90_delta": [
+     -7.714008739052808e-16,
+     3.954907762807323e-16
+    ]
+   },
+   "select_prior": {
+    "mean_R2": 0.5916331240250765,
+    "seeds": [
+     0.6089027142141945,
+     0.5832735245493141,
+     0.6180033398856413,
+     0.5503374866743223,
+     0.5976485548019101
+    ],
+    "delta_vs_anchor": 0.07383001320240974,
+    "CI90_delta": [
+     0.01896523314013042,
+     0.1444087984910887
+    ]
+   }
+  },
+  "chemical_blocks": {
+   "legacy_A": {
+    "mean_R2": 0.44532828858169327,
+    "seeds": [
+     0.4851549689372644,
+     0.5116723499476172,
+     0.4310057744645598,
+     0.316552341080225,
+     0.4822560084788001
+    ],
+    "delta_vs_anchor": 0.0,
+    "CI90_delta": [
+     -6.224362009822477e-16,
+     8.201898020815094e-16
+    ]
+   },
+   "select_prior": {
+    "mean_R2": 0.5398984702349363,
+    "seeds": [
+     0.5859980815032608,
+     0.5600732666244512,
+     0.5279453037307855,
+     0.5102304935919098,
+     0.515245205724274
+    ],
+    "delta_vs_anchor": 0.09457018165324296,
+    "CI90_delta": [
+     0.023165722984444453,
+     0.18721998645241486
+    ]
+   }
+  }
+ },
+ "strict_050": {
+  "external_training": {
+   "external_n": 158,
+   "external_groups": 97,
+   "within_external_pooled_r2": 0.7440400566069133,
+   "RDKit_version": "2026.09.3",
+   "external_mix_weight_chem_descriptors": 0.7,
+   "regularization": 0.008,
+   "target_nearest_external_Tanimoto_min_median_max": [
+    0.18604651162790697,
+    0.2727272727272727,
+    0.4878048780487805
+   ]
+  },
+  "rank_correlation_vs_primary": 0.7808270913325359,
+  "canonical": {
+   "legacy_A": {
+    "mean_R2": 0.5178031108226667,
+    "seeds": [
+     0.5879862613644007,
+     0.5537843796690263,
+     0.49201284452800464,
+     0.48307649435496924,
+     0.47215557419693277
+    ],
+    "delta_vs_anchor": 0.0,
+    "CI90_delta": [
+     -7.714008739052808e-16,
+     3.954907762807323e-16
+    ]
+   },
+   "select_prior": {
+    "mean_R2": 0.6010261804334689,
+    "seeds": [
+     0.6169351217766851,
+     0.5881905162609408,
+     0.6109812824935028,
+     0.6085610262700762,
+     0.58046295536614
+    ],
+    "delta_vs_anchor": 0.08322306961080225,
+    "CI90_delta": [
+     0.030826125456955622,
+     0.15821593079774848
+    ]
+   }
+  },
+  "chemical_blocks": {
+   "legacy_A": {
+    "mean_R2": 0.44532828858169327,
+    "seeds": [
+     0.4851549689372644,
+     0.5116723499476172,
+     0.4310057744645598,
+     0.316552341080225,
+     0.4822560084788001
+    ],
+    "delta_vs_anchor": 0.0,
+    "CI90_delta": [
+     -6.224362009822477e-16,
+     8.201898020815094e-16
+    ]
+   },
+   "select_prior": {
+    "mean_R2": 0.5270629444846293,
+    "seeds": [
+     0.5811229181179303,
+     0.534733963080527,
+     0.49588732271828184,
+     0.483549215165752,
+     0.5400213033406556
+    ],
+    "delta_vs_anchor": 0.08173465590293602,
+    "CI90_delta": [
+     0.022262593137099676,
+     0.1650573136537949
+    ]
+   }
+  }
+ }
+}
