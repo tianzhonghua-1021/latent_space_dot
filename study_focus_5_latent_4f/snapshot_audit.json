@@ -1,0 +1,509 @@
+{
+  "source_commit": "9218986b20eb091280555819399a18e371e64319",
+  "source_result_sha256": {
+    "4a": "90bc39e1b41cd08e0804f24eba9740e4071ff6ed1beda4548efa03fdf1899a3f",
+    "4b": "951942a055a30f8a1b980817714e9a7641ddee140d8aaed6d5239ff1ef8a48a7",
+    "4c": "0586107079db9fbd6b4abb9817a7d77ec5c6e9dd712ce2dcfd2d7433a30e5d9a",
+    "4d": "0a74a5d80ea2da48fd22d6635f61ad88966ae69c5d3cf65ac96f3ccec636e357",
+    "4e": "5b8baa501d8ded22d99112c8e497cb28953cd0ef049676b328b709cf2b5e7193",
+    "4f1": "021540f53f1b5a7e7064cda3be0e362fff944b32f71467ac27dc24babd90c7d2",
+    "4f2": "fd24500f959251c26bd57e987581da86f2599bb52d3d6cece93a594551012249"
+  },
+  "n_items": 124,
+  "n_groups": 116,
+  "seeds": [
+    40,
+    42,
+    123,
+    2025,
+    2026
+  ],
+  "results": {
+    "4a": {
+      "nested_selected_R2": 0.32923442693522487
+    },
+    "4b": {
+      "nested_selected_R2": 0.3749698167697911,
+      "benchmarks": {
+        "A: HD concat RBF": 0.3376916637287177,
+        "B: HD additive RBF": 0.39145480987095055,
+        "C: Ridge1 additive": 0.3906689095561747,
+        "D: Mixed fixed": 0.3576568522118028,
+        "E: Selective equal": 0.385418691684162,
+        "F: Selective weighted": 0.3749698167697911
+      }
+    },
+    "4c": {
+      "nested_selected_R2": 0.3744741778351554,
+      "benchmarks": {
+        "A: Ridge1 baseline": 0.39066890955620825,
+        "B: Shared-axis compression": 0.37010399771379243,
+        "C: Local FTIR axes": 0.38961106341604096,
+        "D: Conditional residual axes": 0.3930685394950021,
+        "E: Sparse complementary fusion": 0.3744741778351554
+      }
+    },
+    "4d": {
+      "FTIR full": {
+        "HD Linear": 0.23022264269707265,
+        "HD RBF": 0.18798475847334367,
+        "Ridge1 Linear": 0.21705876130046917,
+        "Ridge1 RBF": 0.223284861396567,
+        "Soft Linear": 0.2357207395808886,
+        "Soft RBF": 0.20672037013069086,
+        "Nested selected": 0.2160137608280565
+      },
+      "FTIR fine_core": {
+        "HD Linear": 0.2784357737600118,
+        "HD RBF": 0.2563998157354752,
+        "Ridge1 Linear": 0.2611077802262798,
+        "Ridge1 RBF": 0.2681419878833029,
+        "Soft Linear": 0.2814423675101369,
+        "Soft RBF": 0.2644681055568928,
+        "Nested selected": 0.24714588382437386
+      },
+      "FTIR fine_full": {
+        "HD Linear": 0.3431967698109018,
+        "HD RBF": 0.31086198339364,
+        "Ridge1 Linear": 0.3327256815696473,
+        "Ridge1 RBF": 0.33527485572172583,
+        "Soft Linear": 0.3375692539788669,
+        "Soft RBF": 0.31910048695969956,
+        "Nested selected": 0.30872680179276146
+      },
+      "RDKit": {
+        "HD Linear": 0.20295602737940416,
+        "HD RBF": 0.24889620397655063,
+        "Ridge1 Linear": 0.193259579590834,
+        "Ridge1 RBF": 0.21963580665773225,
+        "Soft Linear": 0.19909601823522638,
+        "Soft RBF": 0.23118935489773973,
+        "Nested selected": 0.22609114285621326
+      },
+      "Polymer": {
+        "HD Linear": 0.13419895606669288,
+        "HD RBF": 0.19898896859025722,
+        "Ridge1 Linear": 0.09554944303014208,
+        "Ridge1 RBF": 0.13608342076184396,
+        "Soft Linear": 0.11514146879590677,
+        "Soft RBF": 0.19236447519636796,
+        "Nested selected": 0.1830367375323028
+      },
+      "Chain": {
+        "HD Linear": 0.1253221811834588,
+        "HD RBF": 0.24562220513626293,
+        "Ridge1 Linear": 0.13853338828974834,
+        "Ridge1 RBF": 0.10561963135370116,
+        "Soft Linear": 0.14949807177495494,
+        "Soft RBF": 0.22934652815884818,
+        "Nested selected": 0.21179082591623458
+      }
+    },
+    "4e": {
+      "baseline_R2": [
+        0.230222643,
+        0.357059188
+      ],
+      "nested_R2": [
+        0.259908882,
+        0.378613591
+      ],
+      "nested_delta_CI95": [
+        [
+          -0.0246308544,
+          0.0671354317
+        ],
+        [
+          -0.00762514174,
+          0.0498853226
+        ]
+      ],
+      "anchor_removal_R2_in_FTIR_Chain": {
+        "1120.0": 0.250489526,
+        "1740.0": 0.293493541,
+        "3200.0": 0.298236386
+      },
+      "component_contrasts": [
+        {
+          "contrast": "1120-1200 | replace x1 | Fine residual - Coarse shape",
+          "delta_R2": -0.00340683212,
+          "CI95": [
+            -0.0387749188,
+            0.0314469033
+          ],
+          "candidate_R2": 0.328716545,
+          "reference_R2": 0.332123377
+        },
+        {
+          "contrast": "1120-1200 | replace x1 | Shape - Intensity",
+          "delta_R2": 0.0862253779,
+          "CI95": [
+            0.0292481091,
+            0.136534193
+          ],
+          "candidate_R2": 0.32911938,
+          "reference_R2": 0.242894003
+        },
+        {
+          "contrast": "1120-1200 | replace x1 | Intensity + shape - Shape",
+          "delta_R2": -0.0245657036,
+          "CI95": [
+            -0.0376999162,
+            -0.00549543801
+          ],
+          "candidate_R2": 0.304553677,
+          "reference_R2": 0.32911938
+        },
+        {
+          "contrast": "1120-1200 | replace x1 | Intensity + shape - Intensity",
+          "delta_R2": 0.0616596744,
+          "CI95": [
+            0.0155252555,
+            0.108195256
+          ],
+          "candidate_R2": 0.304553677,
+          "reference_R2": 0.242894003
+        },
+        {
+          "contrast": "1120-1200 | x8 | anchor - equal-energy control 3087-3166",
+          "delta_R2": 0.0447379049,
+          "CI95": [
+            0.0127276186,
+            0.0830161305
+          ],
+          "candidate_R2": 0.386018704,
+          "reference_R2": 0.341280799
+        },
+        {
+          "contrast": "1120-1200 | x8 | anchor - equal-energy control 512-592",
+          "delta_R2": 0.0305269481,
+          "CI95": [
+            -0.0139564492,
+            0.0735494847
+          ],
+          "candidate_R2": 0.386018704,
+          "reference_R2": 0.355491756
+        },
+        {
+          "contrast": "1120-1200 | x8 | anchor - equal-energy control 2506-2585",
+          "delta_R2": 0.0388520161,
+          "CI95": [
+            0.00350965543,
+            0.0659496629
+          ],
+          "candidate_R2": 0.386018704,
+          "reference_R2": 0.347166688
+        },
+        {
+          "contrast": "1120-1200 | x8 | anchor - equal-energy control 2116-2195",
+          "delta_R2": -0.0145621574,
+          "CI95": [
+            -0.0637703726,
+            0.0202733078
+          ],
+          "candidate_R2": 0.386018704,
+          "reference_R2": 0.400580862
+        },
+        {
+          "contrast": "1120-1200 | x8 | anchor - equal-energy control 699-778",
+          "delta_R2": 0.0613837353,
+          "CI95": [
+            0.0266812273,
+            0.0991197186
+          ],
+          "candidate_R2": 0.386018704,
+          "reference_R2": 0.324634969
+        },
+        {
+          "contrast": "1740-1800 | replace x1 | Fine residual - Coarse shape",
+          "delta_R2": 0.00491497509,
+          "CI95": [
+            -0.0162427064,
+            0.0317523581
+          ],
+          "candidate_R2": 0.299448989,
+          "reference_R2": 0.294534014
+        },
+        {
+          "contrast": "1740-1800 | replace x1 | Shape - Intensity",
+          "delta_R2": 0.011703028,
+          "CI95": [
+            -0.050583446,
+            0.0650011281
+          ],
+          "candidate_R2": 0.295695865,
+          "reference_R2": 0.283992837
+        },
+        {
+          "contrast": "1740-1800 | replace x1 | Intensity + shape - Shape",
+          "delta_R2": 0.016035312,
+          "CI95": [
+            -0.000659392964,
+            0.0389964602
+          ],
+          "candidate_R2": 0.311731177,
+          "reference_R2": 0.295695865
+        },
+        {
+          "contrast": "1740-1800 | replace x1 | Intensity + shape - Intensity",
+          "delta_R2": 0.02773834,
+          "CI95": [
+            -0.0167827287,
+            0.0689784837
+          ],
+          "candidate_R2": 0.311731177,
+          "reference_R2": 0.283992837
+        },
+        {
+          "contrast": "3200-3400 | replace x1 | Fine residual - Coarse shape",
+          "delta_R2": 0.0401779381,
+          "CI95": [
+            -0.016069531,
+            0.0813744059
+          ],
+          "candidate_R2": 0.272191505,
+          "reference_R2": 0.232013567
+        },
+        {
+          "contrast": "3200-3400 | replace x1 | Shape - Intensity",
+          "delta_R2": -0.0720280179,
+          "CI95": [
+            -0.127516113,
+            -0.025723915
+          ],
+          "candidate_R2": 0.254710387,
+          "reference_R2": 0.326738404
+        },
+        {
+          "contrast": "3200-3400 | replace x1 | Intensity + shape - Shape",
+          "delta_R2": 0.0362152482,
+          "CI95": [
+            0.00919887646,
+            0.0610973283
+          ],
+          "candidate_R2": 0.290925635,
+          "reference_R2": 0.254710387
+        },
+        {
+          "contrast": "3200-3400 | replace x1 | Intensity + shape - Intensity",
+          "delta_R2": -0.0358127696,
+          "CI95": [
+            -0.0740672402,
+            -0.00929835716
+          ],
+          "candidate_R2": 0.290925635,
+          "reference_R2": 0.326738404
+        }
+      ],
+      "AD": {
+        "top_error_items": [
+          {
+            "Item": "193",
+            "fraction_of_SSE": 0.209656642
+          },
+          {
+            "Item": "159",
+            "fraction_of_SSE": 0.119571361
+          },
+          {
+            "Item": "206",
+            "fraction_of_SSE": 0.0375275766
+          }
+        ],
+        "coverage": [
+          0.256451613,
+          0.49516129,
+          0.748387097,
+          0.906451613,
+          0.958064516,
+          1.0
+        ],
+        "quartile_MAE": [
+          0.377961487,
+          0.43655799,
+          0.828352909,
+          0.860420286
+        ],
+        "tail_error_share": [
+          0.439932496,
+          0.479906488,
+          0.0801610159
+        ]
+      }
+    },
+    "4f1": {
+      "combined_structure_R2": {
+        "Source HD": 0.3399660627909097,
+        "Measured oracle": 0.19840227858635842,
+        "PCA1 Linear": 0.16859243146424138,
+        "PCA1 RBF": 0.17936581400268486,
+        "PCA3 Linear": 0.2045989448072903,
+        "PCA3 RBF": 0.2100162753508945,
+        "HD Linear": 0.2516720587484124,
+        "HD RBF": 0.24776352498876966,
+        "Recovery-selected": 0.2126622082175887
+      },
+      "combined_structure_CI95_vs_HD": {
+        "Source HD": [
+          0.0,
+          0.0
+        ],
+        "Measured oracle": [
+          -0.3810546077502291,
+          0.006087724496838384
+        ],
+        "PCA1 Linear": [
+          -0.26236766771554265,
+          -0.04981932443349063
+        ],
+        "PCA1 RBF": [
+          -0.24640446635122087,
+          -0.060917180818046805
+        ],
+        "PCA3 Linear": [
+          -0.22022363402608144,
+          -0.030017108847048394
+        ],
+        "PCA3 RBF": [
+          -0.20904759993812427,
+          -0.03976340571130865
+        ],
+        "HD Linear": [
+          -0.15956909992636403,
+          0.016633394659426457
+        ],
+        "HD RBF": [
+          -0.1498067622790236,
+          -0.009187917425234483
+        ],
+        "Recovery-selected": [
+          -0.20779223277734657,
+          -0.03462763912688896
+        ]
+      },
+      "AD": {
+        "top_error_items": [
+          {
+            "Item": "193",
+            "fraction_of_SSE": 0.24636420750186788
+          },
+          {
+            "Item": "159",
+            "fraction_of_SSE": 0.0689579952356734
+          },
+          {
+            "Item": "107",
+            "fraction_of_SSE": 0.0589061396108856
+          }
+        ],
+        "coverage": [
+          0.2806451612903226,
+          0.5258064516129032,
+          0.7435483870967742,
+          0.9096774193548388,
+          0.9516129032258064,
+          1.0
+        ],
+        "quartile_MAE": [
+          0.6298160556584119,
+          0.653924501500264,
+          0.546488487354887,
+          1.0635634127792488
+        ],
+        "tail_error_share": [
+          0.5248557568043806,
+          0.3064785239592517,
+          0.1686657192363678
+        ]
+      },
+      "combined_structure_R2_spectral_recovery_selected": {
+        "1120-1200": 0.4688827524955788,
+        "1740-1800": 0.18647217513314462,
+        "3200-3400": 0.5428061897054248
+      }
+    },
+    "4f2": {
+      "combined_structure_R2": {
+        "Source HD": 0.33996606279090996,
+        "Y-axis soft": 0.33622614724297983,
+        "Control soft": 0.2853323162158327,
+        "Anchor only": 0.3034769244832814,
+        "Anchor soft": 0.3357689186231235,
+        "Nested selected": 0.3034532068906478
+      },
+      "combined_structure_CI95_vs_HD": {
+        "Source HD": [
+          0.0,
+          0.0
+        ],
+        "Y-axis soft": [
+          -0.032217881425250346,
+          0.029898547036065568
+        ],
+        "Control soft": [
+          -0.13430018462056656,
+          -0.004471644657599756
+        ],
+        "Anchor only": [
+          -0.14275437048011097,
+          0.021930386968727077
+        ],
+        "Anchor soft": [
+          -0.041919295605471904,
+          0.021888645253524915
+        ],
+        "Nested selected": [
+          -0.1094221273956254,
+          0.007729146565297828
+        ]
+      },
+      "AD": {
+        "top_error_items": [
+          {
+            "Item": "193",
+            "fraction_of_SSE": 0.21682913866391307
+          },
+          {
+            "Item": "159",
+            "fraction_of_SSE": 0.06299963717614739
+          },
+          {
+            "Item": "107",
+            "fraction_of_SSE": 0.054128152998793436
+          }
+        ],
+        "coverage": [
+          0.2806451612903226,
+          0.5258064516129032,
+          0.7435483870967742,
+          0.9096774193548388,
+          0.9516129032258064,
+          1.0
+        ],
+        "quartile_MAE": [
+          0.5361355854869596,
+          0.4805390997371948,
+          0.592917759812679,
+          1.0628459775306092
+        ],
+        "tail_error_share": [
+          0.44231060239064207,
+          0.45604107155250767,
+          0.10164832605685037
+        ]
+      },
+      "all_structure_joint_spectral_similarity": {
+        "Source HD": 0.12053799899138466,
+        "Y-axis soft": 0.16263817727154753,
+        "Control soft": 0.16622907365408549,
+        "Anchor only": 0.4209986579666956,
+        "Anchor soft": 0.34331322221133115,
+        "Nested selected": 0.26301291900082835
+      },
+      "combined_anchor_vs_control_CI95": [
+        0.00787958132828686,
+        0.12140126410179755
+      ]
+    }
+  }
+}
