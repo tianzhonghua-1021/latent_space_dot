@@ -1,0 +1,119 @@
+{
+ "description": "Updates both weighted fullW and historical legacy/residual/transfer FTIR paths. Keeps fine, dedicated band & other covariates intact. Original kernel total trace preserved in legacy paths.",
+ "presets": {
+  "equal_core": [
+   1,
+   1
+  ],
+  "weaker_core": [
+   4,
+   2
+  ]
+ },
+ "canonical": {
+  "locked_R3": {
+   "mean_r2": 0.6394066752365947,
+   "by_seed_r2": [
+    0.704303562629699,
+    0.6008769865977525,
+    0.6728660171979635,
+    0.5493717957544217,
+    0.6696150140031367
+   ],
+   "mae": 0.5171349888686918,
+   "delta_r2_from_locked": 0.0,
+   "paired_fixed_OOF_delta_CI90": [
+    0.0,
+    0.0
+   ],
+   "simultaneous_one_sided_95_lower_delta": null
+  },
+  "equal_core": {
+   "mean_r2": 0.6244389579619887,
+   "by_seed_r2": [
+    0.6938225372096003,
+    0.5715315665644252,
+    0.6303625947391922,
+    0.5905316213209761,
+    0.6359464699757493
+   ],
+   "mae": 0.5266546037190949,
+   "delta_r2_from_locked": -0.014967717274605996,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.03703220100361166,
+    0.019848821010191173
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.03703220100361166
+  },
+  "weaker_core": {
+   "mean_r2": 0.6412896437288038,
+   "by_seed_r2": [
+    0.70810945860034,
+    0.5942772835966981,
+    0.6606403686581,
+    0.5789845205060095,
+    0.6644365872828715
+   ],
+   "mae": 0.5153948579252389,
+   "delta_r2_from_locked": 0.0018829684922091472,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.007553402079250735,
+    0.017572894558330564
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.020181515236796517
+  }
+ },
+ "chemical": {
+  "locked_R3": {
+   "mean_r2": 0.5961798672628317,
+   "by_seed_r2": [
+    0.6439659056100274,
+    0.582895234077075,
+    0.6036647774498591,
+    0.5643879293551728,
+    0.5859854898220244
+   ],
+   "mae": 0.5689388524275387,
+   "delta_r2_from_locked": 0.0,
+   "paired_fixed_OOF_delta_CI90": [
+    0.0,
+    0.0
+   ],
+   "simultaneous_one_sided_95_lower_delta": null
+  },
+  "equal_core": {
+   "mean_r2": 0.5726928007711011,
+   "by_seed_r2": [
+    0.6234014948364279,
+    0.5494935977045755,
+    0.5753924606904874,
+    0.5512862966933305,
+    0.563890153930684
+   ],
+   "mae": 0.5805815130912514,
+   "delta_r2_from_locked": -0.0234870664917306,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.04504083471134196,
+    0.002931663177772171
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.04514503063643515
+  },
+  "weaker_core": {
+   "mean_r2": 0.5858140376507655,
+   "by_seed_r2": [
+    0.6354860239936786,
+    0.5735056634629163,
+    0.5859969444226827,
+    0.5553976020686237,
+    0.5786839543059259
+   ],
+   "mae": 0.5745334695278871,
+   "delta_r2_from_locked": -0.010365829612066224,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.020707632913085517,
+    0.00048541528445874795
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.03202379375677077
+  }
+ }
+}
