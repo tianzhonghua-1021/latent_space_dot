@@ -52,11 +52,12 @@ if 'AD' in R:
     x.legend(frameon=False,fontsize=7)
 x.set_xlabel('Nearest Bath Morgan similarity (bin mean)');x.set_ylabel(r'MAE (log$_{10}$ Barrer)')
 x=panel(5,'Triangle sensitivity to eligibility')
-kk=['primary','one_conformer','original_screen'];labs=['Strict N3 + 3 conf.','Strict N3 + 1 conf.','Repeat-unit screen + 3 conf.']
-for i,k in enumerate(kk):
-    v=rr[k]
+plotlist=[('Strict N3 + N5',rr['primary']),('Repeat-unit screen only',rr['original_screen'])]
+if 'n3_exploratory' in Z:
+    plotlist += [('N3 only, matched*',Z['n3_exploratory']['N3_matched']),('N3 only, expanded*',Z['n3_exploratory']['N3_expanded'])]
+for i,(lab,v) in enumerate(plotlist):
     if 'metrics' not in v:continue
-    p=v['metrics']['triangle_RBF'];x.hlines(i,*p['delta_R2_CI95'],lw=1.2,color=C[3]);x.scatter([p['delta_R2']],[i],c=C[0],s=24)
-x.axvline(0,lw=.8,ls='--',color='gray');x.set_xlabel('ΔR² (95% CI)')
-x.set_yticks(range(3),[f'{n} (n={rr[k]["n"]})' for n,k in zip(labs,kk)],fontsize=7.6);x.invert_yaxis()
+    p=v['metrics']['triangle_RBF'];x.hlines(i,*p['delta_R2_CI95'],lw=1.2,color=C[3]);x.scatter([p['delta_R2']],[i],c=C[0] if i<2 else C[2],s=24)
+x.axvline(0,lw=.8,ls='--',color='gray');x.set_xlabel('ΔR² (95% CI); * exploratory')
+x.set_yticks(range(len(plotlist)),[f'{lab} (n={v["n"]})' for lab,v in plotlist],fontsize=7.6);x.invert_yaxis()
 fig.savefig(P/'evaluation.png',dpi=600,facecolor='white')
