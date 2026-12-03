@@ -22,5 +22,6 @@ python round2/confirm_transfer.py --source ../source_latent --external /path/ext
   --external_strict /path/ext60/capped_combined_structures_morgan_lt_0.60.csv
 python round2/prior_stability.py --source ../source_latent --external /path/ext70/yang_structures_morgan_lt_0.70.csv \
   --external_060 /path/ext60/yang_structures_morgan_lt_0.60.csv --external_050 /path/ext50/yang_structures_morgan_lt_0.50.csv
+python round2/confidence_sensitivity.py --source ../source_latent --external /path/ext70/yang_structures_morgan_lt_0.70.csv
 python round2/figures_round2.py
 ```

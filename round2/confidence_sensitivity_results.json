@@ -1,0 +1,21 @@
+{
+ "level_sensitivity": {
+  "0.9": {
+   "canonical": 0.02984517922701943,
+   "chemical_blocks": 0.03773772875228301
+  },
+  "0.925": {
+   "canonical": 0.02261486174854868,
+   "chemical_blocks": 0.030507411273812263
+  },
+  "0.95": {
+   "canonical": 0.014738976863431397,
+   "chemical_blocks": 0.022631526388694978
+  },
+  "0.975": {
+   "canonical": 4.821527640479217e-05,
+   "chemical_blocks": 0.007940764801668374
+  }
+ },
+ "interpretation": "One-sided simultaneous group-bootstrap lower bounds for two designs on the same fixed set of predictions. Above-90 levels are diagnostic sensitivity, not a new primary threshold or independent confirmation."
+}
