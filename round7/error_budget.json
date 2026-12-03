@@ -1,0 +1,218 @@
+{
+ "purpose": "Retrospective triage using locked OOF outcomes. Error removal is an oracle accounting identity, not a model, experiment, test-label repair, useful group count guarantee, or prospective inference rule.",
+ "canonical": {
+  "baseline_R2": 0.6394066752365946,
+  "fraction_current_SSE_needed_for_0_70": 0.16803784374866684,
+  "fraction_SSE_unexplained_by_perfect_PVA_group_needed": 0.08345767456733846,
+  "perfect_PVA_containing_group_R2_oracle": 0.6726828738014008,
+  "largest_existing_errors": [
+   {
+    "items": [
+     "193"
+    ],
+    "families": {
+     "Other": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.09228179303274577,
+    "oracle_R2_gain": 0.03327619856480626
+   },
+   {
+    "items": [
+     "206"
+    ],
+    "families": {
+     "Other": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.054647572898011455,
+    "oracle_R2_gain": 0.019705550001544517
+   },
+   {
+    "items": [
+     "165"
+    ],
+    "families": {
+     "Polyolefin": 1
+    },
+    "dominant_residual_sign": "under",
+    "SSE_fraction": 0.052517435944154776,
+    "oracle_R2_gain": 0.018937436835151943
+   },
+   {
+    "items": [
+     "8"
+    ],
+    "families": {
+     "Other": 1
+    },
+    "dominant_residual_sign": "under",
+    "SSE_fraction": 0.05111936091967565,
+    "oracle_R2_gain": 0.018433300313806338
+   },
+   {
+    "items": [
+     "107"
+    ],
+    "families": {
+     "Other": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.03592934170937293,
+    "oracle_R2_gain": 0.012955880783543282
+   },
+   {
+    "items": [
+     "188"
+    ],
+    "families": {
+     "Polyolefin": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.028434073239659435,
+    "oracle_R2_gain": 0.01025313700605497
+   },
+   {
+    "items": [
+     "148"
+    ],
+    "families": {
+     "Acrylic": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.02742022267507887,
+    "oracle_R2_gain": 0.009887549260159608
+   },
+   {
+    "items": [
+     "99"
+    ],
+    "families": {
+     "Polyester": 1
+    },
+    "dominant_residual_sign": "under",
+    "SSE_fraction": 0.026732737076412418,
+    "oracle_R2_gain": 0.009639646542409511
+   }
+  ],
+  "minimum_n_current_groups_to_hit_0_70_if_error_zero_elsewhere_unchanged": 3
+ },
+ "chemical": {
+  "baseline_R2": 0.5961798672628318,
+  "fraction_current_SSE_needed_for_0_70": 0.25709498937919695,
+  "fraction_SSE_unexplained_by_perfect_PVA_group_needed": 0.1811006502355824,
+  "perfect_PVA_containing_group_R2_oracle": 0.6336546120273455,
+  "largest_existing_errors": [
+   {
+    "items": [
+     "193"
+    ],
+    "families": {
+     "Other": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.09280058552430989,
+    "oracle_R2_gain": 0.03747474476451375
+   },
+   {
+    "items": [
+     "159"
+    ],
+    "families": {
+     "Other": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.07297306064200106,
+    "oracle_R2_gain": 0.02946799103469029
+   },
+   {
+    "items": [
+     "165"
+    ],
+    "families": {
+     "Polyolefin": 1
+    },
+    "dominant_residual_sign": "under",
+    "SSE_fraction": 0.05251011179521786,
+    "oracle_R2_gain": 0.021204640315188417
+   },
+   {
+    "items": [
+     "87",
+     "92",
+     "93",
+     "96",
+     "97",
+     "98"
+    ],
+    "families": {
+     "Polyester": 5,
+     "Other": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.039104613994158266,
+    "oracle_R2_gain": 0.015791230413756716
+   },
+   {
+    "items": [
+     "45",
+     "46",
+     "47",
+     "48",
+     "53",
+     "54"
+    ],
+    "families": {
+     "Polyamide": 6
+    },
+    "dominant_residual_sign": "under",
+    "SSE_fraction": 0.037546076711096825,
+    "oracle_R2_gain": 0.015161861681235018
+   },
+   {
+    "items": [
+     "129",
+     "136",
+     "138",
+     "139",
+     "140",
+     "142",
+     "143",
+     "151",
+     "154",
+     "155"
+    ],
+    "families": {
+     "Acrylic": 9,
+     "Polyolefin": 1
+    },
+    "dominant_residual_sign": "under",
+    "SSE_fraction": 0.03704682661787073,
+    "oracle_R2_gain": 0.014960254442319413
+   },
+   {
+    "items": [
+     "8"
+    ],
+    "families": {
+     "Other": 1
+    },
+    "dominant_residual_sign": "under",
+    "SSE_fraction": 0.03690208868485045,
+    "oracle_R2_gain": 0.01490180635099506
+   },
+   {
+    "items": [
+     "107"
+    ],
+    "families": {
+     "Other": 1
+    },
+    "dominant_residual_sign": "over",
+    "SSE_fraction": 0.031179478878204703,
+    "oracle_R2_gain": 0.012590901299272355
+   }
+  ],
+  "minimum_n_current_groups_to_hit_0_70_if_error_zero_elsewhere_unchanged": 4
+ }
+}

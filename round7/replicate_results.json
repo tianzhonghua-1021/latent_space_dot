@@ -1,0 +1,389 @@
+{
+ "interpretation": "Same fixed full cohort as R3. Predictions are per Item; replicate count cannot become more labels or raise the weight of an Item.",
+ "cohort_audit": {
+  "raw_hash_matches": {
+   "Dataset.csv": "matches_after_CRLF_normalization",
+   "graphs.csv": "matches_after_CRLF_normalization"
+  },
+  "verified_original_FTIR_files": 860,
+  "raw_target_matches_all_items": true,
+  "n_exact_cross_group_rows_by_modality": {
+   "full": 0,
+   "rdkit": 14,
+   "polymer": 0,
+   "chain": 0
+  },
+  "n_cross_group_FTIR_pearson_gt_0p98": 8,
+  "proxy_groups_with_distinct_source_names": 7,
+  "spectra_count_target_spearman": -0.2009015875794603,
+  "spectrum_count_used_as_feature": false,
+  "min_target_polymer_public_source_name": "Poly(vinyl alcohol), PVOH, PVA",
+  "n_family_by_source_label": {
+   "Other": 41,
+   "Polyolefin": 13,
+   "Acrylic": 38,
+   "Polyacetal": 1,
+   "Fluoropolymer": 3,
+   "Polystyrene": 12,
+   "Polysulfone": 2,
+   "Polyvinyl": 1,
+   "Polyamide": 6,
+   "Phenolic": 1,
+   "Polyester": 6
+  },
+  "n_spectra": 811,
+  "n_items_one_spectrum": 28,
+  "spectra_per_item_quantiles": [
+   1.0,
+   2.0,
+   4.0,
+   8.0,
+   42.0
+  ],
+  "maximum_mean_spectrum_discrepancy": 5.00000019165725e-09,
+  "processed_exact_cross_item_pairs": 0
+ },
+ "seed_order": [
+  981,
+  2761,
+  6577,
+  12031,
+  84421
+ ],
+ "canonical": {
+  "against_locked": {
+   "locked": {
+    "mean_r2": 0.6394066752365947,
+    "by_seed_r2": [
+     0.704303562629699,
+     0.6008769865977525,
+     0.6728660171979635,
+     0.5493717957544217,
+     0.6696150140031367
+    ],
+    "mae": 0.5171349888686918,
+    "delta_r2_from_locked": 0.0,
+    "paired_fixed_OOF_delta_CI90": [
+     0.0,
+     0.0
+    ],
+    "simultaneous_one_sided_95_lower_delta": null
+   },
+   "mean": {
+    "mean_r2": 0.6387628014600214,
+    "by_seed_r2": [
+     0.7043177842673053,
+     0.5992962918395304,
+     0.6723970746227605,
+     0.5484474138155505,
+     0.6693554427549602
+    ],
+    "mae": 0.5174234866358874,
+    "delta_r2_from_locked": -0.0006438737765732672,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0011924318222718362,
+     0.00012147117440751925
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.002671323195344594
+   },
+   "repeat": {
+    "mean_r2": 0.6387773861204769,
+    "by_seed_r2": [
+     0.7043006433762238,
+     0.6003627735334722,
+     0.672340608969622,
+     0.5481067342861619,
+     0.6687761704369048
+    ],
+    "mae": 0.5172643086957943,
+    "delta_r2_from_locked": -0.0006292891161178149,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0010924415768410398,
+     4.1150798743787946e-05
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.0026567385348891417
+   },
+   "count": {
+    "mean_r2": 0.6396974384402666,
+    "by_seed_r2": [
+     0.7018542453357979,
+     0.6019930524057079,
+     0.6737412112961951,
+     0.5511804515348173,
+     0.669718231628815
+    ],
+    "mae": 0.5179824996712279,
+    "delta_r2_from_locked": 0.00029076320367193986,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0015417006292089747,
+     0.0020430909288248213
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.001736686215099387
+   },
+   "spread": {
+    "mean_r2": 0.6388654526956965,
+    "by_seed_r2": [
+     0.7017516513556292,
+     0.6005844127008203,
+     0.6714664889143006,
+     0.548327627377986,
+     0.6721970831297464
+    ],
+    "mae": 0.5175657436454429,
+    "delta_r2_from_locked": -0.0005412225408981675,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.002039286294745588,
+     0.0016511488143939415
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.0025686719596694943
+   },
+   "joint": {
+    "mean_r2": 0.6383750798758117,
+    "by_seed_r2": [
+     0.7018936016740337,
+     0.6001754983400842,
+     0.6711936677628971,
+     0.5473734138846214,
+     0.6712392177174218
+    ],
+    "mae": 0.5176579158171571,
+    "delta_r2_from_locked": -0.0010315953607830108,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0026057363365713272,
+     0.0013247748914785608
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.0030590447795543377
+   }
+  },
+  "repeat_vs_matched_mean": {
+   "mean_r2": 0.6387773861204769,
+   "by_seed_r2": [
+    0.7043006433762238,
+    0.6003627735334722,
+    0.672340608969622,
+    0.5481067342861619,
+    0.6687761704369048
+   ],
+   "mae": 0.5172643086957943,
+   "delta_r2_from_locked": 1.4584660455452259e-05,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.00030145113835297686,
+    0.000275941477828124
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.0003014511383529769
+  },
+  "diagnostics": {
+   "mean_extra_arm_weight": {
+    "mean": 0.02012384543974771,
+    "repeat": 0.02137387683590913,
+    "count": 0.047551155623773995,
+    "spread": 0.02731889749538685,
+    "joint": 0.043774642610867526
+   },
+   "repeat_raw_mean_raw_kernel_alignment_median": 0.9409719075768408,
+   "distinct_replicate_RBF_similarity_median_of_fold_medians": 0.5204196006515969,
+   "nearest_training_support_error": {
+    "lower": {
+     "n_seed_items": 207,
+     "locked_mae": 0.6775354140980612,
+     "repeat_mae": 0.6778410929499273
+    },
+    "middle": {
+     "n_seed_items": 206,
+     "locked_mae": 0.5136497073245693,
+     "repeat_mae": 0.5138689554715001
+    },
+    "higher": {
+     "n_seed_items": 207,
+     "locked_mae": 0.36020300807453604,
+     "repeat_mae": 0.3600664749933742
+    }
+   },
+   "by_replicate_count": {
+    "1": {
+     "n_items": 28,
+     "locked_mae": 0.5249674071351146,
+     "repeat_mae": 0.5249459826098506
+    },
+    "2-4": {
+     "n_items": 38,
+     "locked_mae": 0.5044898438703634,
+     "repeat_mae": 0.5045728036770982
+    },
+    "5+": {
+     "n_items": 58,
+     "locked_mae": 0.5216385716010474,
+     "repeat_mae": 0.5218710383702231
+    }
+   }
+  }
+ },
+ "chemical": {
+  "against_locked": {
+   "locked": {
+    "mean_r2": 0.5961798672628317,
+    "by_seed_r2": [
+     0.6439659056100274,
+     0.582895234077075,
+     0.6036647774498591,
+     0.5643879293551728,
+     0.5859854898220244
+    ],
+    "mae": 0.5689388524275387,
+    "delta_r2_from_locked": 0.0,
+    "paired_fixed_OOF_delta_CI90": [
+     0.0,
+     0.0
+    ],
+    "simultaneous_one_sided_95_lower_delta": null
+   },
+   "mean": {
+    "mean_r2": 0.5951393825802352,
+    "by_seed_r2": [
+     0.6434825635925796,
+     0.5815549711368619,
+     0.6047077899498617,
+     0.5624850897536018,
+     0.5834664984682707
+    ],
+    "mae": 0.5695068375220708,
+    "delta_r2_from_locked": -0.001040484682596432,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0017403777841466944,
+     -0.00035785739853959564
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.0031405406073332807
+   },
+   "repeat": {
+    "mean_r2": 0.5949543699168741,
+    "by_seed_r2": [
+     0.6428372279645053,
+     0.5815322268893864,
+     0.6030203115246131,
+     0.5617047252818199,
+     0.5856773579240453
+    ],
+    "mae": 0.5695335209392207,
+    "delta_r2_from_locked": -0.0012254973459575602,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0020864192312725896,
+     -0.00023033788450449013
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.003325553270694409
+   },
+   "count": {
+    "mean_r2": 0.5956377071767747,
+    "by_seed_r2": [
+     0.6438442944964082,
+     0.5821512285255955,
+     0.6039389956684171,
+     0.5632271568690121,
+     0.5850268603244406
+    ],
+    "mae": 0.5696352703001939,
+    "delta_r2_from_locked": -0.0005421600860570086,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0026225022989479884,
+     0.0012811489821954955
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.0026422160107938573
+   },
+   "spread": {
+    "mean_r2": 0.5954747756291938,
+    "by_seed_r2": [
+     0.6435229889409491,
+     0.5826334637334025,
+     0.6050562454839896,
+     0.5619299650923373,
+     0.5842312148952904
+    ],
+    "mae": 0.5693540382308148,
+    "delta_r2_from_locked": -0.0007050916336378554,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0017505190234421374,
+     0.0008214341362579903
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.002805147558374704
+   },
+   "joint": {
+    "mean_r2": 0.594353536777386,
+    "by_seed_r2": [
+     0.6426921836044432,
+     0.5815059266629425,
+     0.60418934615091,
+     0.5594772876646023,
+     0.5839029398040323
+    ],
+    "mae": 0.5698344460679972,
+    "delta_r2_from_locked": -0.0018263304854456708,
+    "paired_fixed_OOF_delta_CI90": [
+     -0.0030160059347335354,
+     -7.04414495656102e-05
+    ],
+    "simultaneous_one_sided_95_lower_delta": -0.0039263864101825195
+   }
+  },
+  "repeat_vs_matched_mean": {
+   "mean_r2": 0.5949543699168741,
+   "by_seed_r2": [
+    0.6428372279645053,
+    0.5815322268893864,
+    0.6030203115246131,
+    0.5617047252818199,
+    0.5856773579240453
+   ],
+   "mae": 0.5695335209392207,
+   "delta_r2_from_locked": -0.0001850126633611282,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.0008958677639050062,
+    0.0007404986357935644
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.0008958677639050063
+  },
+  "diagnostics": {
+   "mean_extra_arm_weight": {
+    "mean": 0.02725056850994438,
+    "repeat": 0.027593235891787294,
+    "count": 0.040385772483230394,
+    "spread": 0.02352367228973286,
+    "joint": 0.04472026516185889
+   },
+   "repeat_raw_mean_raw_kernel_alignment_median": 0.9407498072673567,
+   "distinct_replicate_RBF_similarity_median_of_fold_medians": 0.5252887399056163,
+   "nearest_training_support_error": {
+    "lower": {
+     "n_seed_items": 207,
+     "locked_mae": 0.7160233036739019,
+     "repeat_mae": 0.7169305191030483
+    },
+    "middle": {
+     "n_seed_items": 206,
+     "locked_mae": 0.5743392364073906,
+     "repeat_mae": 0.5751704726425575
+    },
+    "higher": {
+     "n_seed_items": 207,
+     "locked_mae": 0.41648010601282054,
+     "repeat_mae": 0.41652680272279713
+    }
+   },
+   "by_replicate_count": {
+    "1": {
+     "n_items": 28,
+     "locked_mae": 0.5588766912053935,
+     "repeat_mae": 0.5595605622760623
+    },
+    "2-4": {
+     "n_items": 38,
+     "locked_mae": 0.5087197137502357,
+     "repeat_mae": 0.5093506578666344
+    },
+    "5+": {
+     "n_items": 58,
+     "locked_mae": 0.6132503659440486,
+     "repeat_mae": 0.6137782043758883
+    }
+   }
+  }
+ }
+}
