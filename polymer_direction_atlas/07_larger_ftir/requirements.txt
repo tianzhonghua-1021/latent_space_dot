@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy
+pandas
+rdkit==2026.9.3
+scikit-learn
+matplotlib
+threadpoolctl
