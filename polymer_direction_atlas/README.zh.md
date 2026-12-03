@@ -12,3 +12,4 @@
 - [01｜先联合还是先找轴](01_joint_vs_separate/README.zh.md)：同维数比较、强模型分支替换及回投。原仓库只读。
 - [02｜模态补充与替代](02_component_recovery/README.zh.md)：冻结五合一分数、全子集重训、轴分数替代与 R11 复核。
 - [03｜回到光谱和链构象特征](03_feature_backmapping/README.zh.md)：Fine 波段内剔除、Chain 接触图加回，以及化学簇泛化诊断。
+- [04｜预测瓶颈诊断](04_bottleneck_diagnosis/README.zh.md)：表征维数、模型能力、训练量、化学覆盖和剩余误差。
