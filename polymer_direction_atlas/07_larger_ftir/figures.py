@@ -15,7 +15,7 @@ def draw(ax,J):
     for s,o,c in zip(names,[-.14,.14],COL):
         vals=[S[s]['scores'][k]['R2'] for k in q]
         ax[0].bar(u+o,vals,.27,color=c,label=s)
-    ax[0].set_xticks(u,['PCA 5','Separate 5','Joint 5','Late 1','Full linear']);ax[0].set_ylabel('Held-out R²');ax[0].legend(ncol=2,frameon=False)
+    ax[0].set_xticks(u,['PCA 5','Separate 5','Joint 5','Late 1','Full linear']);ax[0].set_ylabel('Held-out R²');ax[0].legend(ncol=2,frameon=False,loc='upper left')
     ax[0].axhline(0,lw=.5,c='grey')
     C=['without_full','without_fine','without_rdkit','without_polymer','without_chain','not_band','no_FWHM']
     N=['Full IR','Fine IR','RDKit','Polymer','Chain','1500–1800','Fine FWHM']
