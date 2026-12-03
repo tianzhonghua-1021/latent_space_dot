@@ -1,6 +1,6 @@
 # CO₂ permeability: five-view grouped benchmark
 
-Read [round 2: externally supervised structure axis](round2/REPORT.zh.md) for the current result. The axis passes paired 90% internal criteria in two split designs, but overall R² is below 0.70 and no independent paired FTIR/CO₂ cohort has confirmed it. [Round 1 report](REPORT.zh.md), [frozen evaluation protocol](PROTOCOL.md), and [baseline artifacts](results/) remain available.
+Latest: [round 3 model and evidence guide](round3/METHODS_AND_FIGURES.zh.md). Read [round 2: externally supervised structure axis](round2/REPORT.zh.md) for the current result. The axis passes paired 90% internal criteria in two split designs, but overall R² is below 0.70 and no independent paired FTIR/CO₂ cohort has confirmed it. [Round 1 report](REPORT.zh.md), [frozen evaluation protocol](PROTOCOL.md), and [baseline artifacts](results/) remain available.
 
 ## Reproduce
 
