@@ -1,0 +1,4705 @@
+{
+ "source": {
+  "commit": "6e1e68dfd94b000791458235d42dea3dac38ccf0",
+  "4f4_SHA256": "a17212848e4f36972f052b1b58ba3e881f6a9ade6142188aff258090481e805a",
+  "4f3_SHA256": "764d42b835286dce13977e5ce1da4b6854df509ac7ecb4bcd985ff843643a695",
+  "matched_cohort": 124,
+  "raw_reference_metrics": {
+   "FTIR full": {
+    "partial_rank_rho": 0.20427568389669987,
+    "partial_rank_CI": [
+     0.11356731244941252,
+     0.3035976060026498
+    ]
+   },
+   "FTIR fine_core": {
+    "partial_rank_rho": 0.26329272099230006,
+    "partial_rank_CI": [
+     0.16124607266669702,
+     0.36952269875230837
+    ]
+   },
+   "FTIR fine_full": {
+    "partial_rank_rho": 0.336248944168405,
+    "partial_rank_CI": [
+     0.239497875933901,
+     0.4231733804665321
+    ]
+   },
+   "RDKit": {
+    "partial_rank_rho": 0.15975448261953618,
+    "partial_rank_CI": [
+     0.05542427943283695,
+     0.2582971835753264
+    ]
+   },
+   "Polymer": {
+    "partial_rank_rho": 0.1208424313048798,
+    "partial_rank_CI": [
+     0.03516233637120503,
+     0.20856535759479478
+    ]
+   },
+   "Chain": {
+    "partial_rank_rho": 0.12016012755930104,
+    "partial_rank_CI": [
+     0.029578974731101243,
+     0.21621379674916447
+    ]
+   }
+  },
+  "reference_prediction_metrics": {
+   "mean": [
+    [
+     [
+      0.21915883536066955,
+      0.7051885843744079,
+      0.5580902911391854
+     ],
+     [
+      0.22245102468947242,
+      0.7124019852369369,
+      0.5516733908875783
+     ]
+    ],
+    [
+     [
+      0.24077706513983826,
+      0.683656960317325,
+      0.5831246371276506
+     ],
+     [
+      0.26281863910977715,
+      0.6750245890416051,
+      0.6149548292134625
+     ]
+    ],
+    [
+     [
+      0.30129664894126035,
+      0.6433303933979683,
+      0.6614852245144774
+     ],
+     [
+      0.33561677491865877,
+      0.6296014486714002,
+      0.6743372798840145
+     ]
+    ],
+    [
+     [
+      0.24889620397654788,
+      0.6800673167775342,
+      0.6057213715157255
+     ],
+     [
+      0.22637294558444337,
+      0.7088439551797547,
+      0.5483225640898827
+     ]
+    ],
+    [
+     [
+      0.1989889685902579,
+      0.7594301632132312,
+      0.4961544891579154
+     ],
+     [
+      0.12229411597116331,
+      0.7950763218113371,
+      0.40492350322152204
+     ]
+    ],
+    [
+     [
+      0.2459823856873821,
+      0.6917303532863619,
+      0.6122702972769837
+     ],
+     [
+      0.10024277061895268,
+      0.7757725701112977,
+      0.4842349449347701
+     ]
+    ]
+   ],
+   "sd": [
+    [
+     [
+      0.060784233409017216,
+      0.01710661884374227,
+      0.02679293018392474
+     ],
+     [
+      0.050731447802718,
+      0.024098860722559564,
+      0.034902121611911634
+     ]
+    ],
+    [
+     [
+      0.0421559765583497,
+      0.026674044644255924,
+      0.03279754610444
+     ],
+     [
+      0.06848741475703839,
+      0.03542549462390183,
+      0.037076731518937533
+     ]
+    ],
+    [
+     [
+      0.05575703185550173,
+      0.023632558791158872,
+      0.021854441729229512
+     ],
+     [
+      0.050552941980615634,
+      0.01460971710738315,
+      0.015383780058047953
+     ]
+    ],
+    [
+     [
+      0.05469696811305157,
+      0.016495473770471808,
+      0.035017487299819745
+     ],
+     [
+      0.09148265097079689,
+      0.03811884742497707,
+      0.03534715327076898
+     ]
+    ],
+    [
+     [
+      0.047639404815663894,
+      0.02308003084778913,
+      0.031401242144360346
+     ],
+     [
+      0.05605061428814371,
+      0.02277368886327539,
+      0.04013645895218252
+     ]
+    ],
+    [
+     [
+      0.04320213048815013,
+      0.020302231283714507,
+      0.023791169536584923
+     ],
+     [
+      0.03859975018634213,
+      0.008449986874292765,
+      0.027982613892066212
+     ]
+    ]
+   ]
+  }
+ },
+ "spaces": [
+  "FTIR full",
+  "FTIR fine_core",
+  "FTIR fine_full",
+  "RDKit",
+  "Polymer",
+  "Chain"
+ ],
+ "cohort": {
+  "Items": 124,
+  "canonical": 116,
+  "chemistry": 88
+ },
+ "tests": {
+  "strict": {
+   "loadings": {
+    "FTIR full": {
+     "top_features": [
+      {
+       "feature": "1173.0726",
+       "mean_signed_loading": 0.1359164970247391,
+       "mean_abs_loading": 0.1359164970247391,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1167.4265",
+       "mean_signed_loading": 0.12686718261623817,
+       "mean_abs_loading": 0.12686718261623817,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1777.205",
+       "mean_signed_loading": -0.12437886981460336,
+       "mean_abs_loading": 0.12437886981460336,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1178.7187",
+       "mean_signed_loading": 0.12231800540547716,
+       "mean_abs_loading": 0.12231800540547716,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1771.5589",
+       "mean_signed_loading": -0.11615024009082797,
+       "mean_abs_loading": 0.11615024009082797,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1782.8511",
+       "mean_signed_loading": -0.11084647456653682,
+       "mean_abs_loading": 0.11084647456653682,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1161.7805",
+       "mean_signed_loading": 0.1098403558526113,
+       "mean_abs_loading": 0.11039842085988875,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1765.9128",
+       "mean_signed_loading": -0.10245752204822979,
+       "mean_abs_loading": 0.10245752204822979,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2855.6095",
+       "mean_signed_loading": 0.09878405426973665,
+       "mean_abs_loading": 0.09878405426973665,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "890.76781",
+       "mean_signed_loading": -0.09838561768761334,
+       "mean_abs_loading": 0.09838561768761334,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "885.12171",
+       "mean_signed_loading": -0.09769757764673097,
+       "mean_abs_loading": 0.09769757764673097,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1156.1344",
+       "mean_signed_loading": 0.09617298581151461,
+       "mean_abs_loading": 0.09617298581151461,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.7418472773878995
+    },
+    "FTIR fine_core": {
+     "top_features": [
+      {
+       "feature": "3100-3600 | Area",
+       "mean_signed_loading": -0.36366482069672385,
+       "mean_abs_loading": 0.36366482069672385,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "3100-3600 | Height",
+       "mean_signed_loading": -0.3516217996759,
+       "mean_abs_loading": 0.3516217996759,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Area",
+       "mean_signed_loading": 0.33006852287798005,
+       "mean_abs_loading": 0.33006852287798005,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Height",
+       "mean_signed_loading": 0.25613120358280733,
+       "mean_abs_loading": 0.25613120358280733,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Height",
+       "mean_signed_loading": -0.22166878139240342,
+       "mean_abs_loading": 0.22166878139240342,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Area",
+       "mean_signed_loading": -0.1307996346058313,
+       "mean_abs_loading": 0.19534828843795068,
+       "abs_sign_agreement": 0.6,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | RMS width",
+       "mean_signed_loading": 0.1833159374653649,
+       "mean_abs_loading": 0.1833159374653649,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "650-900 | Height",
+       "mean_signed_loading": 0.17915187980945396,
+       "mean_abs_loading": 0.17915187980945396,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Asymmetry",
+       "mean_signed_loading": 0.1504687485604873,
+       "mean_abs_loading": 0.15241913951620104,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | RMS width",
+       "mean_signed_loading": 0.1322899519796764,
+       "mean_abs_loading": 0.1322899519796764,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "900-1200 | Centroid",
+       "mean_signed_loading": 0.12349093196092165,
+       "mean_abs_loading": 0.12349093196092165,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "3100-3600 | Asymmetry",
+       "mean_signed_loading": -0.11952869555310981,
+       "mean_abs_loading": 0.11952869555310981,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.8472353012026602
+    },
+    "FTIR fine_full": {
+     "top_features": [
+      {
+       "feature": "3100-3600 | Height",
+       "mean_signed_loading": -0.3091328639069356,
+       "mean_abs_loading": 0.3091328639069356,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "3100-3600 | Area",
+       "mean_signed_loading": -0.3055143140829417,
+       "mean_abs_loading": 0.3055143140829417,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Area",
+       "mean_signed_loading": 0.24678834357171514,
+       "mean_abs_loading": 0.24678834357171514,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Height",
+       "mean_signed_loading": 0.19962868226415423,
+       "mean_abs_loading": 0.19962868226415423,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Height",
+       "mean_signed_loading": -0.16673186946380672,
+       "mean_abs_loading": 0.16673186946380672,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | FWHM",
+       "mean_signed_loading": 0.16563607986401885,
+       "mean_abs_loading": 0.16563607986401885,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1500-1800 | Peak count",
+       "mean_signed_loading": -0.1566756989814023,
+       "mean_abs_loading": 0.1566756989814023,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Peak count",
+       "mean_signed_loading": 0.15645809741488206,
+       "mean_abs_loading": 0.15645809741488206,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Area",
+       "mean_signed_loading": -0.13010448782840509,
+       "mean_abs_loading": 0.15030989218001964,
+       "abs_sign_agreement": 0.6,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Peak count",
+       "mean_signed_loading": 0.15024250459776428,
+       "mean_abs_loading": 0.15024250459776428,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Asymmetry",
+       "mean_signed_loading": 0.14704526907325846,
+       "mean_abs_loading": 0.14962037856872598,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | RMS width",
+       "mean_signed_loading": 0.14726468007061055,
+       "mean_abs_loading": 0.14726468007061055,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {
+      "intensity": 0.4489586508299847,
+      "shape": 0.311159797742726,
+      "other": 0.2398815514272893,
+      "1200-1500": 0.11267196837479411,
+      "1500-1800": 0.07443724330313242,
+      "1800-2200": 0.03954049996419746,
+      "2200-2500": 0.1517366064812672,
+      "2500-2800": 0.0355991931783294,
+      "2800-3100": 0.19403683261803095,
+      "3100-3600": 0.2661703911206415,
+      "3600-4000": 0.0,
+      "650-900": 0.052995734856996296,
+      "900-1200": 0.07281153010261071
+     },
+     "cross_fold_axis_cosine_approx": 0.8217205988242483
+    },
+    "RDKit": {
+     "top_features": [
+      {
+       "feature": "rd_HBD",
+       "mean_signed_loading": -0.47014948905161197,
+       "mean_abs_loading": 0.47014948905161197,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_HeavyAtoms",
+       "mean_signed_loading": 0.4384780803403292,
+       "mean_abs_loading": 0.4384780803403292,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_MolWt_repeat",
+       "mean_signed_loading": 0.4029836782701181,
+       "mean_abs_loading": 0.4029836782701181,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_TPSA",
+       "mean_signed_loading": -0.3997330362054638,
+       "mean_abs_loading": 0.3997330362054638,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_AromaticRings",
+       "mean_signed_loading": -0.24735431160813504,
+       "mean_abs_loading": 0.24735431160813504,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_RingCount",
+       "mean_signed_loading": -0.1826442716628214,
+       "mean_abs_loading": 0.1826442716628214,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_HBA",
+       "mean_signed_loading": -0.10814393942607708,
+       "mean_abs_loading": 0.17060018679919384,
+       "abs_sign_agreement": 0.6,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_RotBonds",
+       "mean_signed_loading": -0.013831791147170668,
+       "mean_abs_loading": 0.1288586156703229,
+       "abs_sign_agreement": 0.12,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_Heteroatoms",
+       "mean_signed_loading": -0.11567815692690264,
+       "mean_abs_loading": 0.11953116680481188,
+       "abs_sign_agreement": 0.84,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_FractionCSP3",
+       "mean_signed_loading": 0.01100412551886247,
+       "mean_abs_loading": 0.07906405803382477,
+       "abs_sign_agreement": 0.12,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.8493937046586789
+    },
+    "Polymer": {
+     "top_features": [
+      {
+       "feature": "emb_33",
+       "mean_signed_loading": 0.22959228775094467,
+       "mean_abs_loading": 0.22959228775094467,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_81",
+       "mean_signed_loading": -0.22452572289447897,
+       "mean_abs_loading": 0.22452572289447897,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_62",
+       "mean_signed_loading": -0.20640453597626426,
+       "mean_abs_loading": 0.20640453597626426,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_24",
+       "mean_signed_loading": 0.20100101844433854,
+       "mean_abs_loading": 0.20100101844433854,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_66",
+       "mean_signed_loading": 0.19931109183494355,
+       "mean_abs_loading": 0.19931109183494355,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_110",
+       "mean_signed_loading": 0.1581881008512371,
+       "mean_abs_loading": 0.1581881008512371,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_112",
+       "mean_signed_loading": -0.14403438413888922,
+       "mean_abs_loading": 0.14403438413888922,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_53",
+       "mean_signed_loading": -0.14349283365101365,
+       "mean_abs_loading": 0.14349283365101365,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_15",
+       "mean_signed_loading": 0.13423517045755617,
+       "mean_abs_loading": 0.13423517045755617,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_117",
+       "mean_signed_loading": -0.13105606744681964,
+       "mean_abs_loading": 0.13105606744681964,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_39",
+       "mean_signed_loading": -0.12300072081851958,
+       "mean_abs_loading": 0.12300072081851958,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_111",
+       "mean_signed_loading": -0.12272972732988896,
+       "mean_abs_loading": 0.12272972732988896,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.7617659537862996
+    },
+    "Chain": {
+     "top_features": [
+      {
+       "feature": "N5_r3.0A_beta1_per_atom_sd",
+       "mean_signed_loading": -0.26369952831509136,
+       "mean_abs_loading": 0.26369952831509136,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_backbone_torsion_cos_mean",
+       "mean_signed_loading": 0.17314741208898887,
+       "mean_abs_loading": 0.17314741208898887,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N1_r3.5A_nonlocal_contact_fraction_mean",
+       "mean_signed_loading": -0.1721868167650633,
+       "mean_abs_loading": 0.1721868167650633,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_beta1_per_atom_mean",
+       "mean_signed_loading": -0.15193106936638232,
+       "mean_abs_loading": 0.15193106936638232,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.5A_interrepeat_triangle_fraction_sd",
+       "mean_signed_loading": 0.15094291596508785,
+       "mean_abs_loading": 0.15094291596508785,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_edge_density_sd",
+       "mean_signed_loading": -0.1351792180417843,
+       "mean_abs_loading": 0.1351792180417843,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_interrepeat_contact_fraction_sd",
+       "mean_signed_loading": -0.1346365855083806,
+       "mean_abs_loading": 0.1346365855083806,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r3.0A_interrepeat_contact_fraction_sd",
+       "mean_signed_loading": -0.1294223429261482,
+       "mean_abs_loading": 0.1294223429261482,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_nonlocal_contact_fraction_sd",
+       "mean_signed_loading": -0.12414608340729406,
+       "mean_abs_loading": 0.12414608340729406,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r3.5A_interrepeat_triangle_fraction_sd",
+       "mean_signed_loading": 0.1213672718562326,
+       "mean_abs_loading": 0.1213672718562326,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r4.0A_beta1_per_atom_sd",
+       "mean_signed_loading": 0.11621457949512028,
+       "mean_abs_loading": 0.11621457949512028,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N1_r3.5A_nonlocal_contact_fraction_sd",
+       "mean_signed_loading": 0.11385772492676732,
+       "mean_abs_loading": 0.11385772492676732,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {
+      "N1": 0.17405731922655104,
+      "N3": 0.35235591248063153,
+      "N5": 0.47358676829281754
+     },
+     "cross_fold_axis_cosine_approx": 0.7858135887357611
+    }
+   },
+   "drop_controls": {
+    "FTIR full": {},
+    "FTIR fine_core": {},
+    "FTIR fine_full": {
+     "intensity": {
+      "R2": 0.050059101896893665,
+      "seed_R2": [
+       0.16261514691833734,
+       -0.017082053779468254,
+       0.03695925567779845,
+       0.056508505070753,
+       0.011294655597047343
+      ],
+      "MAE": 0.822217545121369,
+      "CI95": [
+       -0.11419959055128806,
+       0.14008159872433767
+      ],
+      "delta_HDRidge_CI95": [
+       -0.4035255941393441,
+       -0.20722514392678404
+      ],
+      "delta_HDRBF_CI95": [
+       -0.4405405362146012,
+       -0.2094559133004431
+      ],
+      "delta_inner_select_CI95": [
+       -0.4039322119512227,
+       -0.17088191358371693
+      ],
+      "point_delta_HDRidge": -0.2950020564002651
+     },
+     "shape": {
+      "R2": 0.4018087320481163,
+      "seed_R2": [
+       0.4402693747036315,
+       0.4111943549958178,
+       0.3770159162669532,
+       0.38072604029125723,
+       0.3998379739829212
+      ],
+      "MAE": 0.6252081720808644,
+      "CI95": [
+       0.2226740591954951,
+       0.5114576445627637
+      ],
+      "delta_HDRidge_CI95": [
+       -0.08590685719060168,
+       0.16825037583302005
+      ],
+      "delta_HDRBF_CI95": [
+       -0.10340954868963752,
+       0.1626832191923203
+      ],
+      "delta_inner_select_CI95": [
+       -0.07481336386223227,
+       0.21027054365186687
+      ],
+      "point_delta_HDRidge": 0.056747573750957514
+     },
+     "other": {
+      "R2": 0.29648911110846454,
+      "seed_R2": [
+       0.350921985613575,
+       0.3142395135990026,
+       0.27404156560494064,
+       0.2732011602278168,
+       0.2700413304969873
+      ],
+      "MAE": 0.653278794052365,
+      "CI95": [
+       0.085315467836192,
+       0.44462067044569004
+      ],
+      "delta_HDRidge_CI95": [
+       -0.16224976449517683,
+       0.04020721835733689
+      ],
+      "delta_HDRBF_CI95": [
+       -0.17904638782775883,
+       0.018355368230132722
+      ],
+      "delta_inner_select_CI95": [
+       -0.12023652820103116,
+       0.04248071614122541
+      ],
+      "point_delta_HDRidge": -0.048572047188694234
+     },
+     "1200-1500": {
+      "R2": 0.2957480173091448,
+      "seed_R2": [
+       0.3698353875954872,
+       0.29362974186584545,
+       0.2987461440238831,
+       0.26462357413142,
+       0.2519052389290888
+      ],
+      "MAE": 0.6650873291480986,
+      "CI95": [
+       0.10790531584025272,
+       0.42228363416478815
+      ],
+      "delta_HDRidge_CI95": [
+       -0.12680441824981653,
+       0.010942227248553774
+      ],
+      "delta_HDRBF_CI95": [
+       -0.14935585506253465,
+       -0.002043166623343776
+      ],
+      "delta_inner_select_CI95": [
+       -0.10601776994956201,
+       0.03015596146859039
+      ],
+      "point_delta_HDRidge": -0.04931314098801398
+     },
+     "1500-1800": {
+      "R2": 0.31693495332991417,
+      "seed_R2": [
+       0.33361320346167556,
+       0.3051694335471855,
+       0.3197372373384615,
+       0.29980274590550926,
+       0.3263521463967386
+      ],
+      "MAE": 0.6669123020644898,
+      "CI95": [
+       0.12458660253450571,
+       0.43946826450197973
+      ],
+      "delta_HDRidge_CI95": [
+       -0.11707463274964415,
+       0.027696798145651114
+      ],
+      "delta_HDRBF_CI95": [
+       -0.1457454938574017,
+       0.02271167902135602
+      ],
+      "delta_inner_select_CI95": [
+       -0.09835765283784635,
+       0.05555724664424579
+      ],
+      "point_delta_HDRidge": -0.028126204967244606
+     },
+     "1800-2200": {
+      "R2": 0.3524108475872533,
+      "seed_R2": [
+       0.411243539805483,
+       0.340415041035368,
+       0.36686137442085054,
+       0.33824800034555,
+       0.3052862823290151
+      ],
+      "MAE": 0.6403141857995547,
+      "CI95": [
+       0.20158357587858317,
+       0.4641218103791153
+      ],
+      "delta_HDRidge_CI95": [
+       -0.038040454711192245,
+       0.053750221432197307
+      ],
+      "delta_HDRBF_CI95": [
+       -0.05836690134614633,
+       0.033397994197538736
+      ],
+      "delta_inner_select_CI95": [
+       -0.018825141425310776,
+       0.07699835488511149
+      ],
+      "point_delta_HDRidge": 0.0073496892900944966
+     },
+     "2200-2500": {
+      "R2": 0.2912590284536244,
+      "seed_R2": [
+       0.3197393776452213,
+       0.25965696622332424,
+       0.26726794541597776,
+       0.4032237357211731,
+       0.20640711726242567
+      ],
+      "MAE": 0.6766901251353955,
+      "CI95": [
+       0.06626166181370392,
+       0.42246986104162426
+      ],
+      "delta_HDRidge_CI95": [
+       -0.18798689517922898,
+       0.035002182843010946
+      ],
+      "delta_HDRBF_CI95": [
+       -0.2121636533864953,
+       0.0305895432226455
+      ],
+      "delta_inner_select_CI95": [
+       -0.1719396485806793,
+       0.06474299635046644
+      ],
+      "point_delta_HDRidge": -0.053802129843534385
+     },
+     "2500-2800": {
+      "R2": 0.35953111955939376,
+      "seed_R2": [
+       0.3919050885621702,
+       0.3275193379210586,
+       0.384794438129929,
+       0.41251891068285207,
+       0.2809178225009591
+      ],
+      "MAE": 0.6535083084992783,
+      "CI95": [
+       0.2011115324197043,
+       0.46831658942814325
+      ],
+      "delta_HDRidge_CI95": [
+       -0.05362619344892861,
+       0.0654893114771941
+      ],
+      "delta_HDRBF_CI95": [
+       -0.07873122196959005,
+       0.05939500573412394
+      ],
+      "delta_inner_select_CI95": [
+       -0.05213273140233464,
+       0.10991427857976517
+      ],
+      "point_delta_HDRidge": 0.014469961262234987
+     },
+     "2800-3100": {
+      "R2": 0.1948452330750584,
+      "seed_R2": [
+       0.26098998555697617,
+       0.12657714414057342,
+       0.17131076166787607,
+       0.22141593756072286,
+       0.19393233644914287
+      ],
+      "MAE": 0.7158566351224723,
+      "CI95": [
+       0.04133211744492273,
+       0.3137782520746418
+      ],
+      "delta_HDRidge_CI95": [
+       -0.24117003778556992,
+       -0.06643035069542444
+      ],
+      "delta_HDRBF_CI95": [
+       -0.26105525277493674,
+       -0.08615081431142356
+      ],
+      "delta_inner_select_CI95": [
+       -0.21996283509700446,
+       -0.05003635561768019
+      ],
+      "point_delta_HDRidge": -0.15021592522210037
+     },
+     "3100-3600": {
+      "R2": 0.15053945805698,
+      "seed_R2": [
+       0.25003899413927844,
+       0.056351754035142476,
+       0.13576343766947452,
+       0.1944499481962988,
+       0.11609315624470551
+      ],
+      "MAE": 0.7442174488350085,
+      "CI95": [
+       0.013346386713860648,
+       0.28691727747038664
+      ],
+      "delta_HDRidge_CI95": [
+       -0.2706782831534833,
+       -0.07838996568344432
+      ],
+      "delta_HDRBF_CI95": [
+       -0.27837120837724,
+       -0.0987921330755907
+      ],
+      "delta_inner_select_CI95": [
+       -0.25436879089246245,
+       -0.045392256965164766
+      ],
+      "point_delta_HDRidge": -0.19452170024017879
+     },
+     "3600-4000": {
+      "R2": 0.3450611582971588,
+      "seed_R2": [
+       0.384790339141613,
+       0.3370007850512029,
+       0.3578639378825168,
+       0.3726299353278919,
+       0.2730207940825695
+      ],
+      "MAE": 0.6477595903898087,
+      "CI95": [
+       0.2010985725103224,
+       0.4539549583853023
+      ],
+      "delta_HDRidge_CI95": [
+       0.0,
+       0.0
+      ],
+      "delta_HDRBF_CI95": [
+       -0.05606677239461062,
+       0.016919083587619697
+      ],
+      "delta_inner_select_CI95": [
+       -0.02893172445957614,
+       0.06710188973729253
+      ],
+      "point_delta_HDRidge": 0.0
+     },
+     "650-900": {
+      "R2": 0.33976333973354145,
+      "seed_R2": [
+       0.3815637503566559,
+       0.3560146387214229,
+       0.3560828867924488,
+       0.2874843794507008,
+       0.3176710433464789
+      ],
+      "MAE": 0.6363970981405659,
+      "CI95": [
+       0.1812150249836379,
+       0.4655252041791941
+      ],
+      "delta_HDRidge_CI95": [
+       -0.06081021401058197,
+       0.0785666798619965
+      ],
+      "delta_HDRBF_CI95": [
+       -0.09075884044744134,
+       0.05796598660097045
+      ],
+      "delta_inner_select_CI95": [
+       -0.04785308467455005,
+       0.09715088892347232
+      ],
+      "point_delta_HDRidge": -0.005297818563617329
+     },
+     "900-1200": {
+      "R2": 0.3453020979100926,
+      "seed_R2": [
+       0.38481379062882515,
+       0.31283891892666604,
+       0.3045079689371204,
+       0.31784644777120274,
+       0.40650336328664893
+      ],
+      "MAE": 0.6542462983882784,
+      "CI95": [
+       0.17068372629465156,
+       0.4558637936913714
+      ],
+      "delta_HDRidge_CI95": [
+       -0.0782052542124299,
+       0.05419311039914594
+      ],
+      "delta_HDRBF_CI95": [
+       -0.10665227065713258,
+       0.04640374583890482
+      ],
+      "delta_inner_select_CI95": [
+       -0.061121319950419396,
+       0.08038003397974816
+      ],
+      "point_delta_HDRidge": 0.0002409396129338104
+     }
+    },
+    "RDKit": {},
+    "Polymer": {},
+    "Chain": {
+     "N1": {
+      "R2": 0.16942701301789398,
+      "seed_R2": [
+       0.16989907029702989,
+       0.17497643853952594,
+       0.20247888592336916,
+       0.12904307964163153,
+       0.17073759068791405
+      ],
+      "MAE": 0.763657946724026,
+      "CI95": [
+       -0.04186334549041576,
+       0.288010821083535
+      ],
+      "delta_HDRidge_CI95": [
+       -0.01795062314320437,
+       0.057117414215973605
+      ],
+      "delta_HDRBF_CI95": [
+       -0.18213303135316078,
+       0.05683553579283648
+      ],
+      "delta_inner_select_CI95": [
+       -0.09889365900286683,
+       0.07512283219402256
+      ],
+      "point_delta_HDRidge": 0.01358070150780466
+     },
+     "N3": {
+      "R2": 0.1736129913430987,
+      "seed_R2": [
+       0.20285139283612852,
+       0.2248808623387556,
+       0.13257377254116132,
+       0.15647109645959056,
+       0.15128783253985711
+      ],
+      "MAE": 0.7573773191726507,
+      "CI95": [
+       -0.10913831468907033,
+       0.32243948743944234
+      ],
+      "delta_HDRidge_CI95": [
+       -0.08002499557521513,
+       0.08442541265499554
+      ],
+      "delta_HDRBF_CI95": [
+       -0.22427444314373376,
+       0.0678528420291331
+      ],
+      "delta_inner_select_CI95": [
+       -0.13947431117298423,
+       0.0823097659129383
+      ],
+      "point_delta_HDRidge": 0.01776667983300939
+     },
+     "N5": {
+      "R2": 0.11806191959966428,
+      "seed_R2": [
+       0.1414200941290371,
+       0.11807734294060979,
+       0.13457470996772725,
+       0.062452329468702716,
+       0.13378512149224553
+      ],
+      "MAE": 0.7904623449478326,
+      "CI95": [
+       -0.08978342768561386,
+       0.22884782258481282
+      ],
+      "delta_HDRidge_CI95": [
+       -0.09578119195233957,
+       0.024601701887454332
+      ],
+      "delta_HDRBF_CI95": [
+       -0.23216047635242745,
+       -0.0008686876852621014
+      ],
+      "delta_inner_select_CI95": [
+       -0.15136763175762918,
+       0.027793341247675848
+      ],
+      "point_delta_HDRidge": -0.03778439191042504
+     }
+    }
+   },
+   "common_AD": {
+    "FTIR fine_full": {
+     "coverage": [
+      {
+       "coverage": 0.5,
+       "R2": {
+        "HD RBF": 0.481032920092489,
+        "HD Ridge": 0.4657408208802125,
+        "Router": 0.41466986051648913,
+        "CV selector": 0.43956452719327666,
+        "Ridge1": 0.41466986051648913
+       },
+       "MAE": {
+        "HD RBF": 0.4834678548829872,
+        "HD Ridge": 0.4918413032240879,
+        "Router": 0.5218968430943189,
+        "CV selector": 0.502692306842904,
+        "Ridge1": 0.5218968430943189
+       }
+      },
+      {
+       "coverage": 0.6048387096774194,
+       "R2": {
+        "HD RBF": 0.4551185641097034,
+        "HD Ridge": 0.438761038120855,
+        "Router": 0.4151005188132747,
+        "CV selector": 0.41599162196212036,
+        "Ridge1": 0.4151005188132747
+       },
+       "MAE": {
+        "HD RBF": 0.4773989565456815,
+        "HD Ridge": 0.4838475114276477,
+        "Router": 0.4987326650898212,
+        "CV selector": 0.4968817945972242,
+        "Ridge1": 0.4987326650898212
+       }
+      },
+      {
+       "coverage": 0.7016129032258065,
+       "R2": {
+        "HD RBF": 0.48993235592378204,
+        "HD Ridge": 0.4492030952402347,
+        "Router": 0.4563143783852115,
+        "CV selector": 0.4599699655009093,
+        "Ridge1": 0.4563143783852115
+       },
+       "MAE": {
+        "HD RBF": 0.46472354981139014,
+        "HD Ridge": 0.4808606507678968,
+        "Router": 0.4816613174307374,
+        "CV selector": 0.47692464933010453,
+        "Ridge1": 0.4816613174307374
+       }
+      },
+      {
+       "coverage": 0.8064516129032258,
+       "R2": {
+        "HD RBF": 0.44360404735747083,
+        "HD Ridge": 0.4128710596747853,
+        "Router": 0.42080183683112815,
+        "CV selector": 0.40679486524134323,
+        "Ridge1": 0.42080183683112815
+       },
+       "MAE": {
+        "HD RBF": 0.5233231558101222,
+        "HD Ridge": 0.5365648442357026,
+        "Router": 0.5332720320994332,
+        "CV selector": 0.5391229429559464,
+        "Ridge1": 0.5332720320994332
+       }
+      },
+      {
+       "coverage": 0.9032258064516129,
+       "R2": {
+        "HD RBF": 0.36898088547650354,
+        "HD Ridge": 0.3620049212025329,
+        "Router": 0.3571488859752907,
+        "CV selector": 0.3477227765477653,
+        "Ridge1": 0.3571488859752907
+       },
+       "MAE": {
+        "HD RBF": 0.6100606516822452,
+        "HD Ridge": 0.6200955755351761,
+        "Router": 0.6170352275658432,
+        "CV selector": 0.6199479417721995,
+        "Ridge1": 0.6170352275658432
+       }
+      },
+      {
+       "coverage": 1.0,
+       "R2": {
+        "HD RBF": 0.35554721583228965,
+        "HD Ridge": 0.3450611582971591,
+        "Router": 0.34424267171452116,
+        "CV selector": 0.319067166550451,
+        "Ridge1": 0.34424267171452116
+       },
+       "MAE": {
+        "HD RBF": 0.6353342788673375,
+        "HD Ridge": 0.6477595903898087,
+        "Router": 0.6416024223285413,
+        "CV selector": 0.6495075809487288,
+        "Ridge1": 0.6416024223285413
+       }
+      }
+     ],
+     "extreme_share_SSE": 0.5683752788589516,
+     "max_cluster_share_SSE": 0.2727305484115194,
+     "posthoc_R2_rm_max_error_cluster": 0.3778166678021213,
+     "nearest_vs_farthest_quartile_MAE": [
+      0.4938574640791241,
+      0.47307824568685036,
+      0.560696735795593,
+      1.0137046699077825
+     ]
+    },
+    "Chain": {
+     "coverage": [
+      {
+       "coverage": 0.5,
+       "R2": {
+        "HD RBF": 0.39380233005816323,
+        "HD Ridge": 0.2211995693295813,
+        "Router": 0.3467276975148059,
+        "CV selector": 0.3709922093719107,
+        "Ridge1": 0.2439365104775708
+       },
+       "MAE": {
+        "HD RBF": 0.5513194774496644,
+        "HD Ridge": 0.6180276658411981,
+        "Router": 0.5728652901866649,
+        "CV selector": 0.564475646409517,
+        "Ridge1": 0.614434276364934
+       }
+      },
+      {
+       "coverage": 0.6048387096774194,
+       "R2": {
+        "HD RBF": 0.23207710359389744,
+        "HD Ridge": 0.1533498219475048,
+        "Router": 0.23635518252634768,
+        "CV selector": 0.20682327209070295,
+        "Ridge1": 0.1668238833611967
+       },
+       "MAE": {
+        "HD RBF": 0.5810435061926316,
+        "HD Ridge": 0.6163106488722568,
+        "Router": 0.5871938444769209,
+        "CV selector": 0.5907878096203886,
+        "Ridge1": 0.6109933614679578
+       }
+      },
+      {
+       "coverage": 0.7016129032258065,
+       "R2": {
+        "HD RBF": 0.2517891723671394,
+        "HD Ridge": 0.18335956025861921,
+        "Router": 0.25211962898941487,
+        "CV selector": 0.22838572339114716,
+        "Ridge1": 0.18845117625251906
+       },
+       "MAE": {
+        "HD RBF": 0.582953399095638,
+        "HD Ridge": 0.6165627013087182,
+        "Router": 0.5920569729148462,
+        "CV selector": 0.5914561804290395,
+        "Ridge1": 0.6152973371060867
+       }
+      },
+      {
+       "coverage": 0.8064516129032258,
+       "R2": {
+        "HD RBF": 0.25571073127780464,
+        "HD Ridge": 0.1775081083714558,
+        "Router": 0.22822959440431545,
+        "CV selector": 0.19346271672477755,
+        "Ridge1": 0.12975331552543634
+       },
+       "MAE": {
+        "HD RBF": 0.6312588216270516,
+        "HD Ridge": 0.6687156137524306,
+        "Router": 0.6456840768666089,
+        "CV selector": 0.6469403870326921,
+        "Ridge1": 0.6796265182719068
+       }
+      },
+      {
+       "coverage": 0.9032258064516129,
+       "R2": {
+        "HD RBF": 0.24790478739082367,
+        "HD Ridge": 0.19444363181945457,
+        "Router": 0.22975943126550125,
+        "CV selector": 0.21483602602143848,
+        "Ridge1": 0.17105858581722222
+       },
+       "MAE": {
+        "HD RBF": 0.6889596109413586,
+        "HD Ridge": 0.7301745106372499,
+        "Router": 0.7035685678088741,
+        "CV selector": 0.7014368189308106,
+        "Ridge1": 0.7396207434795005
+       }
+      },
+      {
+       "coverage": 1.0,
+       "R2": {
+        "HD RBF": 0.2176961048837569,
+        "HD Ridge": 0.15584631151008976,
+        "Router": 0.19791593278409025,
+        "CV selector": 0.1862495540301189,
+        "Ridge1": 0.1334093096538883
+       },
+       "MAE": {
+        "HD RBF": 0.7313028553534878,
+        "HD Ridge": 0.7707647505998004,
+        "Router": 0.7444215238384096,
+        "CV selector": 0.7439887078855496,
+        "Ridge1": 0.7812713708613075
+       }
+      }
+     ],
+     "extreme_share_SSE": 0.5086597391932793,
+     "max_cluster_share_SSE": 0.23169968882099182,
+     "posthoc_R2_rm_max_error_cluster": 0.20211844717536442,
+     "nearest_vs_farthest_quartile_MAE": [
+      0.6079248732600114,
+      0.49471408163931724,
+      0.7658922600925193,
+      1.0566802064221035
+     ]
+    }
+   },
+   "active_subspaces_descriptive": {
+    "FTIR fine_full": {
+     "Ridge1": {
+      "intensity": {
+       "energy_fraction": 0.4489586508299846,
+       "available_dimension_fraction": 0.2244444444444444,
+       "relative_to_dimension_share": 2.0003108205296347
+      },
+      "shape": {
+       "energy_fraction": 0.311159797742726,
+       "available_dimension_fraction": 0.5611111111111111,
+       "relative_to_dimension_share": 0.5545422137989177
+      },
+      "other": {
+       "energy_fraction": 0.23988155142728929,
+       "available_dimension_fraction": 0.2144444444444445,
+       "relative_to_dimension_share": 1.118618633598758
+      },
+      "1200-1500": {
+       "energy_fraction": 0.11267196837479407,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.0040076389833137
+      },
+      "1500-1800": {
+       "energy_fraction": 0.07443724330313245,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.663302168047715
+      },
+      "1800-2200": {
+       "energy_fraction": 0.03954049996419746,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.3523410887898784
+      },
+      "2200-2500": {
+       "energy_fraction": 0.1517366064812672,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.3521083745855496
+      },
+      "2500-2800": {
+       "energy_fraction": 0.035599193178329394,
+       "available_dimension_fraction": 0.10222222222222227,
+       "relative_to_dimension_share": 0.34825297674452654
+      },
+      "2800-3100": {
+       "energy_fraction": 0.19403683261803098,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.7290410827349298
+      },
+      "3100-3600": {
+       "energy_fraction": 0.26617039112064145,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 2.371815366421558
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.05299573485699629,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.47223922149798686
+      },
+      "900-1200": {
+       "energy_fraction": 0.07281153010261071,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.6488156147757391
+      }
+     },
+     "Active1": {
+      "intensity": {
+       "energy_fraction": 0.4019675332737405,
+       "available_dimension_fraction": 0.2244444444444444,
+       "relative_to_dimension_share": 1.7909444551800324
+      },
+      "shape": {
+       "energy_fraction": 0.3672538530434936,
+       "available_dimension_fraction": 0.5611111111111111,
+       "relative_to_dimension_share": 0.6545118173052361
+      },
+      "other": {
+       "energy_fraction": 0.23077861368276598,
+       "available_dimension_fraction": 0.2144444444444445,
+       "relative_to_dimension_share": 1.0761697011113436
+      },
+      "1200-1500": {
+       "energy_fraction": 0.11264544974532502,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.0037713343642827
+      },
+      "1500-1800": {
+       "energy_fraction": 0.05778458606941163,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.5149121530937671
+      },
+      "1800-2200": {
+       "energy_fraction": 0.04941497075919013,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.4403314226066448
+      },
+      "2200-2500": {
+       "energy_fraction": 0.15545950503921444,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.3852827181712182
+      },
+      "2500-2800": {
+       "energy_fraction": 0.049054146476883005,
+       "available_dimension_fraction": 0.10222222222222227,
+       "relative_to_dimension_share": 0.4798775198825509
+      },
+      "2800-3100": {
+       "energy_fraction": 0.23206883017067492,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 2.0679400708277966
+      },
+      "3100-3600": {
+       "energy_fraction": 0.21524335900168953,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.918010129718026
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.05818128640341076,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.5184471065650466
+      },
+      "900-1200": {
+       "energy_fraction": 0.07014786633420075,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.6250799970374326
+      }
+     },
+     "Active2_3": {
+      "intensity": {
+       "energy_fraction": 0.1990106199986543,
+       "available_dimension_fraction": 0.2244444444444444,
+       "relative_to_dimension_share": 0.8866809801920243
+      },
+      "shape": {
+       "energy_fraction": 0.516944637621577,
+       "available_dimension_fraction": 0.5611111111111111,
+       "relative_to_dimension_share": 0.9212874729889492
+      },
+      "other": {
+       "energy_fraction": 0.2840447423797686,
+       "available_dimension_fraction": 0.2144444444444445,
+       "relative_to_dimension_share": 1.3245609748279363
+      },
+      "1200-1500": {
+       "energy_fraction": 0.1470257333344861,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.3101302970399755
+      },
+      "1500-1800": {
+       "energy_fraction": 0.08285872655069658,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.7383450880755142
+      },
+      "1800-2200": {
+       "energy_fraction": 0.10896036510625272,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.9709339464913611
+      },
+      "2200-2500": {
+       "energy_fraction": 0.14745735384693387,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.313976420418223
+      },
+      "2500-2800": {
+       "energy_fraction": 0.08847530632522654,
+       "available_dimension_fraction": 0.10222222222222227,
+       "relative_to_dimension_share": 0.8655193010076506
+      },
+      "2800-3100": {
+       "energy_fraction": 0.11105731622695945,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.9896196495471636
+      },
+      "3100-3600": {
+       "energy_fraction": 0.15215811237660815,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 1.35586436771235
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.0828854125186292,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.7385828838293693
+      },
+      "900-1200": {
+       "energy_fraction": 0.07912167371420746,
+       "available_dimension_fraction": 0.1122222222222222,
+       "relative_to_dimension_share": 0.7050446172553142
+      }
+     }
+    },
+    "Chain": {
+     "Ridge1": {
+      "N1": {
+       "energy_fraction": 0.17405731922655107,
+       "available_dimension_fraction": 0.23355661881977674,
+       "relative_to_dimension_share": 0.7452467847244435
+      },
+      "N3": {
+       "energy_fraction": 0.35235591248063153,
+       "available_dimension_fraction": 0.3765504670767831,
+       "relative_to_dimension_share": 0.9357468474704667
+      },
+      "N5": {
+       "energy_fraction": 0.4735867682928175,
+       "available_dimension_fraction": 0.38989291410344057,
+       "relative_to_dimension_share": 1.2146585669088936
+      }
+     },
+     "Active1": {
+      "N1": {
+       "energy_fraction": 0.17591811536045637,
+       "available_dimension_fraction": 0.23355661881977674,
+       "relative_to_dimension_share": 0.7532140011677556
+      },
+      "N3": {
+       "energy_fraction": 0.4028599126608758,
+       "available_dimension_fraction": 0.3765504670767831,
+       "relative_to_dimension_share": 1.0698696400201992
+      },
+      "N5": {
+       "energy_fraction": 0.42122197197866795,
+       "available_dimension_fraction": 0.38989291410344057,
+       "relative_to_dimension_share": 1.0803529808877614
+      }
+     },
+     "Active2_3": {
+      "N1": {
+       "energy_fraction": 0.21497255717856267,
+       "available_dimension_fraction": 0.23355661881977674,
+       "relative_to_dimension_share": 0.9204301649205052
+      },
+      "N3": {
+       "energy_fraction": 0.36407166738573243,
+       "available_dimension_fraction": 0.3765504670767831,
+       "relative_to_dimension_share": 0.966860219858641
+      },
+      "N5": {
+       "energy_fraction": 0.42095577543570495,
+       "available_dimension_fraction": 0.38989291410344057,
+       "relative_to_dimension_share": 1.079670238182434
+      }
+     }
+    }
+   }
+  },
+  "canonical": {
+   "loadings": {
+    "FTIR full": {
+     "top_features": [
+      {
+       "feature": "1173.0726",
+       "mean_signed_loading": 0.13033277071540336,
+       "mean_abs_loading": 0.13033277071540336,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1167.4265",
+       "mean_signed_loading": 0.12255962005810225,
+       "mean_abs_loading": 0.12255962005810225,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1777.205",
+       "mean_signed_loading": -0.11896207705746165,
+       "mean_abs_loading": 0.11896207705746165,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1178.7187",
+       "mean_signed_loading": 0.11361595033687913,
+       "mean_abs_loading": 0.11361595033687913,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1771.5589",
+       "mean_signed_loading": -0.10926567669704879,
+       "mean_abs_loading": 0.10926567669704879,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1782.8511",
+       "mean_signed_loading": -0.10784716397813715,
+       "mean_abs_loading": 0.10784716397813715,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1161.7805",
+       "mean_signed_loading": 0.1052698472053458,
+       "mean_abs_loading": 0.1052698472053458,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1765.9128",
+       "mean_signed_loading": -0.09571508711168938,
+       "mean_abs_loading": 0.09571508711168938,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "890.76781",
+       "mean_signed_loading": -0.09552950001377906,
+       "mean_abs_loading": 0.09552950001377906,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "885.12171",
+       "mean_signed_loading": -0.09544825386675393,
+       "mean_abs_loading": 0.09544825386675393,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2855.6095",
+       "mean_signed_loading": 0.0953814572170777,
+       "mean_abs_loading": 0.0953814572170777,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1737.6823",
+       "mean_signed_loading": 0.09031162977825258,
+       "mean_abs_loading": 0.09031162977825258,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.7041514364218199
+    },
+    "FTIR fine_core": {
+     "top_features": [
+      {
+       "feature": "3100-3600 | Area",
+       "mean_signed_loading": -0.3540903539620784,
+       "mean_abs_loading": 0.3540903539620784,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "3100-3600 | Height",
+       "mean_signed_loading": -0.31912505275634623,
+       "mean_abs_loading": 0.32208957850999037,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Area",
+       "mean_signed_loading": 0.3111850906766308,
+       "mean_abs_loading": 0.3111850906766308,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Height",
+       "mean_signed_loading": -0.2321485342520097,
+       "mean_abs_loading": 0.2321485342520097,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Height",
+       "mean_signed_loading": 0.22950018295337654,
+       "mean_abs_loading": 0.22950018295337654,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "650-900 | Height",
+       "mean_signed_loading": 0.1819075194547814,
+       "mean_abs_loading": 0.1819075194547814,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Area",
+       "mean_signed_loading": -0.12761567946614458,
+       "mean_abs_loading": 0.1801234517580523,
+       "abs_sign_agreement": 0.6,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Asymmetry",
+       "mean_signed_loading": 0.17380329100137093,
+       "mean_abs_loading": 0.17928816711415735,
+       "abs_sign_agreement": 0.76,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | RMS width",
+       "mean_signed_loading": 0.1782427113673114,
+       "mean_abs_loading": 0.1782427113673114,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Centroid",
+       "mean_signed_loading": 0.1369043646362421,
+       "mean_abs_loading": 0.1369043646362421,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "900-1200 | Centroid",
+       "mean_signed_loading": 0.13596396474370928,
+       "mean_abs_loading": 0.13596396474370928,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Left area fraction",
+       "mean_signed_loading": -0.12180008462650316,
+       "mean_abs_loading": 0.12751408394529234,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.8094638731259238
+    },
+    "FTIR fine_full": {
+     "top_features": [
+      {
+       "feature": "3100-3600 | Area",
+       "mean_signed_loading": -0.3157067232683731,
+       "mean_abs_loading": 0.3157067232683731,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "3100-3600 | Height",
+       "mean_signed_loading": -0.3013334961315755,
+       "mean_abs_loading": 0.3013334961315755,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Area",
+       "mean_signed_loading": 0.21914988540416935,
+       "mean_abs_loading": 0.21914988540416935,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Height",
+       "mean_signed_loading": 0.1839850687091313,
+       "mean_abs_loading": 0.1839850687091313,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Asymmetry",
+       "mean_signed_loading": 0.1752421459929749,
+       "mean_abs_loading": 0.17770891505136419,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Height",
+       "mean_signed_loading": -0.16790141493236996,
+       "mean_abs_loading": 0.16790141493236996,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Area",
+       "mean_signed_loading": -0.13588117647875433,
+       "mean_abs_loading": 0.15413908595991943,
+       "abs_sign_agreement": 0.68,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | FWHM",
+       "mean_signed_loading": 0.1494472149229153,
+       "mean_abs_loading": 0.1494472149229153,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Peak position",
+       "mean_signed_loading": 0.14373052786032603,
+       "mean_abs_loading": 0.14373052786032603,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | RMS width",
+       "mean_signed_loading": 0.14237644538405658,
+       "mean_abs_loading": 0.14237644538405658,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1500-1800 | Peak count",
+       "mean_signed_loading": -0.1410769864029612,
+       "mean_abs_loading": 0.1410769864029612,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Peak count",
+       "mean_signed_loading": 0.13874726156524642,
+       "mean_abs_loading": 0.13874726156524642,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {
+      "intensity": 0.43917337538564816,
+      "shape": 0.34046591265396614,
+      "other": 0.2203607119603857,
+      "1200-1500": 0.1179666845688333,
+      "1500-1800": 0.0850239633477841,
+      "1800-2200": 0.046500181866052565,
+      "2200-2500": 0.13763887544573364,
+      "2500-2800": 0.04017073847689479,
+      "2800-3100": 0.18019724703890064,
+      "3100-3600": 0.25458931036269167,
+      "3600-4000": 0.0,
+      "650-900": 0.062224531888318044,
+      "900-1200": 0.07568846700479125
+     },
+     "cross_fold_axis_cosine_approx": 0.8174523856074316
+    },
+    "RDKit": {
+     "top_features": [
+      {
+       "feature": "rd_HBD",
+       "mean_signed_loading": -0.4646325678394505,
+       "mean_abs_loading": 0.46881377092431065,
+       "abs_sign_agreement": 0.84,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_HeavyAtoms",
+       "mean_signed_loading": 0.4383201880134871,
+       "mean_abs_loading": 0.4383201880134871,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_TPSA",
+       "mean_signed_loading": -0.40324449270538953,
+       "mean_abs_loading": 0.40324449270538953,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_MolWt_repeat",
+       "mean_signed_loading": 0.38447122264802486,
+       "mean_abs_loading": 0.3886717767133076,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_AromaticRings",
+       "mean_signed_loading": -0.23952187758636562,
+       "mean_abs_loading": 0.23952187758636562,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_RingCount",
+       "mean_signed_loading": -0.17875275974299906,
+       "mean_abs_loading": 0.17875275974299906,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_HBA",
+       "mean_signed_loading": -0.09978266494160698,
+       "mean_abs_loading": 0.17614644577563143,
+       "abs_sign_agreement": 0.68,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_RotBonds",
+       "mean_signed_loading": -0.019686135275384195,
+       "mean_abs_loading": 0.1228770687795941,
+       "abs_sign_agreement": 0.04,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_Heteroatoms",
+       "mean_signed_loading": -0.11221229209224903,
+       "mean_abs_loading": 0.11517555345164068,
+       "abs_sign_agreement": 0.84,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_FractionCSP3",
+       "mean_signed_loading": 0.01177866396736276,
+       "mean_abs_loading": 0.09737896348095841,
+       "abs_sign_agreement": 0.04,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.8237812403995548
+    },
+    "Polymer": {
+     "top_features": [
+      {
+       "feature": "emb_33",
+       "mean_signed_loading": 0.23213560547240433,
+       "mean_abs_loading": 0.23213560547240433,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_81",
+       "mean_signed_loading": -0.22861372444818634,
+       "mean_abs_loading": 0.22861372444818634,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_62",
+       "mean_signed_loading": -0.21629709965182278,
+       "mean_abs_loading": 0.21629709965182278,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_24",
+       "mean_signed_loading": 0.21191297262592182,
+       "mean_abs_loading": 0.21191297262592182,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_66",
+       "mean_signed_loading": 0.2030337255340886,
+       "mean_abs_loading": 0.2030337255340886,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_110",
+       "mean_signed_loading": 0.16251021412024502,
+       "mean_abs_loading": 0.16251021412024502,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_112",
+       "mean_signed_loading": -0.1516262072464734,
+       "mean_abs_loading": 0.1516262072464734,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_53",
+       "mean_signed_loading": -0.1430688185301955,
+       "mean_abs_loading": 0.1430688185301955,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_15",
+       "mean_signed_loading": 0.13650837769737062,
+       "mean_abs_loading": 0.13650837769737062,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_117",
+       "mean_signed_loading": -0.13292023933791497,
+       "mean_abs_loading": 0.13292023933791497,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_111",
+       "mean_signed_loading": -0.1299277327898893,
+       "mean_abs_loading": 0.1299277327898893,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_60",
+       "mean_signed_loading": -0.124839144069343,
+       "mean_abs_loading": 0.124839144069343,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.7986940818664965
+    },
+    "Chain": {
+     "top_features": [
+      {
+       "feature": "N5_r3.0A_beta1_per_atom_sd",
+       "mean_signed_loading": -0.2433487340209127,
+       "mean_abs_loading": 0.2433487340209127,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N1_r3.5A_nonlocal_contact_fraction_mean",
+       "mean_signed_loading": -0.16303201187260047,
+       "mean_abs_loading": 0.16303201187260047,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_backbone_torsion_cos_mean",
+       "mean_signed_loading": 0.15985682049804636,
+       "mean_abs_loading": 0.15985682049804636,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_beta1_per_atom_mean",
+       "mean_signed_loading": -0.14937994497492768,
+       "mean_abs_loading": 0.14937994497492768,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.5A_interrepeat_triangle_fraction_sd",
+       "mean_signed_loading": 0.14404213244796954,
+       "mean_abs_loading": 0.14404213244796954,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_edge_density_sd",
+       "mean_signed_loading": -0.13014032405253725,
+       "mean_abs_loading": 0.13014032405253725,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_interrepeat_contact_fraction_sd",
+       "mean_signed_loading": -0.12941009858026914,
+       "mean_abs_loading": 0.12941009858026914,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r3.0A_interrepeat_contact_fraction_sd",
+       "mean_signed_loading": -0.12373620867241616,
+       "mean_abs_loading": 0.12373620867241616,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_nonlocal_contact_fraction_sd",
+       "mean_signed_loading": -0.12018044262040432,
+       "mean_abs_loading": 0.12018044262040432,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r3.5A_interrepeat_triangle_fraction_sd",
+       "mean_signed_loading": 0.11610679580465649,
+       "mean_abs_loading": 0.11610679580465649,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r3.5A_nonlocal_contact_fraction_mean",
+       "mean_signed_loading": -0.10907012031169314,
+       "mean_abs_loading": 0.10907012031169314,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r4.0A_beta1_per_atom_sd",
+       "mean_signed_loading": 0.10902906144768286,
+       "mean_abs_loading": 0.10902906144768286,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {
+      "N1": 0.17309580147915532,
+      "N3": 0.36851727749677543,
+      "N5": 0.45838692102406936
+     },
+     "cross_fold_axis_cosine_approx": 0.760130995890855
+    }
+   },
+   "drop_controls": {
+    "FTIR full": {},
+    "FTIR fine_core": {},
+    "FTIR fine_full": {
+     "intensity": {
+      "R2": 0.07395733596583842,
+      "seed_R2": [
+       0.10010701315816861,
+       0.06583298405663773,
+       0.12624858759236712,
+       0.07187760887711403,
+       0.00572048614490428
+      ],
+      "MAE": 0.7886439182067804,
+      "CI95": [
+       -0.05389714679586261,
+       0.18914304006940885
+      ],
+      "delta_HDRidge_CI95": [
+       -0.358083481720819,
+       -0.1703986046419294
+      ],
+      "delta_HDRBF_CI95": [
+       -0.364554038427197,
+       -0.15999038456743153
+      ],
+      "delta_inner_select_CI95": [
+       -0.3441275984455315,
+       -0.13798596088549975
+      ],
+      "point_delta_HDRidge": -0.26458117333524356
+     },
+     "shape": {
+      "R2": 0.36558495893438403,
+      "seed_R2": [
+       0.29450372564652105,
+       0.42444788361197816,
+       0.3882658367340108,
+       0.3512873138085393,
+       0.36942003487087094
+      ],
+      "MAE": 0.6477932355951959,
+      "CI95": [
+       0.17498866218501505,
+       0.47803300687794115
+      ],
+      "delta_HDRidge_CI95": [
+       -0.13627385962616856,
+       0.13527388068593063
+      ],
+      "delta_HDRBF_CI95": [
+       -0.13572720389929419,
+       0.16537584348693432
+      ],
+      "delta_inner_select_CI95": [
+       -0.11828893065427946,
+       0.1810862530578572
+      ],
+      "point_delta_HDRidge": 0.02704644963330205
+     },
+     "other": {
+      "R2": 0.26626409631778036,
+      "seed_R2": [
+       0.33717062099918216,
+       0.22548724880830484,
+       0.2581726502362913,
+       0.313814259152696,
+       0.19667570239242693
+      ],
+      "MAE": 0.6650916906558223,
+      "CI95": [
+       0.1398068327912561,
+       0.39963206935080603
+      ],
+      "delta_HDRidge_CI95": [
+       -0.15338745960590958,
+       0.00255820546236748
+      ],
+      "delta_HDRBF_CI95": [
+       -0.1606063231980757,
+       0.022130596942924505
+      ],
+      "delta_inner_select_CI95": [
+       -0.1411106555041996,
+       0.04276759496687849
+      ],
+      "point_delta_HDRidge": -0.07227441298330162
+     },
+     "1200-1500": {
+      "R2": 0.2973750967941562,
+      "seed_R2": [
+       0.2750003877703008,
+       0.3181282263375441,
+       0.3297118608027464,
+       0.3045167589397456,
+       0.25951825012044427
+      ],
+      "MAE": 0.6494501520275093,
+      "CI95": [
+       0.17176961443387326,
+       0.41981814282186547
+      ],
+      "delta_HDRidge_CI95": [
+       -0.09351515476247692,
+       0.009302159000375343
+      ],
+      "delta_HDRBF_CI95": [
+       -0.10134800993269284,
+       0.03745801285560673
+      ],
+      "delta_inner_select_CI95": [
+       -0.07801543174111664,
+       0.053940387689646645
+      ],
+      "point_delta_HDRidge": -0.04116341250692579
+     },
+     "1500-1800": {
+      "R2": 0.29333083235588153,
+      "seed_R2": [
+       0.3224333336090439,
+       0.31770108049434065,
+       0.2870329141532,
+       0.3094127632410274,
+       0.23007407028179527
+      ],
+      "MAE": 0.6447022564511644,
+      "CI95": [
+       0.10203273682200126,
+       0.4334635926396059
+      ],
+      "delta_HDRidge_CI95": [
+       -0.13973304727790758,
+       0.014788652852233724
+      ],
+      "delta_HDRBF_CI95": [
+       -0.16790508869089305,
+       0.057097414762686066
+      ],
+      "delta_inner_select_CI95": [
+       -0.1350431124681918,
+       0.07039305123426999
+      ],
+      "point_delta_HDRidge": -0.04520767694520045
+     },
+     "1800-2200": {
+      "R2": 0.31919749116985385,
+      "seed_R2": [
+       0.35591444309499376,
+       0.2912142162539506,
+       0.3443908318642297,
+       0.3886274915295955,
+       0.21584047310649923
+      ],
+      "MAE": 0.6416075490504732,
+      "CI95": [
+       0.19197461102772745,
+       0.44838905177727184
+      ],
+      "delta_HDRidge_CI95": [
+       -0.06960163530303311,
+       0.04172410525404485
+      ],
+      "delta_HDRBF_CI95": [
+       -0.07112441466967144,
+       0.04685399914476612
+      ],
+      "delta_inner_select_CI95": [
+       -0.052605259050517494,
+       0.0702393433413427
+      ],
+      "point_delta_HDRidge": -0.019341018131228127
+     },
+     "2200-2500": {
+      "R2": 0.273081090497169,
+      "seed_R2": [
+       0.2880449252804784,
+       0.34337894593593155,
+       0.3037928955778828,
+       0.21114306608848332,
+       0.219045619603069
+      ],
+      "MAE": 0.669524570061945,
+      "CI95": [
+       0.10887356789701569,
+       0.38743439804081853
+      ],
+      "delta_HDRidge_CI95": [
+       -0.19592903796281402,
+       0.034369963075796935
+      ],
+      "delta_HDRBF_CI95": [
+       -0.2049603206695892,
+       0.06344854278122117
+      ],
+      "delta_inner_select_CI95": [
+       -0.18328038635050067,
+       0.0824944911063139
+      ],
+      "point_delta_HDRidge": -0.06545741880391298
+     },
+     "2500-2800": {
+      "R2": 0.3549340939783421,
+      "seed_R2": [
+       0.3892494262194327,
+       0.3840856403610542,
+       0.3439169681919447,
+       0.4082757858584213,
+       0.24914264926085739
+      ],
+      "MAE": 0.639986521708827,
+      "CI95": [
+       0.2220162668878056,
+       0.487349849577252
+      ],
+      "delta_HDRidge_CI95": [
+       -0.033714333657404026,
+       0.0684994047430102
+      ],
+      "delta_HDRBF_CI95": [
+       -0.03238625897914191,
+       0.07704983164169688
+      ],
+      "delta_inner_select_CI95": [
+       -0.00504510735132134,
+       0.0910996158583353
+      ],
+      "point_delta_HDRidge": 0.0163955846772601
+     },
+     "2800-3100": {
+      "R2": 0.21338943753873907,
+      "seed_R2": [
+       0.1912599662424398,
+       0.17285450706537742,
+       0.2844151702107799,
+       0.24228138830017454,
+       0.17613615587492493
+      ],
+      "MAE": 0.6977782895589956,
+      "CI95": [
+       0.09535911607465761,
+       0.32541689565998894
+      ],
+      "delta_HDRidge_CI95": [
+       -0.223700585996747,
+       -0.028642933624192016
+      ],
+      "delta_HDRBF_CI95": [
+       -0.22757590703485409,
+       -0.017953603173986383
+      ],
+      "delta_inner_select_CI95": [
+       -0.20972060837783912,
+       0.007513973605434196
+      ],
+      "point_delta_HDRidge": -0.1251490717623429
+     },
+     "3100-3600": {
+      "R2": 0.11759144420439505,
+      "seed_R2": [
+       0.13830907818693738,
+       0.09663829518258227,
+       0.17947490244625797,
+       0.15134233861499358,
+       0.02219260659120459
+      ],
+      "MAE": 0.7327206248397212,
+      "CI95": [
+       -0.02647170391819696,
+       0.29080473262244644
+      ],
+      "delta_HDRidge_CI95": [
+       -0.30088469492151404,
+       -0.09459192327683286
+      ],
+      "delta_HDRBF_CI95": [
+       -0.27214233670971727,
+       -0.10539153232206366
+      ],
+      "delta_inner_select_CI95": [
+       -0.2599419555786675,
+       -0.07454846246108382
+      ],
+      "point_delta_HDRidge": -0.22094706509668693
+     },
+     "3600-4000": {
+      "R2": 0.338538509301082,
+      "seed_R2": [
+       0.39880152907816724,
+       0.32763563225327663,
+       0.3531872851827754,
+       0.3766496305227186,
+       0.236418469468473
+      ],
+      "MAE": 0.6274378886972217,
+      "CI95": [
+       0.20210548570606898,
+       0.4695570576305921
+      ],
+      "delta_HDRidge_CI95": [
+       0.0,
+       0.0
+      ],
+      "delta_HDRBF_CI95": [
+       -0.04350400535670594,
+       0.056940391059584275
+      ],
+      "delta_inner_select_CI95": [
+       -0.009315758533389154,
+       0.06809982945809855
+      ],
+      "point_delta_HDRidge": 0.0
+     },
+     "650-900": {
+      "R2": 0.32989600345877146,
+      "seed_R2": [
+       0.3580506545034069,
+       0.33632624663567523,
+       0.3571252317639686,
+       0.3527467438619575,
+       0.24523114052884887
+      ],
+      "MAE": 0.6369430804151339,
+      "CI95": [
+       0.20842304262848185,
+       0.4570387433071825
+      ],
+      "delta_HDRidge_CI95": [
+       -0.04470712094987612,
+       0.034546197398881276
+      ],
+      "delta_HDRBF_CI95": [
+       -0.054904681559928364,
+       0.05676404897550118
+      ],
+      "delta_inner_select_CI95": [
+       -0.03369485591518777,
+       0.07577523445622651
+      ],
+      "point_delta_HDRidge": -0.008642505842310522
+     },
+     "900-1200": {
+      "R2": 0.31214956674290384,
+      "seed_R2": [
+       0.411016341039105,
+       0.287694428297255,
+       0.3366834169046412,
+       0.3134561279615493,
+       0.2118975195119681
+      ],
+      "MAE": 0.6454908184131469,
+      "CI95": [
+       0.16559022493168615,
+       0.43542233917369466
+      ],
+      "delta_HDRidge_CI95": [
+       -0.08410472498976886,
+       0.016397588817762387
+      ],
+      "delta_HDRBF_CI95": [
+       -0.10379145860027314,
+       0.05771071530044646
+      ],
+      "delta_inner_select_CI95": [
+       -0.07576792593365253,
+       0.07048185678446753
+      ],
+      "point_delta_HDRidge": -0.02638894255817814
+     }
+    },
+    "RDKit": {},
+    "Polymer": {},
+    "Chain": {
+     "N1": {
+      "R2": 0.12764339119775225,
+      "seed_R2": [
+       0.09154141357883983,
+       0.058703983684006755,
+       0.17380946590076485,
+       0.137695419887515,
+       0.1764666729376343
+      ],
+      "MAE": 0.7621287099171206,
+      "CI95": [
+       -0.0905693599851207,
+       0.2744090033311295
+      ],
+      "delta_HDRidge_CI95": [
+       -0.06552786275824381,
+       0.02861274339112174
+      ],
+      "delta_HDRBF_CI95": [
+       -0.2613583775004758,
+       -0.027100030493445025
+      ],
+      "delta_inner_select_CI95": [
+       -0.17312823440027222,
+       -0.010585632073823913
+      ],
+      "point_delta_HDRidge": -0.015778759512305784
+     },
+     "N3": {
+      "R2": 0.17299144986438186,
+      "seed_R2": [
+       0.11853651885597605,
+       0.16755296293100375,
+       0.207371280386063,
+       0.1804510177273725,
+       0.1910454694214947
+      ],
+      "MAE": 0.7430066010901201,
+      "CI95": [
+       -0.051969780369084825,
+       0.30938352893021875
+      ],
+      "delta_HDRidge_CI95": [
+       -0.037632472158356696,
+       0.07475430594767003
+      ],
+      "delta_HDRBF_CI95": [
+       -0.23668377796360882,
+       0.025110254284593035
+      ],
+      "delta_inner_select_CI95": [
+       -0.15212197851646198,
+       0.03728255430987431
+      ],
+      "point_delta_HDRidge": 0.029569299154323825
+     },
+     "N5": {
+      "R2": 0.10828853926982185,
+      "seed_R2": [
+       0.05370302924883641,
+       0.13786342283306252,
+       0.18602370601089346,
+       0.07108165232758668,
+       0.09277088592872984
+      ],
+      "MAE": 0.7781672495727081,
+      "CI95": [
+       -0.08876715740536008,
+       0.23713852224909526
+      ],
+      "delta_HDRidge_CI95": [
+       -0.08861170100334193,
+       0.008845415799201664
+      ],
+      "delta_HDRBF_CI95": [
+       -0.26500811688627135,
+       -0.05480535435823582
+      ],
+      "delta_inner_select_CI95": [
+       -0.19234774314828013,
+       -0.03888038782763399
+      ],
+      "point_delta_HDRidge": -0.03513361144023619
+     }
+    }
+   },
+   "common_AD": {
+    "FTIR fine_full": {
+     "coverage": [
+      {
+       "coverage": 0.5,
+       "R2": {
+        "HD RBF": 0.5828771132590996,
+        "HD Ridge": 0.5578838936117524,
+        "Router": 0.5500981000701115,
+        "CV selector": 0.5544503169023367,
+        "Ridge1": 0.5500981000701115
+       },
+       "MAE": {
+        "HD RBF": 0.4556489141051145,
+        "HD Ridge": 0.45955878465847566,
+        "Router": 0.4688366495039095,
+        "CV selector": 0.465630119890976,
+        "Ridge1": 0.4688366495039095
+       }
+      },
+      {
+       "coverage": 0.6048387096774194,
+       "R2": {
+        "HD RBF": 0.583892111623436,
+        "HD Ridge": 0.5570240849423942,
+        "Router": 0.5513216946478418,
+        "CV selector": 0.5587319211297859,
+        "Ridge1": 0.5513216946478418
+       },
+       "MAE": {
+        "HD RBF": 0.4621835073565322,
+        "HD Ridge": 0.4662217686517144,
+        "Router": 0.4752129850933452,
+        "CV selector": 0.4686452579986244,
+        "Ridge1": 0.4752129850933452
+       }
+      },
+      {
+       "coverage": 0.7016129032258065,
+       "R2": {
+        "HD RBF": 0.5049468142158866,
+        "HD Ridge": 0.47826534828325773,
+        "Router": 0.505902763395637,
+        "CV selector": 0.471861717305584,
+        "Ridge1": 0.505902763395637
+       },
+       "MAE": {
+        "HD RBF": 0.4913951703004885,
+        "HD Ridge": 0.49616665314028213,
+        "Router": 0.49298141047091426,
+        "CV selector": 0.5008987288158898,
+        "Ridge1": 0.49298141047091426
+       }
+      },
+      {
+       "coverage": 0.8064516129032258,
+       "R2": {
+        "HD RBF": 0.4662504232070428,
+        "HD Ridge": 0.4375423337264521,
+        "Router": 0.4669885702532133,
+        "CV selector": 0.4294241129756624,
+        "Ridge1": 0.4669885702532133
+       },
+       "MAE": {
+        "HD RBF": 0.5065614782819061,
+        "HD Ridge": 0.5109227130683169,
+        "Router": 0.5064169790312664,
+        "CV selector": 0.5174086637831913,
+        "Ridge1": 0.5064169790312664
+       }
+      },
+      {
+       "coverage": 0.9032258064516129,
+       "R2": {
+        "HD RBF": 0.3367583260609711,
+        "HD Ridge": 0.35610000090158933,
+        "Router": 0.3598523336847467,
+        "CV selector": 0.3190883899082191,
+        "Ridge1": 0.3598523336847467
+       },
+       "MAE": {
+        "HD RBF": 0.6061253498426838,
+        "HD Ridge": 0.5989583736599471,
+        "Router": 0.5952257123672426,
+        "CV selector": 0.6137229349308545,
+        "Ridge1": 0.5952257123672426
+       }
+      },
+      {
+       "coverage": 1.0,
+       "R2": {
+        "HD RBF": 0.3216917765373317,
+        "HD Ridge": 0.3385385093010823,
+        "Router": 0.3345160934007465,
+        "CV selector": 0.30419368743231745,
+        "Ridge1": 0.3345160934007465
+       },
+       "MAE": {
+        "HD RBF": 0.6346961587729013,
+        "HD Ridge": 0.6274378886972216,
+        "Router": 0.6259382265122687,
+        "CV selector": 0.6423718137060362,
+        "Ridge1": 0.6259382265122687
+       }
+      }
+     ],
+     "extreme_share_SSE": 0.5600963014471555,
+     "max_cluster_share_SSE": 0.2996667319602422,
+     "posthoc_R2_rm_max_error_cluster": 0.36938577658996397,
+     "nearest_vs_farthest_quartile_MAE": [
+      0.392814203155782,
+      0.518483625054447,
+      0.5361612381815649,
+      1.0913255686998113
+     ]
+    },
+    "Chain": {
+     "coverage": [
+      {
+       "coverage": 0.5,
+       "R2": {
+        "HD RBF": 0.4710422292498493,
+        "HD Ridge": 0.38829935402221105,
+        "Router": 0.45314407760876296,
+        "CV selector": 0.44152024295766323,
+        "Ridge1": 0.35778229120887184
+       },
+       "MAE": {
+        "HD RBF": 0.5545084453126184,
+        "HD Ridge": 0.6019776778616192,
+        "Router": 0.5647168265919078,
+        "CV selector": 0.5714651932109355,
+        "Ridge1": 0.6183691564879923
+       }
+      },
+      {
+       "coverage": 0.6048387096774194,
+       "R2": {
+        "HD RBF": 0.48196224027982515,
+        "HD Ridge": 0.3894286482745505,
+        "Router": 0.4659967379213792,
+        "CV selector": 0.452434235402696,
+        "Ridge1": 0.3637068717334687
+       },
+       "MAE": {
+        "HD RBF": 0.5463951037306017,
+        "HD Ridge": 0.5995624076198967,
+        "Router": 0.5544639783085005,
+        "CV selector": 0.5631462671947652,
+        "Ridge1": 0.6138591458375728
+       }
+      },
+      {
+       "coverage": 0.7016129032258065,
+       "R2": {
+        "HD RBF": 0.4813017127334456,
+        "HD Ridge": 0.3555717550873866,
+        "Router": 0.4590912270940066,
+        "CV selector": 0.4452113221882099,
+        "Ridge1": 0.3391618597039515
+       },
+       "MAE": {
+        "HD RBF": 0.5355337543843075,
+        "HD Ridge": 0.6008979733142316,
+        "Router": 0.543849189926257,
+        "CV selector": 0.553521247718275,
+        "Ridge1": 0.608893312175159
+       }
+      },
+      {
+       "coverage": 0.8064516129032258,
+       "R2": {
+        "HD RBF": 0.3978037055270316,
+        "HD Ridge": 0.2961108027534243,
+        "Router": 0.3768700219788924,
+        "CV selector": 0.36573154117806717,
+        "Ridge1": 0.275823868066438
+       },
+       "MAE": {
+        "HD RBF": 0.5632060321379613,
+        "HD Ridge": 0.6209508258097209,
+        "Router": 0.5705338798278125,
+        "CV selector": 0.5768568469813861,
+        "Ridge1": 0.6305460855220884
+       }
+      },
+      {
+       "coverage": 0.9032258064516129,
+       "R2": {
+        "HD RBF": 0.2829912019335147,
+        "HD Ridge": 0.19392766903392966,
+        "Router": 0.2688103372986016,
+        "CV selector": 0.2428346718998522,
+        "Ridge1": 0.17409588004839038
+       },
+       "MAE": {
+        "HD RBF": 0.6587958560479342,
+        "HD Ridge": 0.722852674874513,
+        "Router": 0.6664818641103782,
+        "CV selector": 0.6765675624542593,
+        "Ridge1": 0.7362912462716257
+       }
+      },
+      {
+       "coverage": 1.0,
+       "R2": {
+        "HD RBF": 0.24345124923710915,
+        "HD Ridge": 0.14342215071005837,
+        "Router": 0.2270501583234279,
+        "CV selector": 0.20873307927878282,
+        "Ridge1": 0.13216075664049864
+       },
+       "MAE": {
+        "HD RBF": 0.6906440150205777,
+        "HD Ridge": 0.7583499268572851,
+        "Router": 0.7002017072029799,
+        "CV selector": 0.7074275319559257,
+        "Ridge1": 0.7693109984059013
+       }
+      }
+     ],
+     "extreme_share_SSE": 0.560728085744365,
+     "max_cluster_share_SSE": 0.25708190638723943,
+     "posthoc_R2_rm_max_error_cluster": 0.25387811866324084,
+     "nearest_vs_farthest_quartile_MAE": [
+      0.5234411206399122,
+      0.5855757699853248,
+      0.5482402173572433,
+      1.105318952099831
+     ]
+    }
+   },
+   "active_subspaces_descriptive": {
+    "FTIR fine_full": {
+     "Ridge1": {
+      "intensity": {
+       "energy_fraction": 0.43917337538564816,
+       "available_dimension_fraction": 0.2245555555555555,
+       "relative_to_dimension_share": 1.9557448681201555
+      },
+      "shape": {
+       "energy_fraction": 0.3404659126539663,
+       "available_dimension_fraction": 0.5613888888888888,
+       "relative_to_dimension_share": 0.606470700422701
+      },
+      "other": {
+       "energy_fraction": 0.2203607119603857,
+       "available_dimension_fraction": 0.21405555555555558,
+       "relative_to_dimension_share": 1.0294557008271326
+      },
+      "1200-1500": {
+       "energy_fraction": 0.1179666845688333,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.0506681455907967
+      },
+      "1500-1800": {
+       "energy_fraction": 0.0850239633477841,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.7572643939931292
+      },
+      "1800-2200": {
+       "energy_fraction": 0.04650018186605258,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.41415302997968656
+      },
+      "2200-2500": {
+       "energy_fraction": 0.13763887544573364,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.225878158348939
+      },
+      "2500-2800": {
+       "energy_fraction": 0.04017073847689479,
+       "available_dimension_fraction": 0.10177777777777783,
+       "relative_to_dimension_share": 0.3946906618908875
+      },
+      "2800-3100": {
+       "energy_fraction": 0.18019724703890067,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.6049235263237074
+      },
+      "3100-3600": {
+       "energy_fraction": 0.2545893103626916,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 2.267495094769149
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.062224531888318044,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.554201669465475
+      },
+      "900-1200": {
+       "energy_fraction": 0.07568846700479126,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.6741179644167457
+      }
+     },
+     "Active1": {
+      "intensity": {
+       "energy_fraction": 0.4069101229652617,
+       "available_dimension_fraction": 0.2245555555555555,
+       "relative_to_dimension_share": 1.8120688306221455
+      },
+      "shape": {
+       "energy_fraction": 0.37845019894487836,
+       "available_dimension_fraction": 0.5613888888888888,
+       "relative_to_dimension_share": 0.674131972390679
+      },
+      "other": {
+       "energy_fraction": 0.21463967808985995,
+       "available_dimension_fraction": 0.21405555555555558,
+       "relative_to_dimension_share": 1.002728836132229
+      },
+      "1200-1500": {
+       "energy_fraction": 0.11508536385560313,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.0250057146961191
+      },
+      "1500-1800": {
+       "energy_fraction": 0.06893622077438608,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.6139792053136811
+      },
+      "1800-2200": {
+       "energy_fraction": 0.0528766966518882,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.4709453437575397
+      },
+      "2200-2500": {
+       "energy_fraction": 0.14392206688979145,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.2818392894687018
+      },
+      "2500-2800": {
+       "energy_fraction": 0.04789424328453174,
+       "available_dimension_fraction": 0.10177777777777783,
+       "relative_to_dimension_share": 0.4705766261580627
+      },
+      "2800-3100": {
+       "energy_fraction": 0.21500569810650383,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.9149443671039434
+      },
+      "3100-3600": {
+       "energy_fraction": 0.22402950653220471,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.9953147538741642
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.061096877825160295,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.5441582389178058
+      },
+      "900-1200": {
+       "energy_fraction": 0.07115332607993048,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.6337258136757788
+      }
+     },
+     "Active2_3": {
+      "intensity": {
+       "energy_fraction": 0.19610420103138768,
+       "available_dimension_fraction": 0.2245555555555555,
+       "relative_to_dimension_share": 0.8732992623861897
+      },
+      "shape": {
+       "energy_fraction": 0.5123153270412606,
+       "available_dimension_fraction": 0.5613888888888888,
+       "relative_to_dimension_share": 0.9125854415381189
+      },
+      "other": {
+       "energy_fraction": 0.2915804719273516,
+       "available_dimension_fraction": 0.21405555555555558,
+       "relative_to_dimension_share": 1.3621719425622445
+      },
+      "1200-1500": {
+       "energy_fraction": 0.14985815170690964,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.3347089216844998
+      },
+      "1500-1800": {
+       "energy_fraction": 0.08375799294389488,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.7459890514547789
+      },
+      "1800-2200": {
+       "energy_fraction": 0.09458061982488906,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.8423805823097494
+      },
+      "2200-2500": {
+       "energy_fraction": 0.14204741405876428,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.265142727886075
+      },
+      "2500-2800": {
+       "energy_fraction": 0.09008251173779153,
+       "available_dimension_fraction": 0.10177777777777783,
+       "relative_to_dimension_share": 0.8850901808298289
+      },
+      "2800-3100": {
+       "energy_fraction": 0.11168118193068201,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.9946864298625812
+      },
+      "3100-3600": {
+       "energy_fraction": 0.1516007252637067,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 1.3502291215965962
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.0821041307235394,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.7312589574585402
+      },
+      "900-1200": {
+       "energy_fraction": 0.09428727180982235,
+       "available_dimension_fraction": 0.11227777777777775,
+       "relative_to_dimension_share": 0.8397678835115303
+      }
+     }
+    },
+    "Chain": {
+     "Ridge1": {
+      "N1": {
+       "energy_fraction": 0.17309580147915532,
+       "available_dimension_fraction": 0.2335566188197767,
+       "relative_to_dimension_share": 0.7411299339485823
+      },
+      "N3": {
+       "energy_fraction": 0.3685172774967754,
+       "available_dimension_fraction": 0.3765504670767831,
+       "relative_to_dimension_share": 0.9786663667094333
+      },
+      "N5": {
+       "energy_fraction": 0.4583869210240693,
+       "available_dimension_fraction": 0.38989291410344057,
+       "relative_to_dimension_share": 1.1756738951722958
+      }
+     },
+     "Active1": {
+      "N1": {
+       "energy_fraction": 0.16048557795610288,
+       "available_dimension_fraction": 0.2335566188197767,
+       "relative_to_dimension_share": 0.6871377859770316
+      },
+      "N3": {
+       "energy_fraction": 0.4034754948919324,
+       "available_dimension_fraction": 0.3765504670767831,
+       "relative_to_dimension_share": 1.0715044334539598
+      },
+      "N5": {
+       "energy_fraction": 0.4360389271519648,
+       "available_dimension_fraction": 0.38989291410344057,
+       "relative_to_dimension_share": 1.1183556083716912
+      }
+     },
+     "Active2_3": {
+      "N1": {
+       "energy_fraction": 0.1933844646753831,
+       "available_dimension_fraction": 0.2335566188197767,
+       "relative_to_dimension_share": 0.8279982201001448
+      },
+      "N3": {
+       "energy_fraction": 0.36568032715918525,
+       "available_dimension_fraction": 0.3765504670767831,
+       "relative_to_dimension_share": 0.9711323159363356
+      },
+      "N5": {
+       "energy_fraction": 0.4409352081654319,
+       "available_dimension_fraction": 0.38989291410344057,
+       "relative_to_dimension_share": 1.1309136232428414
+      }
+     }
+    }
+   }
+  },
+  "strict_alt": {
+   "loadings": {
+    "FTIR full": {
+     "top_features": [
+      {
+       "feature": "1173.0726",
+       "mean_signed_loading": 0.13522509022025847,
+       "mean_abs_loading": 0.13522509022025847,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1167.4265",
+       "mean_signed_loading": 0.12504115015669878,
+       "mean_abs_loading": 0.12504115015669878,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1777.205",
+       "mean_signed_loading": -0.12220541215421298,
+       "mean_abs_loading": 0.12220541215421298,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1178.7187",
+       "mean_signed_loading": 0.11996149604404556,
+       "mean_abs_loading": 0.11996149604404556,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1771.5589",
+       "mean_signed_loading": -0.11268614936433248,
+       "mean_abs_loading": 0.11268614936433248,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1782.8511",
+       "mean_signed_loading": -0.10909323539602982,
+       "mean_abs_loading": 0.10909323539602982,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1161.7805",
+       "mean_signed_loading": 0.1054783014600737,
+       "mean_abs_loading": 0.1054783014600737,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "890.76781",
+       "mean_signed_loading": -0.10201203870321854,
+       "mean_abs_loading": 0.10201203870321854,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2855.6095",
+       "mean_signed_loading": 0.10004816184449745,
+       "mean_abs_loading": 0.10004816184449745,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1765.9128",
+       "mean_signed_loading": -0.09926157650775547,
+       "mean_abs_loading": 0.09926157650775547,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "885.12171",
+       "mean_signed_loading": -0.09838311986614544,
+       "mean_abs_loading": 0.09838311986614544,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1737.6823",
+       "mean_signed_loading": 0.0913290394848191,
+       "mean_abs_loading": 0.0913290394848191,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.7075262879970949
+    },
+    "FTIR fine_core": {
+     "top_features": [
+      {
+       "feature": "3100-3600 | Area",
+       "mean_signed_loading": -0.34765547070182407,
+       "mean_abs_loading": 0.34765547070182407,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Area",
+       "mean_signed_loading": 0.3226601533042453,
+       "mean_abs_loading": 0.3226601533042453,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "3100-3600 | Height",
+       "mean_signed_loading": -0.3205517867439567,
+       "mean_abs_loading": 0.3205517867439567,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Height",
+       "mean_signed_loading": 0.22534048830116338,
+       "mean_abs_loading": 0.2316920658943863,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Height",
+       "mean_signed_loading": -0.22347507115463722,
+       "mean_abs_loading": 0.22347507115463722,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "650-900 | Height",
+       "mean_signed_loading": 0.20382257575521445,
+       "mean_abs_loading": 0.20382257575521445,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Area",
+       "mean_signed_loading": -0.10828753178767256,
+       "mean_abs_loading": 0.17522559706920593,
+       "abs_sign_agreement": 0.6,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | RMS width",
+       "mean_signed_loading": 0.17481382395628756,
+       "mean_abs_loading": 0.17481382395628756,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Asymmetry",
+       "mean_signed_loading": 0.168712453572409,
+       "mean_abs_loading": 0.17054225786158778,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Centroid",
+       "mean_signed_loading": 0.13693109209409063,
+       "mean_abs_loading": 0.13693109209409063,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "900-1200 | Centroid",
+       "mean_signed_loading": 0.13111467488916076,
+       "mean_abs_loading": 0.13111467488916076,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | RMS width",
+       "mean_signed_loading": 0.12415246738293183,
+       "mean_abs_loading": 0.1242006150733505,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.7982177381552884
+    },
+    "FTIR fine_full": {
+     "top_features": [
+      {
+       "feature": "3100-3600 | Area",
+       "mean_signed_loading": -0.3111357900382475,
+       "mean_abs_loading": 0.3111357900382475,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "3100-3600 | Height",
+       "mean_signed_loading": -0.30334430238862586,
+       "mean_abs_loading": 0.30334430238862586,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Area",
+       "mean_signed_loading": 0.23309117163353327,
+       "mean_abs_loading": 0.23309117163353327,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Height",
+       "mean_signed_loading": 0.18423736448324454,
+       "mean_abs_loading": 0.18423736448324454,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Asymmetry",
+       "mean_signed_loading": 0.17071959089489547,
+       "mean_abs_loading": 0.17118293924805028,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Height",
+       "mean_signed_loading": -0.16505053073813414,
+       "mean_abs_loading": 0.16505053073813414,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | FWHM",
+       "mean_signed_loading": 0.1525579968675148,
+       "mean_abs_loading": 0.1525579968675148,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2200-2500 | Area",
+       "mean_signed_loading": -0.12840769115742678,
+       "mean_abs_loading": 0.1484145900720548,
+       "abs_sign_agreement": 0.6,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | RMS width",
+       "mean_signed_loading": 0.14533494819608087,
+       "mean_abs_loading": 0.14533494819608087,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Peak position",
+       "mean_signed_loading": 0.14380151379455292,
+       "mean_abs_loading": 0.14380151379455292,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "2800-3100 | Peak count",
+       "mean_signed_loading": 0.14027115352407651,
+       "mean_abs_loading": 0.14027115352407651,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "1200-1500 | Peak count",
+       "mean_signed_loading": 0.13842172981797846,
+       "mean_abs_loading": 0.13842172981797846,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {
+      "intensity": 0.4403779161201124,
+      "shape": 0.3442344212416606,
+      "other": 0.2153876626382271,
+      "1200-1500": 0.1145755418694922,
+      "1500-1800": 0.07821233676309544,
+      "1800-2200": 0.04594430124953843,
+      "2200-2500": 0.13956872589272518,
+      "2500-2800": 0.03843780180417919,
+      "2800-3100": 0.19090929139226356,
+      "3100-3600": 0.25574083546154347,
+      "3600-4000": 0.0,
+      "650-900": 0.05996434392676418,
+      "900-1200": 0.0766468216403983
+     },
+     "cross_fold_axis_cosine_approx": 0.8132677487625315
+    },
+    "RDKit": {
+     "top_features": [
+      {
+       "feature": "rd_HBD",
+       "mean_signed_loading": -0.5054567482930373,
+       "mean_abs_loading": 0.5054567482930373,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_HeavyAtoms",
+       "mean_signed_loading": 0.432216131622318,
+       "mean_abs_loading": 0.432216131622318,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_MolWt_repeat",
+       "mean_signed_loading": 0.39571636357352774,
+       "mean_abs_loading": 0.41003258691507855,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_TPSA",
+       "mean_signed_loading": -0.40127987884735844,
+       "mean_abs_loading": 0.40127987884735844,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_AromaticRings",
+       "mean_signed_loading": -0.24993133097132209,
+       "mean_abs_loading": 0.25218314407079667,
+       "abs_sign_agreement": 0.92,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_RingCount",
+       "mean_signed_loading": -0.16010276730664302,
+       "mean_abs_loading": 0.16010276730664302,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_HBA",
+       "mean_signed_loading": -0.12877137633247213,
+       "mean_abs_loading": 0.1430082173798994,
+       "abs_sign_agreement": 0.6,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_Heteroatoms",
+       "mean_signed_loading": -0.1163429525094515,
+       "mean_abs_loading": 0.13847745356911706,
+       "abs_sign_agreement": 0.76,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_RotBonds",
+       "mean_signed_loading": 0.023291938780691433,
+       "mean_abs_loading": 0.11069020527798887,
+       "abs_sign_agreement": 0.28,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "rd_FractionCSP3",
+       "mean_signed_loading": 0.03125483425592547,
+       "mean_abs_loading": 0.07829079150183746,
+       "abs_sign_agreement": 0.36,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.8746354018074843
+    },
+    "Polymer": {
+     "top_features": [
+      {
+       "feature": "emb_33",
+       "mean_signed_loading": 0.2310359207098547,
+       "mean_abs_loading": 0.2310359207098547,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_81",
+       "mean_signed_loading": -0.22286785700264647,
+       "mean_abs_loading": 0.22286785700264647,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_62",
+       "mean_signed_loading": -0.22205008496688056,
+       "mean_abs_loading": 0.22205008496688056,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_24",
+       "mean_signed_loading": 0.20508257687720127,
+       "mean_abs_loading": 0.20508257687720127,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_66",
+       "mean_signed_loading": 0.191053741208309,
+       "mean_abs_loading": 0.191053741208309,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_110",
+       "mean_signed_loading": 0.16115724512854498,
+       "mean_abs_loading": 0.16115724512854498,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_53",
+       "mean_signed_loading": -0.14892773988044872,
+       "mean_abs_loading": 0.14892773988044872,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_112",
+       "mean_signed_loading": -0.14550352968717883,
+       "mean_abs_loading": 0.14550352968717883,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_15",
+       "mean_signed_loading": 0.13382689050395952,
+       "mean_abs_loading": 0.13382689050395952,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_39",
+       "mean_signed_loading": -0.12804644135167836,
+       "mean_abs_loading": 0.12804644135167836,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_117",
+       "mean_signed_loading": -0.12479347633780045,
+       "mean_abs_loading": 0.12479347633780045,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "emb_60",
+       "mean_signed_loading": -0.11928527867417946,
+       "mean_abs_loading": 0.11928527867417946,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {},
+     "cross_fold_axis_cosine_approx": 0.7962406581102126
+    },
+    "Chain": {
+     "top_features": [
+      {
+       "feature": "N5_r3.0A_beta1_per_atom_sd",
+       "mean_signed_loading": -0.24238867232322076,
+       "mean_abs_loading": 0.24238867232322076,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_backbone_torsion_cos_mean",
+       "mean_signed_loading": 0.16407241974787057,
+       "mean_abs_loading": 0.16407241974787057,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_beta1_per_atom_mean",
+       "mean_signed_loading": -0.15138768497991742,
+       "mean_abs_loading": 0.15138768497991742,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.5A_interrepeat_triangle_fraction_sd",
+       "mean_signed_loading": 0.14895266262035256,
+       "mean_abs_loading": 0.14895266262035256,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N1_r3.5A_nonlocal_contact_fraction_mean",
+       "mean_signed_loading": -0.14803245966842943,
+       "mean_abs_loading": 0.14803245966842943,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_interrepeat_contact_fraction_sd",
+       "mean_signed_loading": -0.13294846206757996,
+       "mean_abs_loading": 0.13294846206757996,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_edge_density_sd",
+       "mean_signed_loading": -0.13262408216148372,
+       "mean_abs_loading": 0.13262408216148372,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r3.0A_interrepeat_contact_fraction_sd",
+       "mean_signed_loading": -0.12460442285127109,
+       "mean_abs_loading": 0.12460442285127109,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N5_r3.0A_nonlocal_contact_fraction_sd",
+       "mean_signed_loading": -0.12274420884764291,
+       "mean_abs_loading": 0.12274420884764291,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r3.5A_interrepeat_triangle_fraction_sd",
+       "mean_signed_loading": 0.12175850738324392,
+       "mean_abs_loading": 0.12175850738324392,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r4.0A_beta1_per_atom_sd",
+       "mean_signed_loading": 0.11076113038615029,
+       "mean_abs_loading": 0.11076113038615029,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      },
+      {
+       "feature": "N3_r3.5A_nonlocal_contact_fraction_mean",
+       "mean_signed_loading": -0.10879144123126572,
+       "mean_abs_loading": 0.10879144123126572,
+       "abs_sign_agreement": 1.0,
+       "n_folds_with_feature": 25
+      }
+     ],
+     "group_weight_energy": {
+      "N1": 0.16033814450821737,
+      "N3": 0.36744218375939697,
+      "N5": 0.47221967173238566
+     },
+     "cross_fold_axis_cosine_approx": 0.7792693099831843
+    }
+   },
+   "drop_controls": {
+    "FTIR full": {},
+    "FTIR fine_core": {},
+    "FTIR fine_full": {
+     "intensity": {
+      "R2": 0.04659767242533874,
+      "seed_R2": [
+       0.0540783429788918,
+       0.05166500129424245,
+       0.04861617976353605,
+       0.05294600064393329,
+       0.025682837446089568
+      ],
+      "MAE": 0.8190740976272023,
+      "CI95": [
+       -0.09004808435388104,
+       0.1363567069203946
+      ],
+      "delta_HDRidge_CI95": [
+       -0.3714351034499911,
+       -0.1560388106156633
+      ],
+      "delta_HDRBF_CI95": [
+       -0.3773174115240537,
+       -0.14549515078928582
+      ],
+      "delta_inner_select_CI95": [
+       -0.34370689483161976,
+       -0.14317747329399197
+      ],
+      "point_delta_HDRidge": -0.2619831887846805
+     },
+     "shape": {
+      "R2": 0.3493133694155196,
+      "seed_R2": [
+       0.27822386829173096,
+       0.285384511486902,
+       0.37929164140201743,
+       0.3962144148973372,
+       0.4074524109996106
+      ],
+      "MAE": 0.6432153302818577,
+      "CI95": [
+       0.18150152916635004,
+       0.47019689707302004
+      ],
+      "delta_HDRidge_CI95": [
+       -0.07782201765940008,
+       0.15203906879569218
+      ],
+      "delta_HDRBF_CI95": [
+       -0.08556957416434072,
+       0.16271568368509576
+      ],
+      "delta_inner_select_CI95": [
+       -0.06027800856580182,
+       0.16829127963795606
+      ],
+      "point_delta_HDRidge": 0.04073250820550034
+     },
+     "other": {
+      "R2": 0.23466214473048363,
+      "seed_R2": [
+       0.30210055550809256,
+       0.1993981054872388,
+       0.15998909687744445,
+       0.22775905982727584,
+       0.2840639059523662
+      ],
+      "MAE": 0.6816274830982129,
+      "CI95": [
+       0.01754063293237313,
+       0.3988252660019166
+      ],
+      "delta_HDRidge_CI95": [
+       -0.18221588199761715,
+       0.027710702361716508
+      ],
+      "delta_HDRBF_CI95": [
+       -0.18939631017610775,
+       0.02609892467065383
+      ],
+      "delta_inner_select_CI95": [
+       -0.17284702240983937,
+       0.0472811357303807
+      ],
+      "point_delta_HDRidge": -0.07391871647953563
+     },
+     "1200-1500": {
+      "R2": 0.2912262453608362,
+      "seed_R2": [
+       0.3066911348814231,
+       0.272416470125997,
+       0.33278774864590843,
+       0.23179082437604792,
+       0.3124450487748044
+      ],
+      "MAE": 0.660799705764147,
+      "CI95": [
+       0.1285945924813901,
+       0.418486296045921
+      ],
+      "delta_HDRidge_CI95": [
+       -0.06286434172037957,
+       0.04861878009273617
+      ],
+      "delta_HDRBF_CI95": [
+       -0.07339034835251454,
+       0.04870191481749394
+      ],
+      "delta_inner_select_CI95": [
+       -0.05497890581441918,
+       0.06334391723485855
+      ],
+      "point_delta_HDRidge": -0.017354615849183075
+     },
+     "1500-1800": {
+      "R2": 0.26811372647407306,
+      "seed_R2": [
+       0.3348581511760882,
+       0.23876449015401724,
+       0.1892507194568135,
+       0.3078021520446881,
+       0.2698931195387584
+      ],
+      "MAE": 0.6780356938027435,
+      "CI95": [
+       0.048910729662483554,
+       0.4139151936527479
+      ],
+      "delta_HDRidge_CI95": [
+       -0.11810200975813502,
+       0.007865194459368055
+      ],
+      "delta_HDRBF_CI95": [
+       -0.15811542262376782,
+       0.05067850755990948
+      ],
+      "delta_inner_select_CI95": [
+       -0.12038184620203199,
+       0.04200145487277469
+      ],
+      "point_delta_HDRidge": -0.04046713473594621
+     },
+     "1800-2200": {
+      "R2": 0.3064969690237356,
+      "seed_R2": [
+       0.290585260611674,
+       0.2824860159096778,
+       0.2925435211592551,
+       0.3622869848584086,
+       0.3045830625796624
+      ],
+      "MAE": 0.6584622543846268,
+      "CI95": [
+       0.15325590059739622,
+       0.4325445812858124
+      ],
+      "delta_HDRidge_CI95": [
+       -0.05454751813692141,
+       0.06890393531151924
+      ],
+      "delta_HDRBF_CI95": [
+       -0.053416276166072856,
+       0.06300590984427284
+      ],
+      "delta_inner_select_CI95": [
+       -0.031096176791555574,
+       0.0744019322018506
+      ],
+      "point_delta_HDRidge": -0.0020838921862836868
+     },
+     "2200-2500": {
+      "R2": 0.2698372606865469,
+      "seed_R2": [
+       0.2842700443360864,
+       0.27363235179897427,
+       0.1972332827935337,
+       0.2624610669917349,
+       0.3315895575124057
+      ],
+      "MAE": 0.6765621449312413,
+      "CI95": [
+       0.08107347154194591,
+       0.3968846635400803
+      ],
+      "delta_HDRidge_CI95": [
+       -0.13296058078523124,
+       0.04201631787766391
+      ],
+      "delta_HDRBF_CI95": [
+       -0.14888756962439123,
+       0.07267696533810665
+      ],
+      "delta_inner_select_CI95": [
+       -0.1271407452494038,
+       0.06218846720750148
+      ],
+      "point_delta_HDRidge": -0.038743600523472366
+     },
+     "2500-2800": {
+      "R2": 0.2782519343310075,
+      "seed_R2": [
+       0.27111124210645077,
+       0.23261397768733194,
+       0.29186814424666807,
+       0.29718773183272695,
+       0.2984785757818591
+      ],
+      "MAE": 0.688273286137764,
+      "CI95": [
+       0.10077188615579995,
+       0.39616219416383486
+      ],
+      "delta_HDRidge_CI95": [
+       -0.10307060672898456,
+       0.028744078967528324
+      ],
+      "delta_HDRBF_CI95": [
+       -0.1187486628467005,
+       0.0453909328054677
+      ],
+      "delta_inner_select_CI95": [
+       -0.08283225916594762,
+       0.041869734633283195
+      ],
+      "point_delta_HDRidge": -0.030328926879011786
+     },
+     "2800-3100": {
+      "R2": 0.16301833744568994,
+      "seed_R2": [
+       0.24879040627874982,
+       0.11597978985107527,
+       0.13608092919082915,
+       0.16317591304482082,
+       0.15106464886297455
+      ],
+      "MAE": 0.727691965578054,
+      "CI95": [
+       0.014644700439156414,
+       0.275123908516672
+      ],
+      "delta_HDRidge_CI95": [
+       -0.22256115006566518,
+       -0.048117330870129066
+      ],
+      "delta_HDRBF_CI95": [
+       -0.2277530174452151,
+       -0.04779137509599712
+      ],
+      "delta_inner_select_CI95": [
+       -0.20624832736564958,
+       -0.038515939043794856
+      ],
+      "point_delta_HDRidge": -0.14556252376432932
+     },
+     "3100-3600": {
+      "R2": 0.1564056620572457,
+      "seed_R2": [
+       0.17856098323118974,
+       0.11961756698582826,
+       0.17836872928475256,
+       0.12332605353825976,
+       0.18215497724619822
+      ],
+      "MAE": 0.7316658109449241,
+      "CI95": [
+       0.00048552592253805105,
+       0.32429963039788634
+      ],
+      "delta_HDRidge_CI95": [
+       -0.24698207845498113,
+       -0.0004979392142485375
+      ],
+      "delta_HDRBF_CI95": [
+       -0.20853065099212867,
+       -0.024304007354095193
+      ],
+      "delta_inner_select_CI95": [
+       -0.22203238513750725,
+       0.006646630118684811
+      ],
+      "point_delta_HDRidge": -0.15217519915277355
+     },
+     "3600-4000": {
+      "R2": 0.30858086121001926,
+      "seed_R2": [
+       0.36912203807428756,
+       0.30023603065796967,
+       0.27567930305415933,
+       0.299308433131391,
+       0.29855850113228866
+      ],
+      "MAE": 0.660129074259104,
+      "CI95": [
+       0.13519493452511153,
+       0.4328269214218088
+      ],
+      "delta_HDRidge_CI95": [
+       0.0,
+       0.0
+      ],
+      "delta_HDRBF_CI95": [
+       -0.05475319766440123,
+       0.06269800691618756
+      ],
+      "delta_inner_select_CI95": [
+       -0.014975827426218682,
+       0.045883082631757055
+      ],
+      "point_delta_HDRidge": 0.0
+     },
+     "650-900": {
+      "R2": 0.32213389752691246,
+      "seed_R2": [
+       0.3487981481030865,
+       0.3010755487459722,
+       0.31223306021925534,
+       0.35517423724225405,
+       0.29338849332399375
+      ],
+      "MAE": 0.634187627911024,
+      "CI95": [
+       0.1578366469112963,
+       0.456060483792365
+      ],
+      "delta_HDRidge_CI95": [
+       -0.03347058866927061,
+       0.10002763286444138
+      ],
+      "delta_HDRBF_CI95": [
+       -0.041910306775738995,
+       0.08424674680135381
+      ],
+      "delta_inner_select_CI95": [
+       -0.01566413795009767,
+       0.10677828843498564
+      ],
+      "point_delta_HDRidge": 0.013553036316893197
+     },
+     "900-1200": {
+      "R2": 0.3328392413700261,
+      "seed_R2": [
+       0.37804242559367196,
+       0.31802468184552013,
+       0.23954461530318694,
+       0.38968190280989967,
+       0.33890258129785134
+      ],
+      "MAE": 0.6591112052913167,
+      "CI95": [
+       0.1462601127678342,
+       0.44539978328364643
+      ],
+      "delta_HDRidge_CI95": [
+       -0.04322668736124287,
+       0.0704474196315701
+      ],
+      "delta_HDRBF_CI95": [
+       -0.06975748719757205,
+       0.1181603432622483
+      ],
+      "delta_inner_select_CI95": [
+       -0.03600409103935065,
+       0.09790063360626454
+      ],
+      "point_delta_HDRidge": 0.02425838016000681
+     }
+    },
+    "RDKit": {},
+    "Polymer": {},
+    "Chain": {
+     "N1": {
+      "R2": 0.18989891121517144,
+      "seed_R2": [
+       0.18016129789410196,
+       0.1820247564365437,
+       0.17628566631826714,
+       0.22700827576245186,
+       0.18401455966449287
+      ],
+      "MAE": 0.7442628717814322,
+      "CI95": [
+       -0.060140629300046336,
+       0.32170655428834777
+      ],
+      "delta_HDRidge_CI95": [
+       -0.04953780433114496,
+       0.031710987199822085
+      ],
+      "delta_HDRBF_CI95": [
+       -0.26803105868241633,
+       0.0502002314089189
+      ],
+      "delta_inner_select_CI95": [
+       -0.1117241513974466,
+       0.03835931473587257
+      ],
+      "point_delta_HDRidge": -0.004183456249009065
+     },
+     "N3": {
+      "R2": 0.21730784436332873,
+      "seed_R2": [
+       0.22993894072769583,
+       0.18251970557994002,
+       0.18562813051746618,
+       0.246288372630311,
+       0.2421640723612306
+      ],
+      "MAE": 0.734900392861684,
+      "CI95": [
+       -0.01822681063398546,
+       0.34787556629145816
+      ],
+      "delta_HDRidge_CI95": [
+       -0.022608926295480333,
+       0.05597059981331041
+      ],
+      "delta_HDRBF_CI95": [
+       -0.24184777276829086,
+       0.08836681466817034
+      ],
+      "delta_inner_select_CI95": [
+       -0.10340622653738475,
+       0.08142864771220855
+      ],
+      "point_delta_HDRidge": 0.023225476899148223
+     },
+     "N5": {
+      "R2": 0.15468538697538003,
+      "seed_R2": [
+       0.16964837266841926,
+       0.13300021746188195,
+       0.13421287282958927,
+       0.1527481435319441,
+       0.18381732838506626
+      ],
+      "MAE": 0.7687617639692882,
+      "CI95": [
+       -0.0354142742517837,
+       0.2590145738587584
+      ],
+      "delta_HDRidge_CI95": [
+       -0.10738372021079506,
+       0.01687562183651609
+      ],
+      "delta_HDRBF_CI95": [
+       -0.26805023741206596,
+       0.0005846073357232626
+      ],
+      "delta_inner_select_CI95": [
+       -0.1549501614662881,
+       0.019335252978296785
+      ],
+      "point_delta_HDRidge": -0.03939698048880047
+     }
+    }
+   },
+   "common_AD": {
+    "FTIR fine_full": {
+     "coverage": [
+      {
+       "coverage": 0.5,
+       "R2": {
+        "HD RBF": 0.42760450477459655,
+        "HD Ridge": 0.3965877837635666,
+        "Router": 0.40539973109549265,
+        "CV selector": 0.4019124665202247,
+        "Ridge1": 0.40539973109549265
+       },
+       "MAE": {
+        "HD RBF": 0.5348896766398444,
+        "HD Ridge": 0.5318914761879504,
+        "Router": 0.5420605619460366,
+        "CV selector": 0.5450591838388164,
+        "Ridge1": 0.5420605619460366
+       }
+      },
+      {
+       "coverage": 0.6048387096774194,
+       "R2": {
+        "HD RBF": 0.39343446023067186,
+        "HD Ridge": 0.36999375214612085,
+        "Router": 0.38745537494697035,
+        "CV selector": 0.36257810835421833,
+        "Ridge1": 0.38745537494697035
+       },
+       "MAE": {
+        "HD RBF": 0.5247639553690677,
+        "HD Ridge": 0.5169625531890386,
+        "Router": 0.5150504707044657,
+        "CV selector": 0.5358132639553682,
+        "Ridge1": 0.5150504707044657
+       }
+      },
+      {
+       "coverage": 0.7016129032258065,
+       "R2": {
+        "HD RBF": 0.432084773499539,
+        "HD Ridge": 0.40675447492718997,
+        "Router": 0.41808430770930294,
+        "CV selector": 0.39033146417765097,
+        "Ridge1": 0.41808430770930294
+       },
+       "MAE": {
+        "HD RBF": 0.5111828931758524,
+        "HD Ridge": 0.5062132010540855,
+        "Router": 0.5070262195176498,
+        "CV selector": 0.5296660852924618,
+        "Ridge1": 0.5070262195176498
+       }
+      },
+      {
+       "coverage": 0.8064516129032258,
+       "R2": {
+        "HD RBF": 0.4291381022148275,
+        "HD Ridge": 0.3932077711429639,
+        "Router": 0.4056889090071615,
+        "CV selector": 0.3940359966925111,
+        "Ridge1": 0.4056889090071615
+       },
+       "MAE": {
+        "HD RBF": 0.5309567925483114,
+        "HD Ridge": 0.5327376023767919,
+        "Router": 0.528069641952394,
+        "CV selector": 0.5478332939422569,
+        "Ridge1": 0.528069641952394
+       }
+      },
+      {
+       "coverage": 0.9032258064516129,
+       "R2": {
+        "HD RBF": 0.31684402334887973,
+        "HD Ridge": 0.3363007961088271,
+        "Router": 0.34068595641700594,
+        "CV selector": 0.325112006914306,
+        "Ridge1": 0.34068595641700594
+       },
+       "MAE": {
+        "HD RBF": 0.6246127730159001,
+        "HD Ridge": 0.6198739401151325,
+        "Router": 0.6158465537421998,
+        "CV selector": 0.6353684433788144,
+        "Ridge1": 0.6158465537421998
+       }
+      },
+      {
+       "coverage": 1.0,
+       "R2": {
+        "HD RBF": 0.2939754602835001,
+        "HD Ridge": 0.3085808612100198,
+        "Router": 0.3194047490972689,
+        "CV selector": 0.2916174026899133,
+        "Ridge1": 0.3194047490972689
+       },
+       "MAE": {
+        "HD RBF": 0.6650552240957671,
+        "HD Ridge": 0.660129074259104,
+        "Router": 0.6560859580738134,
+        "CV selector": 0.6797781610366608,
+        "Ridge1": 0.6560859580738134
+       }
+      }
+     ],
+     "extreme_share_SSE": 0.5763844244785956,
+     "max_cluster_share_SSE": 0.28262333592575334,
+     "posthoc_R2_rm_max_error_cluster": 0.32764449660546136,
+     "nearest_vs_farthest_quartile_MAE": [
+      0.48685882950321574,
+      0.5829205237764731,
+      0.4710790486736462,
+      1.1193624944297331
+     ]
+    },
+    "Chain": {
+     "coverage": [
+      {
+       "coverage": 0.5,
+       "R2": {
+        "HD RBF": 0.3569611439455975,
+        "HD Ridge": 0.24673917198241657,
+        "Router": 0.30593108404763714,
+        "CV selector": 0.3402446455052154,
+        "Ridge1": 0.253911309663409
+       },
+       "MAE": {
+        "HD RBF": 0.5759261069429703,
+        "HD Ridge": 0.6413352274072297,
+        "Router": 0.6039567158001488,
+        "CV selector": 0.5831994024902405,
+        "Ridge1": 0.6314572402414931
+       }
+      },
+      {
+       "coverage": 0.6048387096774194,
+       "R2": {
+        "HD RBF": 0.33303353959590076,
+        "HD Ridge": 0.22932078713632642,
+        "Router": 0.2875836544595307,
+        "CV selector": 0.31221127831024853,
+        "Ridge1": 0.23323380587941023
+       },
+       "MAE": {
+        "HD RBF": 0.555807627472203,
+        "HD Ridge": 0.6153171879953575,
+        "Router": 0.5765771341999824,
+        "CV selector": 0.564270584594827,
+        "Ridge1": 0.6061587208986741
+       }
+      },
+      {
+       "coverage": 0.7016129032258065,
+       "R2": {
+        "HD RBF": 0.35424264272487305,
+        "HD Ridge": 0.28014605384669844,
+        "Router": 0.32434850217525146,
+        "CV selector": 0.33173070223184753,
+        "Ridge1": 0.27530750487873634
+       },
+       "MAE": {
+        "HD RBF": 0.5593926068658936,
+        "HD Ridge": 0.6049356010733249,
+        "Router": 0.5720509741020255,
+        "CV selector": 0.5704464147091123,
+        "Ridge1": 0.6019281882275005
+       }
+      },
+      {
+       "coverage": 0.8064516129032258,
+       "R2": {
+        "HD RBF": 0.38719852164114177,
+        "HD Ridge": 0.33644702795071435,
+        "Router": 0.3705517722295312,
+        "CV selector": 0.3716717617120555,
+        "Ridge1": 0.3262398571241468
+       },
+       "MAE": {
+        "HD RBF": 0.5644955593274632,
+        "HD Ridge": 0.5999536498184997,
+        "Router": 0.572195787729537,
+        "CV selector": 0.5720276317739248,
+        "Ridge1": 0.599018529808648
+       }
+      },
+      {
+       "coverage": 0.9032258064516129,
+       "R2": {
+        "HD RBF": 0.29776840523797765,
+        "HD Ridge": 0.2941136685144602,
+        "Router": 0.29865991868342956,
+        "CV selector": 0.3204799503948962,
+        "Ridge1": 0.28892610608890756
+       },
+       "MAE": {
+        "HD RBF": 0.6430345622921055,
+        "HD Ridge": 0.6737542377150267,
+        "Router": 0.6469706908222104,
+        "CV selector": 0.6453314392504214,
+        "Ridge1": 0.6732236292061247
+       }
+      },
+      {
+       "coverage": 1.0,
+       "R2": {
+        "HD RBF": 0.2558273202562924,
+        "HD Ridge": 0.19408236746418106,
+        "Router": 0.23547180879537144,
+        "CV selector": 0.21983851477300087,
+        "Ridge1": 0.18780179438967504
+       },
+       "MAE": {
+        "HD RBF": 0.698707882898955,
+        "HD Ridge": 0.7428186239226819,
+        "Router": 0.7084021199280056,
+        "CV selector": 0.7195103910148553,
+        "Ridge1": 0.7453343716709443
+       }
+      }
+     ],
+     "extreme_share_SSE": 0.5542391327268334,
+     "max_cluster_share_SSE": 0.27205684835536303,
+     "posthoc_R2_rm_max_error_cluster": 0.28087711591193365,
+     "nearest_vs_farthest_quartile_MAE": [
+      0.56711353354309,
+      0.5847386803428504,
+      0.5300245820816859,
+      1.1129547356281937
+     ]
+    }
+   },
+   "active_subspaces_descriptive": {
+    "FTIR fine_full": {
+     "Ridge1": {
+      "intensity": {
+       "energy_fraction": 0.44037791612011223,
+       "available_dimension_fraction": 0.2242222222222222,
+       "relative_to_dimension_share": 1.9640244029142766
+      },
+      "shape": {
+       "energy_fraction": 0.34423442124166065,
+       "available_dimension_fraction": 0.5605555555555555,
+       "relative_to_dimension_share": 0.6140951023141618
+      },
+      "other": {
+       "energy_fraction": 0.21538766263822712,
+       "available_dimension_fraction": 0.21522222222222226,
+       "relative_to_dimension_share": 1.0007686957893875
+      },
+      "1200-1500": {
+       "energy_fraction": 0.11457554186949222,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.0219820384791178
+      },
+      "1500-1800": {
+       "energy_fraction": 0.07821233676309544,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.6976323398095728
+      },
+      "1800-2200": {
+       "energy_fraction": 0.04594430124953843,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.4098104174884499
+      },
+      "2200-2500": {
+       "energy_fraction": 0.1395687258927252,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.2449143042958641
+      },
+      "2500-2800": {
+       "energy_fraction": 0.03843780180417919,
+       "available_dimension_fraction": 0.10311111111111115,
+       "relative_to_dimension_share": 0.3727804054284618
+      },
+      "2800-3100": {
+       "energy_fraction": 0.19090929139226356,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.7028579014176137
+      },
+      "3100-3600": {
+       "energy_fraction": 0.25574083546154347,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 2.281137283601478
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.0599643439267642,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.5348653075727233
+      },
+      "900-1200": {
+       "energy_fraction": 0.07664682164039831,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.6836683793494398
+      }
+     },
+     "Active1": {
+      "intensity": {
+       "energy_fraction": 0.3973789570235753,
+       "available_dimension_fraction": 0.2242222222222222,
+       "relative_to_dimension_share": 1.7722550115025657
+      },
+      "shape": {
+       "energy_fraction": 0.39300699874356076,
+       "available_dimension_fraction": 0.5605555555555555,
+       "relative_to_dimension_share": 0.7011026736753315
+      },
+      "other": {
+       "energy_fraction": 0.20961404423286417,
+       "available_dimension_fraction": 0.21522222222222226,
+       "relative_to_dimension_share": 0.9739423841485685
+      },
+      "1200-1500": {
+       "energy_fraction": 0.11459876895921556,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.0221892176738752
+      },
+      "1500-1800": {
+       "energy_fraction": 0.06258740332741244,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.5582622695210229
+      },
+      "1800-2200": {
+       "energy_fraction": 0.054820436606661,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.48898308172442917
+      },
+      "2200-2500": {
+       "energy_fraction": 0.14568678371837218,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.2994856823244298
+      },
+      "2500-2800": {
+       "energy_fraction": 0.0456425692181808,
+       "available_dimension_fraction": 0.10311111111111115,
+       "relative_to_dimension_share": 0.4426542273314947
+      },
+      "2800-3100": {
+       "energy_fraction": 0.2223352497029245,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.983168728767414
+      },
+      "3100-3600": {
+       "energy_fraction": 0.21603442025616654,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.926967078598116
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.0663415081395848,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.5917478426722133
+      },
+      "900-1200": {
+       "energy_fraction": 0.07195286007148212,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.641799544740673
+      }
+     },
+     "Active2_3": {
+      "intensity": {
+       "energy_fraction": 0.20111695748088387,
+       "available_dimension_fraction": 0.2242222222222222,
+       "relative_to_dimension_share": 0.8969537251377379
+      },
+      "shape": {
+       "energy_fraction": 0.5168465694830631,
+       "available_dimension_fraction": 0.5605555555555555,
+       "relative_to_dimension_share": 0.9220255947170601
+      },
+      "other": {
+       "energy_fraction": 0.2820364730360533,
+       "available_dimension_fraction": 0.21522222222222226,
+       "relative_to_dimension_share": 1.3104430858670517
+      },
+      "1200-1500": {
+       "energy_fraction": 0.15549418185680586,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.386964952141975
+      },
+      "1500-1800": {
+       "energy_fraction": 0.08298262143327385,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.740181955301749
+      },
+      "1800-2200": {
+       "energy_fraction": 0.102192438313137,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.9115281910983479
+      },
+      "2200-2500": {
+       "energy_fraction": 0.13468623330283674,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.20136382529785
+      },
+      "2500-2800": {
+       "energy_fraction": 0.09169822290104547,
+       "available_dimension_fraction": 0.10311111111111115,
+       "relative_to_dimension_share": 0.8893146617558285
+      },
+      "2800-3100": {
+       "energy_fraction": 0.10691676842038847,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.9536679046417208
+      },
+      "3100-3600": {
+       "energy_fraction": 0.1460663893350057,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 1.3028716590833018
+      },
+      "3600-4000": {
+       "energy_fraction": 0.0,
+       "available_dimension_fraction": 0.0,
+       "relative_to_dimension_share": null
+      },
+      "650-900": {
+       "energy_fraction": 0.09242018280111446,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.8243623837562242
+      },
+      "900-1200": {
+       "energy_fraction": 0.08754296163639273,
+       "available_dimension_fraction": 0.1121111111111111,
+       "relative_to_dimension_share": 0.7808589244078639
+      }
+     }
+    },
+    "Chain": {
+     "Ridge1": {
+      "N1": {
+       "energy_fraction": 0.16033814450821735,
+       "available_dimension_fraction": 0.23373783602616555,
+       "relative_to_dimension_share": 0.6859742831291912
+      },
+      "N3": {
+       "energy_fraction": 0.36744218375939697,
+       "available_dimension_fraction": 0.3768426335932058,
+       "relative_to_dimension_share": 0.9750547072018491
+      },
+      "N5": {
+       "energy_fraction": 0.47221967173238566,
+       "available_dimension_fraction": 0.38941953038062893,
+       "relative_to_dimension_share": 1.2126245216073925
+      }
+     },
+     "Active1": {
+      "N1": {
+       "energy_fraction": 0.17087714374758373,
+       "available_dimension_fraction": 0.23373783602616555,
+       "relative_to_dimension_share": 0.7310632572488395
+      },
+      "N3": {
+       "energy_fraction": 0.40557585548701325,
+       "available_dimension_fraction": 0.3768426335932058,
+       "relative_to_dimension_share": 1.0762472696356973
+      },
+      "N5": {
+       "energy_fraction": 0.42354700076540314,
+       "available_dimension_fraction": 0.38941953038062893,
+       "relative_to_dimension_share": 1.0876367714567812
+      }
+     },
+     "Active2_3": {
+      "N1": {
+       "energy_fraction": 0.21575144997017306,
+       "available_dimension_fraction": 0.23373783602616555,
+       "relative_to_dimension_share": 0.9230488894661495
+      },
+      "N3": {
+       "energy_fraction": 0.36953019760630446,
+       "available_dimension_fraction": 0.3768426335932058,
+       "relative_to_dimension_share": 0.9805955183011619
+      },
+      "N5": {
+       "energy_fraction": 0.4147183524235223,
+       "available_dimension_fraction": 0.38941953038062893,
+       "relative_to_dimension_share": 1.0649654680086682
+      }
+     }
+    }
+   }
+  }
+ }
+}
