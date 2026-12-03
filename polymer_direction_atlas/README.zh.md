@@ -10,3 +10,4 @@
 ## 独立实验
 
 - [01｜先联合还是先找轴](01_joint_vs_separate/README.zh.md)：同维数比较、强模型分支替换及回投。原仓库只读。
+- [02｜模态补充与替代](02_component_recovery/README.zh.md)：冻结五合一分数、全子集重训、轴分数替代与 R11 复核。
