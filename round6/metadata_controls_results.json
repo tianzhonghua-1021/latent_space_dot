@@ -1,0 +1,170 @@
+{
+ "metadata": {
+  "thermal_nonmissing": [
+   124,
+   32
+  ],
+  "thermal_labels": [
+   "Tg K",
+   "Tm K"
+  ],
+  "n_family": 11,
+  "category_counts": {
+   "Amorphous": 98,
+   "Semi-crystalline": 26
+  },
+  "source_sha256": "8c2e49de16cb32e201dc15ece2c1eb1fb6ff3ccb3a5610bb390f66916b0c7453",
+  "catboost_version": "1.2.8"
+ },
+ "protocol": "Exploratory. Same cohort and seeds, no outlier deletion. CatBoost is an Item-level adaptation, not a full paper reproduction. Metadata are required at prediction for models that use them; Tg/Tm are not known film-specific.",
+ "canonical": {
+  "locked_round3": {
+   "mean_r2": 0.6394066752365947,
+   "by_seed_r2": [
+    0.704303562629699,
+    0.6008769865977525,
+    0.6728660171979635,
+    0.5493717957544217,
+    0.6696150140031367
+   ],
+   "mae": 0.5171349888686918,
+   "delta_r2_from_locked": 0.0,
+   "paired_fixed_OOF_delta_CI90": [
+    0.0,
+    0.0
+   ],
+   "simultaneous_one_sided_95_lower_delta": null
+  },
+  "plus_metadata_committee": {
+   "mean_r2": 0.641762198060923,
+   "by_seed_r2": [
+    0.7037763309440646,
+    0.6037642844325823,
+    0.6716327094206372,
+    0.5615657394257354,
+    0.6680719260815963
+   ],
+   "mae": 0.5137817181358589,
+   "delta_r2_from_locked": 0.002355522824328382,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.002197078388474583,
+    0.008758603679284717
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.15722273048181798
+  },
+  "catboost_ftir_pca": {
+   "mean_r2": 0.24602483270692374,
+   "by_seed_r2": [
+    0.24774608898267914,
+    0.22865841009697307,
+    0.2406100607236108,
+    0.2368330372283256,
+    0.2762765665030301
+   ],
+   "mae": 0.6756673952712784,
+   "delta_r2_from_locked": -0.3933818425296709,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.5479920087776132,
+    -0.15216583891265748
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.5529600958358173
+  },
+  "catboost_ftir_pca_family": {
+   "mean_r2": 0.2364109822649815,
+   "by_seed_r2": [
+    0.23469533190637792,
+    0.2233238589799501,
+    0.2560456456661081,
+    0.21238069936023107,
+    0.25560937541224016
+   ],
+   "mae": 0.6754469286230429,
+   "delta_r2_from_locked": -0.4029956929716132,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.5601468663315463,
+    -0.16006930327220073
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.5625739462777596
+  }
+ },
+ "canonical_mean_added_committee_weights": {
+  "family_kernel": 0.03788360448175251,
+  "thermal_morphology_kernel": 0.004353122951694638,
+  "family_and_morphology_kernel": 0.047688859678426204
+ },
+ "chemical": {
+  "locked_round3": {
+   "mean_r2": 0.5961798672628317,
+   "by_seed_r2": [
+    0.6439659056100274,
+    0.582895234077075,
+    0.6036647774498591,
+    0.5643879293551728,
+    0.5859854898220244
+   ],
+   "mae": 0.5689388524275387,
+   "delta_r2_from_locked": 0.0,
+   "paired_fixed_OOF_delta_CI90": [
+    0.0,
+    0.0
+   ],
+   "simultaneous_one_sided_95_lower_delta": null
+  },
+  "plus_metadata_committee": {
+   "mean_r2": 0.5963457444763829,
+   "by_seed_r2": [
+    0.6339582336128446,
+    0.5765718257969117,
+    0.6131962917410105,
+    0.5682014180605763,
+    0.589800953170571
+   ],
+   "mae": 0.5686444049473265,
+   "delta_r2_from_locked": 0.0001658772135512132,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.004894553599206472,
+    0.005798314520466184
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.14582774658016015
+  },
+  "catboost_ftir_pca": {
+   "mean_r2": 0.15557612104299562,
+   "by_seed_r2": [
+    0.15045276453012446,
+    0.22857638582110618,
+    0.09156226370029708,
+    0.19097969198924636,
+    0.11630949917420397
+   ],
+   "mae": 0.7491834001578578,
+   "delta_r2_from_locked": -0.44060374621983606,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.5856906682638747,
+    -0.23986929053284867
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.5865973700135474
+  },
+  "catboost_ftir_pca_family": {
+   "mean_r2": 0.16976273270809486,
+   "by_seed_r2": [
+    0.18022801511039033,
+    0.23858282140145404,
+    0.08619347454978799,
+    0.20694638220215889,
+    0.13686297027668304
+   ],
+   "mae": 0.7431746842062663,
+   "delta_r2_from_locked": -0.42641713455473684,
+   "paired_fixed_OOF_delta_CI90": [
+    -0.5700325131997855,
+    -0.23119684854666167
+   ],
+   "simultaneous_one_sided_95_lower_delta": -0.5724107583484482
+  }
+ },
+ "chemical_mean_added_committee_weights": {
+  "family_kernel": 0.034882078828032376,
+  "thermal_morphology_kernel": 0.009492248212877946,
+  "family_and_morphology_kernel": 0.04479712418312937
+ }
+}

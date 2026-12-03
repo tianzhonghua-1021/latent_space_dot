@@ -1,0 +1,182 @@
+{
+ "plot_style": {
+  "font": "Liberation Sans",
+  "dpi": 600,
+  "palette": [
+   "#E64B35",
+   "#4DBBD5",
+   "#00A087",
+   "#3C5488",
+   "#F39B7F",
+   "#7E6148"
+  ]
+ },
+ "panel_data": {
+  "a": {
+   "split_labels": [
+    "Canonical groups",
+    "Chemical clusters"
+   ],
+   "rows": [
+    {
+     "label": "Locked R3",
+     "r2": [
+      0.6394066752365947,
+      0.5961798672628317
+     ]
+    },
+    {
+     "label": "Equal structure weight",
+     "r2": [
+      0.6387684188811573,
+      0.5959630371481431
+     ]
+    },
+    {
+     "label": "Paper offset",
+     "r2": [
+      0.6342568454141956,
+      0.595439132540686
+     ]
+    },
+    {
+     "label": "R3 + metadata",
+     "r2": [
+      0.641762198060923,
+      0.5963457444763829
+     ]
+    },
+    {
+     "label": "PCA + CatBoost",
+     "r2": [
+      0.24602483270692374,
+      0.15557612104299562
+     ]
+    },
+    {
+     "label": "PCA + family + CatBoost",
+     "r2": [
+      0.2364109822649815,
+      0.16976273270809486
+     ]
+    }
+   ],
+   "threshold": 0.7
+  },
+  "b": {
+   "effects": [
+    {
+     "label": "Equal structure weight",
+     "split": "Canonical groups",
+     "delta": -0.0006382563554373499,
+     "ci90": [
+      -0.001471676027548112,
+      -0.00014390785612779686
+     ],
+     "y": -0.105
+    },
+    {
+     "label": "Equal structure weight",
+     "split": "Chemical clusters",
+     "delta": -0.00021683011468853763,
+     "ci90": [
+      -0.0006758427949381473,
+      0.00012306916679754524
+     ],
+     "y": 0.105
+    },
+    {
+     "label": "Paper offset",
+     "split": "Canonical groups",
+     "delta": -0.005149829822399088,
+     "ci90": [
+      -0.010062715900850384,
+      0.0005874440390592299
+     ],
+     "y": 0.895
+    },
+    {
+     "label": "Paper offset",
+     "split": "Chemical clusters",
+     "delta": -0.0007407347221456417,
+     "ci90": [
+      -0.009480372982126986,
+      0.008389271955520748
+     ],
+     "y": 1.105
+    },
+    {
+     "label": "R3 + metadata",
+     "split": "Canonical groups",
+     "delta": 0.002355522824328382,
+     "ci90": [
+      -0.002197078388474583,
+      0.008758603679284717
+     ],
+     "y": 1.895
+    },
+    {
+     "label": "R3 + metadata",
+     "split": "Chemical clusters",
+     "delta": 0.0001658772135512132,
+     "ci90": [
+      -0.004894553599206472,
+      0.005798314520466184
+     ],
+     "y": 2.105
+    }
+   ],
+   "x_ticks": [
+    -0.01,
+    -0.005,
+    0,
+    0.005,
+    0.01
+   ]
+  },
+  "c": {
+   "labels": [
+    "All pairs",
+    "Unseen structure",
+    "Seen structure"
+   ],
+   "row_MAE": {
+    "No offset": [
+     0.5207633492845537,
+     0.6144550649811559,
+     0.2746240961833104
+    ],
+    "Paper offset": [
+     0.5241469619870419,
+     0.6096739738164318,
+     0.29945735463864465
+    ]
+   },
+   "n_pairs": [
+    214,
+    155,
+    59
+   ]
+  },
+  "d": {
+   "labels": [
+    "Measurements",
+    "Unique structures"
+   ],
+   "columns": [
+    "All screened",
+    "Explicit temperature"
+   ],
+   "counts": [
+    [
+     285,
+     76
+    ],
+    [
+     167,
+     35
+    ]
+   ]
+  }
+ }
+}
