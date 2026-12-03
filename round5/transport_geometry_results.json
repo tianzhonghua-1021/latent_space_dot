@@ -1,0 +1,859 @@
+{
+ "PolyVERSE_sha256": "546c6120713c737a1b0b93a7558ef2e745fb0a44ca5498473532b7077955e7f3",
+ "scope": "Grouped internal evaluation on an already studied Bath dataset; no test gas measurements. The calibration of geometry is external-only; Bath inner folds alone decide the candidate and committee weights.",
+ "geometry": {
+  "external_structures": 663,
+  "external_groups": 321,
+  "gas_observed": {
+   "He": 373,
+   "H2": 440,
+   "O2": 645,
+   "N2": 630,
+   "CH4": 529,
+   "CO2": 585
+  },
+  "external_group_oof_R2_original_labels": {
+   "He": 0.7581789857485187,
+   "H2": 0.7551740231478834,
+   "O2": 0.7787776290313821,
+   "N2": 0.802575073404952,
+   "CH4": 0.8327880134461323,
+   "CO2": 0.7583274017581418
+  },
+  "normalized_PC_variance": [
+   0.9481319171516148,
+   0.030156918789157577,
+   0.011089930505082864,
+   0.005824197945312006,
+   0.003104760539255575,
+   0.0016922750695771663
+  ],
+  "PC1_loadings": {
+   "He": -0.3976720349476302,
+   "H2": -0.4042569513335088,
+   "O2": -0.41544131415033164,
+   "N2": -0.41319236774531914,
+   "CH4": -0.4036667822654942,
+   "CO2": -0.41493009115829654
+  },
+  "nearest_external_Tanimoto": [
+   0.21428571428571427,
+   0.42857142857142855,
+   0.696969696969697
+  ],
+  "cutoff": 0.7,
+  "external_training_label_permutation": false
+ },
+ "canonical": {
+  "metrics": {
+   "r2_prior_fine": {
+    "R2_mean": 0.6240340455966324,
+    "seed_R2": [
+     0.6542899164185021,
+     0.5938434919323169,
+     0.6649580678782412,
+     0.544413245367912,
+     0.6626655063861897
+    ],
+    "delta_vs_R3": -0.015372629639962221,
+    "paired_CI90": [
+     -0.046400277711633395,
+     0.0030174240500298465
+    ]
+   },
+   "r3_locked": {
+    "R2_mean": 0.6394066752365947,
+    "seed_R2": [
+     0.704303562629699,
+     0.6008769865977525,
+     0.6728660171979635,
+     0.5493717957544217,
+     0.6696150140031367
+    ],
+    "delta_vs_R3": 0.0,
+    "paired_CI90": [
+     0.0,
+     0.0
+    ]
+   },
+   "supervised_alone": {
+    "R2_mean": 0.5439570648496526,
+    "seed_R2": [
+     0.6395103198068185,
+     0.5455005993552007,
+     0.5279928385147478,
+     0.4762949315914303,
+     0.5304866349800659
+    ],
+    "delta_vs_R3": -0.09544961038694211,
+    "paired_CI90": [
+     -0.16627480996304506,
+     0.012454323190616125
+    ]
+   },
+   "supervised_stack": {
+    "R2_mean": 0.6372219385720221,
+    "seed_R2": [
+     0.7029936682549917,
+     0.6007170369868988,
+     0.6696476053710441,
+     0.5457553909070232,
+     0.6669959913401529
+    ],
+    "delta_vs_R3": -0.0021847366645725286,
+    "paired_CI90": [
+     -0.005547447835752512,
+     0.0024441846514122838
+    ]
+   },
+   "raw_geometry_alone": {
+    "R2_mean": 0.5763093678890795,
+    "seed_R2": [
+     0.6495467700832691,
+     0.5652265060771096,
+     0.6045874857972668,
+     0.49000853269173184,
+     0.5721775447960202
+    ],
+    "delta_vs_R3": -0.06309730734751517,
+    "paired_CI90": [
+     -0.11483589943847945,
+     0.009975044721409925
+    ]
+   },
+   "raw_geometry_stack": {
+    "R2_mean": 0.6397899438744132,
+    "seed_R2": [
+     0.7045538659388055,
+     0.6013398874966196,
+     0.6734748102111916,
+     0.5506209381846163,
+     0.6689602175408331
+    ],
+    "delta_vs_R3": 0.0003832686378185679,
+    "paired_CI90": [
+     -0.000314203976134169,
+     0.0012884004344125104
+    ]
+   }
+  },
+  "choices": {
+   "981": [
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 37,
+      "stack_weight": 0.08039673442875064
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 38,
+      "stack_weight": 0.04368999054897838
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 2,
+      "stack_weight": 0.02487594644470732
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 9,
+      "stack_weight": 0.01752689814338396
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 27,
+      "stack_weight": 0.1530118041619343
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 8,
+      "stack_weight": 0.06250442650412208
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 16,
+      "stack_weight": 0.03419093739743661
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 11,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 12,
+      "stack_weight": 7.298844942005166e-18
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 13,
+      "stack_weight": 1.3456632065227527e-17
+     }
+    }
+   ],
+   "2761": [
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 16,
+      "stack_weight": 0.15113486918746444
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 13,
+      "stack_weight": 0.01532025540430591
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 38,
+      "stack_weight": 0.0021941493797216637
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 29,
+      "stack_weight": 0.042713802565002096
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 12,
+      "stack_weight": 0.027327652119955626
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 8,
+      "stack_weight": 0.044035618752484545
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 10,
+      "stack_weight": 0.10087902721342928
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 12,
+      "stack_weight": 0.053395612643345254
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 17,
+      "stack_weight": 9.541162140252542e-18
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 39,
+      "stack_weight": 2.1003366510702124e-18
+     }
+    }
+   ],
+   "6577": [
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 1,
+      "stack_weight": 0.0
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 38,
+      "stack_weight": 1.4696633202970753e-17
+     }
+    },
+    {
+     "supervised": {
+      "view": "contrast",
+      "grid_index": 33,
+      "stack_weight": 0.04492190244129702
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 23,
+      "stack_weight": 0.032011798198753084
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 2,
+      "stack_weight": 0.0
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 33,
+      "stack_weight": 0.057056527219069744
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 32,
+      "stack_weight": 0.1228326895424529
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 13,
+      "stack_weight": 0.04789397110788535
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 7,
+      "stack_weight": 0.044310433001134214
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 8,
+      "stack_weight": 0.0057215024110936884
+     }
+    }
+   ],
+   "12031": [
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 7,
+      "stack_weight": 0.06241337846343771
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 7,
+      "stack_weight": 0.022166856082472562
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 1,
+      "stack_weight": 0.008925797164840236
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 2,
+      "stack_weight": 2.140385788383434e-17
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 12,
+      "stack_weight": 0.09802819002210018
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 13,
+      "stack_weight": 0.08963762117267705
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 32,
+      "stack_weight": 0.11402850667874205
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 37,
+      "stack_weight": 0.07448991136561671
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 13,
+      "stack_weight": 8.232472342305809e-18
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 29,
+      "stack_weight": 0.08375372364736032
+     }
+    }
+   ],
+   "84421": [
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 11,
+      "stack_weight": 0.03241131039111987
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 6,
+      "stack_weight": 3.583190037754501e-18
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 8,
+      "stack_weight": 8.339444271442109e-19
+     }
+    },
+    {
+     "supervised": {
+      "view": "contrast",
+      "grid_index": 37,
+      "stack_weight": 0.10309716786746367
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 18,
+      "stack_weight": 0.03605205627582402
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 13,
+      "stack_weight": 0.05490026105788435
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 12,
+      "stack_weight": 0.036754083977581335
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 11,
+      "stack_weight": 0.03716730915856381
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    }
+   ]
+  }
+ },
+ "chemical": {
+  "metrics": {
+   "r2_prior_fine": {
+    "R2_mean": 0.5686221535214242,
+    "seed_R2": [
+     0.6080843833398832,
+     0.5542087072100992,
+     0.5701093785866842,
+     0.5558231357157899,
+     0.5548851627546645
+    ],
+    "delta_vs_R3": -0.027557713741407475,
+    "paired_CI90": [
+     -0.08145545425182797,
+     0.004853324358983315
+    ]
+   },
+   "r3_locked": {
+    "R2_mean": 0.5961798672628317,
+    "seed_R2": [
+     0.6439659056100274,
+     0.582895234077075,
+     0.6036647774498591,
+     0.5643879293551728,
+     0.5859854898220244
+    ],
+    "delta_vs_R3": 0.0,
+    "paired_CI90": [
+     0.0,
+     0.0
+    ]
+   },
+   "supervised_alone": {
+    "R2_mean": 0.5075880819781026,
+    "seed_R2": [
+     0.5235185382137517,
+     0.5221741705487887,
+     0.5131866913824072,
+     0.4777611723689901,
+     0.5012998373765751
+    ],
+    "delta_vs_R3": -0.08859178528472911,
+    "paired_CI90": [
+     -0.16018542681145834,
+     0.013172767571293117
+    ]
+   },
+   "supervised_stack": {
+    "R2_mean": 0.5916284016547033,
+    "seed_R2": [
+     0.6391248633280739,
+     0.5827656452544102,
+     0.5939478874843103,
+     0.5621229095718294,
+     0.5801807026348931
+    ],
+    "delta_vs_R3": -0.004551465608128358,
+    "paired_CI90": [
+     -0.00956753917194801,
+     0.0020475676059677744
+    ]
+   },
+   "raw_geometry_alone": {
+    "R2_mean": 0.5409320313662933,
+    "seed_R2": [
+     0.5858388242761317,
+     0.5346479416254417,
+     0.5838947031407238,
+     0.49121236810635316,
+     0.5090663196828159
+    ],
+    "delta_vs_R3": -0.055247835896538366,
+    "paired_CI90": [
+     -0.13181768082046255,
+     0.03000449725705614
+    ]
+   },
+   "raw_geometry_stack": {
+    "R2_mean": 0.596311633408764,
+    "seed_R2": [
+     0.6440882670212976,
+     0.5832234159151874,
+     0.6039025664259021,
+     0.5649780582329069,
+     0.585365859448526
+    ],
+    "delta_vs_R3": 0.00013176614593235492,
+    "paired_CI90": [
+     -0.00044804004084889477,
+     0.0009867503369029931
+    ]
+   }
+  },
+  "choices": {
+   "981": [
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 37,
+      "stack_weight": 0.01978738095681252
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 39,
+      "stack_weight": 0.02513575290555815
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 28,
+      "stack_weight": 0.018447751442200084
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 13,
+      "stack_weight": 0.005537864338852642
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 2,
+      "stack_weight": 2.7381038345702273e-17
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 7,
+      "stack_weight": 5.161176208138729e-18
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 11,
+      "stack_weight": 0.14423521157784128
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 13,
+      "stack_weight": 0.04567440229092848
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 11,
+      "stack_weight": 0.07962994674143399
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 7,
+      "stack_weight": 0.024503804981496364
+     }
+    }
+   ],
+   "2761": [
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 17,
+      "stack_weight": 2.1088751744013293e-17
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 2,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 13,
+      "stack_weight": 0.0
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 9,
+      "stack_weight": 1.756013941011861e-17
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 38,
+      "stack_weight": 0.07340780249791772
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 14,
+      "stack_weight": 2.157702157990442e-16
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 13,
+      "stack_weight": 0.0
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 24,
+      "stack_weight": 0.042341151163028945
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 36,
+      "stack_weight": 0.16552857209267702
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 38,
+      "stack_weight": 0.020200456019858048
+     }
+    }
+   ],
+   "6577": [
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 27,
+      "stack_weight": 0.15743460506108295
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 7,
+      "stack_weight": 0.014273384978750928
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 17,
+      "stack_weight": 0.08599216248516449
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 18,
+      "stack_weight": 0.0609206726772236
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 3,
+      "stack_weight": 0.0
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 8,
+      "stack_weight": 8.313440943354041e-18
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 36,
+      "stack_weight": 0.17177393634761834
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 29,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 12,
+      "stack_weight": 0.009980172969764979
+     }
+    }
+   ],
+   "12031": [
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 17,
+      "stack_weight": 0.10227935944901508
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 12,
+      "stack_weight": 6.948985379507345e-18
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 18,
+      "stack_weight": 5.486871448471931e-18
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 39,
+      "stack_weight": 0.04498719127481053
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 7,
+      "stack_weight": 0.03522934809169854
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 7,
+      "stack_weight": 0.010858771498739619
+     }
+    },
+    {
+     "supervised": {
+      "view": "contrast",
+      "grid_index": 7,
+      "stack_weight": 0.08898636017939966
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 8,
+      "stack_weight": 0.020354084351974715
+     }
+    },
+    {
+     "supervised": {
+      "view": "contrast",
+      "grid_index": 17,
+      "stack_weight": 1.7028184638023155e-19
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 32,
+      "stack_weight": 0.06278950720278251
+     }
+    }
+   ],
+   "84421": [
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 12,
+      "stack_weight": 8.42969105001747e-18
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 13,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "supervised": {
+      "view": "pc3",
+      "grid_index": 28,
+      "stack_weight": 0.032168606650350796
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 9,
+      "stack_weight": 0.00497437082822436
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 1,
+      "stack_weight": 0.0
+     },
+     "raw_geometry": {
+      "view": "raw",
+      "grid_index": 1,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 11,
+      "stack_weight": 0.08859676151041808
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 33,
+      "stack_weight": 0.01420935252993121
+     }
+    },
+    {
+     "supervised": {
+      "view": "multigas",
+      "grid_index": 12,
+      "stack_weight": 0.02897213992973269
+     },
+     "raw_geometry": {
+      "view": "fingerprint",
+      "grid_index": 28,
+      "stack_weight": 0.02570782794665168
+     }
+    }
+   ]
+  }
+ }
+}

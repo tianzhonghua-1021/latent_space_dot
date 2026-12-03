@@ -1,0 +1,815 @@
+{
+ "interpretation": "Paired exploratory test. Kernels include a degree-2 polynomial of normalized dot products (the convergence of signs is designed into the kernel). This does not imply the source actually mixed transmission and absorbance modes. Signed controls share windows and cross-validation.",
+ "canonical": {
+  "metrics": {
+   "r2_prior_fine": {
+    "R2_mean": 0.6240340455966324,
+    "seed_R2": [
+     0.6542899164185021,
+     0.5938434919323169,
+     0.6649580678782412,
+     0.544413245367912,
+     0.6626655063861897
+    ],
+    "delta_vs_R3": -0.015372629639962221,
+    "paired_CI90": [
+     -0.046400277711633395,
+     0.0030174240500298465
+    ]
+   },
+   "r3_locked": {
+    "R2_mean": 0.6394066752365947,
+    "seed_R2": [
+     0.704303562629699,
+     0.6008769865977525,
+     0.6728660171979635,
+     0.5493717957544217,
+     0.6696150140031367
+    ],
+    "delta_vs_R3": 0.0,
+    "paired_CI90": [
+     0.0,
+     0.0
+    ]
+   },
+   "polarity_invariant_alone": {
+    "R2_mean": 0.5754855418629612,
+    "seed_R2": [
+     0.633660318565826,
+     0.5372555249097711,
+     0.5809158500628683,
+     0.5511436044322562,
+     0.5744524113440841
+    ],
+    "delta_vs_R3": -0.06392113337363348,
+    "paired_CI90": [
+     -0.12152492338791471,
+     -0.0019116574979160853
+    ]
+   },
+   "polarity_invariant_stack": {
+    "R2_mean": 0.6394941350215548,
+    "seed_R2": [
+     0.7042605690237079,
+     0.6011710662212759,
+     0.6728660167675908,
+     0.5493717966109134,
+     0.6698012264842863
+    ],
+    "delta_vs_R3": 8.745978496016438e-05,
+    "paired_CI90": [
+     -0.0001733673708582635,
+     0.00030438357854929287
+    ]
+   },
+   "signed_control_alone": {
+    "R2_mean": 0.5623430199101307,
+    "seed_R2": [
+     0.6177283827974442,
+     0.5557867839467601,
+     0.5890991254654441,
+     0.5125576426123932,
+     0.5365431647286121
+    ],
+    "delta_vs_R3": -0.07706365532646398,
+    "paired_CI90": [
+     -0.12962370216712152,
+     -0.01981316144900187
+    ]
+   },
+   "signed_control_stack": {
+    "R2_mean": 0.6392881759540543,
+    "seed_R2": [
+     0.7041804115592849,
+     0.6007709241853632,
+     0.6725735646155517,
+     0.5493717951284093,
+     0.6695441842816623
+    ],
+    "delta_vs_R3": -0.00011849928254037412,
+    "paired_CI90": [
+     -0.0003574857250587342,
+     3.9414922622870314e-05
+    ]
+   }
+  },
+  "choices": {
+   "981": [
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 38,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 18,
+      "stack_weight": 1.1592264157423455e-17
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 3,
+      "stack_weight": 0.036499462492299566
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 3,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 3,
+      "stack_weight": 0.026808712568006106
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 13,
+      "stack_weight": 0.03166751893731871
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 11,
+      "stack_weight": 1.4473605046218382e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 11,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 2,
+      "stack_weight": 5.984618384044919e-18
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 13,
+      "stack_weight": 0.0
+     }
+    }
+   ],
+   "2761": [
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 17,
+      "stack_weight": 0.04554474014001738
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 34,
+      "stack_weight": 1.1007193675638685e-17
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 39,
+      "stack_weight": 2.1525371862936962e-18
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 2,
+      "stack_weight": 0.023505630559414528
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 7,
+      "stack_weight": 0.02566610898640108
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 12,
+      "stack_weight": 0.007901646434114968
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 12,
+      "stack_weight": 0.004285934689129517
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 38,
+      "stack_weight": 1.4343516681791233e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 18,
+      "stack_weight": 0.0
+     }
+    }
+   ],
+   "6577": [
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 22,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 2,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 2,
+      "stack_weight": 1.671381815239811e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 7,
+      "stack_weight": 2.337518002856449e-17
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 3,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 8,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 7,
+      "stack_weight": 2.4916574326555504e-18
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 12,
+      "stack_weight": 0.026398343840181256
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 7,
+      "stack_weight": 2.3969723044496688e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 7,
+      "stack_weight": 0.0
+     }
+    }
+   ],
+   "12031": [
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 7,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 2,
+      "stack_weight": 1.0256048564469585e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 1,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 8,
+      "stack_weight": 6.357188931528644e-18
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 13,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 17,
+      "stack_weight": 3.47641198766556e-18
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 17,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 9,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 14,
+      "stack_weight": 0.0
+     }
+    }
+   ],
+   "84421": [
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 32,
+      "stack_weight": 0.03269106459599509
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 26,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 8,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 13,
+      "stack_weight": 5.438843235390327e-18
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 18,
+      "stack_weight": 0.020442536413172552
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 18,
+      "stack_weight": 0.029235489894278623
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 12,
+      "stack_weight": 2.614190813614195e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    }
+   ]
+  }
+ },
+ "chemical": {
+  "metrics": {
+   "r2_prior_fine": {
+    "R2_mean": 0.5686221535214242,
+    "seed_R2": [
+     0.6080843833398832,
+     0.5542087072100992,
+     0.5701093785866842,
+     0.5558231357157899,
+     0.5548851627546645
+    ],
+    "delta_vs_R3": -0.027557713741407475,
+    "paired_CI90": [
+     -0.08145545425182797,
+     0.004853324358983315
+    ]
+   },
+   "r3_locked": {
+    "R2_mean": 0.5961798672628317,
+    "seed_R2": [
+     0.6439659056100274,
+     0.582895234077075,
+     0.6036647774498591,
+     0.5643879293551728,
+     0.5859854898220244
+    ],
+    "delta_vs_R3": 0.0,
+    "paired_CI90": [
+     0.0,
+     0.0
+    ]
+   },
+   "polarity_invariant_alone": {
+    "R2_mean": 0.5294491921643439,
+    "seed_R2": [
+     0.5742433783686581,
+     0.49366258295795906,
+     0.589565357769481,
+     0.4840716543031123,
+     0.5057029874225096
+    ],
+    "delta_vs_R3": -0.06673067509848774,
+    "paired_CI90": [
+     -0.1525463978004707,
+     0.0028857765376260128
+    ]
+   },
+   "polarity_invariant_stack": {
+    "R2_mean": 0.5959876652726765,
+    "seed_R2": [
+     0.6437490416033443,
+     0.5825954573440373,
+     0.6036398877231004,
+     0.5639686455281135,
+     0.5859852941647873
+    ],
+    "delta_vs_R3": -0.0001922019901551275,
+    "paired_CI90": [
+     -0.0005188720390395496,
+     5.60255582490359e-05
+    ]
+   },
+   "signed_control_alone": {
+    "R2_mean": 0.5249813776820911,
+    "seed_R2": [
+     0.5778435757896918,
+     0.5302608914323721,
+     0.5095594239900401,
+     0.49229430282014885,
+     0.5149486943782025
+    ],
+    "delta_vs_R3": -0.0711984895807406,
+    "paired_CI90": [
+     -0.152800385080618,
+     -0.007588041317383945
+    ]
+   },
+   "signed_control_stack": {
+    "R2_mean": 0.5960342656045172,
+    "seed_R2": [
+     0.6439659053757423,
+     0.5828952343987199,
+     0.60366477490578,
+     0.5636599230474832,
+     0.5859854902948607
+    ],
+    "delta_vs_R3": -0.0001456016583144537,
+    "paired_CI90": [
+     -0.00043075028620505774,
+     7.983329655565074e-05
+    ]
+   }
+  },
+  "choices": {
+   "981": [
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 39,
+      "stack_weight": 1.4305136712121238e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 38,
+      "stack_weight": 2.274209854833539e-17
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 7,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 13,
+      "stack_weight": 1.2891948665417384e-17
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 2,
+      "stack_weight": 2.141319124710756e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 2,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 7,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 7,
+      "stack_weight": 0.027498504052133124
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 6,
+      "stack_weight": 4.265778561884262e-18
+     }
+    }
+   ],
+   "2761": [
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 4,
+      "stack_weight": 8.088387703060998e-18
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 3,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 14,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 13,
+      "stack_weight": 8.928881431989064e-18
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 33,
+      "stack_weight": 0.015033987478316536
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 13,
+      "stack_weight": 1.220899007540314e-17
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 38,
+      "stack_weight": 5.0790574987991987e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 38,
+      "stack_weight": 1.11454681897227e-17
+     }
+    }
+   ],
+   "6577": [
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 3,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 18,
+      "stack_weight": 0.033628933261310306
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 13,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 3,
+      "stack_weight": 4.166630605278458e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 3,
+      "stack_weight": 2.1556674925457627e-17
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 3,
+      "stack_weight": 1.751429458621022e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 8,
+      "stack_weight": 3.9470458750699825e-18
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 7,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 6,
+      "stack_weight": 4.1714686161967485e-17
+     }
+    }
+   ],
+   "12031": [
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 17,
+      "stack_weight": 0.0379824137265232
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 17,
+      "stack_weight": 0.0438566284238247
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 9,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 14,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 7,
+      "stack_weight": 5.159513945259451e-19
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 7,
+      "stack_weight": 2.864227980139279e-18
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "shape_sign_invariant",
+      "grid_index": 8,
+      "stack_weight": 2.2618013710543447e-17
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 8,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 17,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 17,
+      "stack_weight": 1.3909079663462182e-17
+     }
+    }
+   ],
+   "84421": [
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 8,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 8,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 13,
+      "stack_weight": 1.0464448390181986e-18
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 1,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 1,
+      "stack_weight": 7.072490907932324e-18
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "absolute_derivative",
+      "grid_index": 38,
+      "stack_weight": 0.0
+     },
+     "signed_control": {
+      "view": "signed_shape_control",
+      "grid_index": 18,
+      "stack_weight": 0.0
+     }
+    },
+    {
+     "polarity_invariant": {
+      "view": "derivative_sign_invariant",
+      "grid_index": 7,
+      "stack_weight": 6.416678422731994e-18
+     },
+     "signed_control": {
+      "view": "signed_derivative_control",
+      "grid_index": 12,
+      "stack_weight": 0.0
+     }
+    }
+   ]
+  }
+ }
+}
