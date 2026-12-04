@@ -1,6 +1,6 @@
 """Assemble verified non-Bath spectra and measured properties. No Bath inputs."""
 from __future__ import annotations
-import argparse, csv, hashlib, json, re
+import argparse, csv, hashlib, json, re, zipfile
 from collections import Counter
 from pathlib import Path
 import numpy as np
@@ -14,13 +14,27 @@ C=[
  ('benes_2026','https://doi.org/10.5281/zenodo.21096098','https://doi.org/10.1021/acspolymersau.6c00063','DSC inflection, second heating, 10 K/min'),
  ('bella_2021','https://doi.org/10.5281/zenodo.14748633','https://doi.org/10.1021/acssuschemeng.1c01882','DSC, Tg values as reported in article thermograms'),
  ('hubina_2024','https://doi.org/10.5281/zenodo.13384465','https://doi.org/10.1039/D4RA06443G','DSC, second heating, 10 K/min, in N2'),
- ('glosz_2022','https://doi.org/10.17632/2yrw73rwpn.1','https://doi.org/10.1016/j.eurpolymj.2021.110878','DSC, instrument-reported ISO midpoint')
+ ('glosz_2022','https://doi.org/10.17632/2yrw73rwpn.1','https://doi.org/10.1016/j.eurpolymj.2021.110878','DSC, instrument-reported ISO midpoint'),
+ ('pellis_2020','https://doi.org/10.15124/73d14ed1-52b1-4a0f-bf32-0b4766e81bf8','https://doi.org/10.1016/j.eurpolymj.2020.109680','DSC; journal-reported at the named polymer level')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
 DPT=re.compile(r'^([+\-]?\d+\.\d+)\.([+\-]?\d+\.\d+)(?:\s*)$')
 def spectrum(path, record):
-    if record.get('ftir_format')=='abs_csv':
+    if record.get('ftir_format')=='perkinelmer_asc_t':
+        with zipfile.ZipFile(path) as z:
+            b=z.read(record['archive_member'])
+        if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:
+            raise ValueError('Source ASC changed')
+        header,values=b.decode('ascii').split('#DATA',1)
+        if 'CM-1' not in header or '%T' not in header:
+            raise ValueError('Wrong PerkinElmer spectrum units')
+        a=np.loadtxt(values.splitlines())
+        if not (a[:,1]>0).all():
+            raise ValueError('Nonpositive transmittance cannot convert to absorbance')
+        a[:,1]=-np.log10(a[:,1]/100.)
+        unit='absorbance (dimensionless), converted from archived %T'
+    elif record.get('ftir_format')=='abs_csv':
         a=np.loadtxt(path,delimiter=',')
         unit='absorbance (dimensionless)'
     elif record.get('ftir_format')=='decimal_comma_tsv':
@@ -83,10 +97,10 @@ def build(out):
             k=r['key']; uid=group+':'+k; smiles=r.get('smiles')
             materials.append(dict(polymer_id=uid,name=r['name'],study=group,source_item=k,repeat_smiles=smiles or '',
                       chemical_key=manual_key(smiles,r.get('chemical_identity')),structure_level='two-endpoint repeat unit' if smiles else r.get('structure_level','documented network constituents, no unique chain'),
-                      pairing='same study and named material/sample; exact physical specimen not confirmed',recipe=r.get('recipe','')))
+                      pairing=r.get('pairing','same study and named material/sample; exact physical specimen not confirmed'),recipe=r.get('recipe','')))
             file=path/r['file'];a,unit=spectrum(file,r)
-            spectra.append(dict(polymer_id=uid,file=str(file.relative_to(HERE)),n_points=len(a),wn_min=a[0,0],wn_max=a[-1,0],
-                      intensity_unit=unit,archive=url,locator=r.get('ftir_locator',file.name),sha256=hashlib.sha256(file.read_bytes()).hexdigest()))
+            spectra.append(dict(polymer_id=uid,file=str(file.relative_to(HERE))+(('#'+r['archive_member']) if 'archive_member' in r else ''),n_points=len(a),wn_min=a[0,0],wn_max=a[-1,0],
+                      intensity_unit=unit,archive=url,locator=r.get('ftir_locator',file.name),sha256=r.get('spectrum_sha256') or hashlib.sha256(file.read_bytes()).hexdigest()))
             def add(name,value,unit,loc,m):
                 if value is not None:properties.append(dict(polymer_id=uid,property=name,value=value,unit=unit,
                          archive=url,paper=paper,locator=loc,method=m))
@@ -96,6 +110,10 @@ def build(out):
             if r.get('tm_C') is not None:add('Tm',round(r['tm_C']+273.15,2),'K',f'{tab}; {k}; Tm={r["tm_C"]} °C',method)
             add('swelling_4h',r.get('swelling_4h_g_g'),'g/g',r.get('swelling_locator'),'4 h Q_avg')
             for q in r.get('extra_properties',[]):
+                if 'bracketing_rows' in q:
+                    lo,hi=q['bracketing_rows']
+                    assert lo[4]>50>=hi[4] and hi[1]>lo[1]
+                    assert q['value']==round(lo[1]+(50-lo[4])*(hi[1]-lo[1])/(hi[4]-lo[4]),2)
                 add(q['property'],q['value'],q['unit'],q['locator'],q['method'])
             full.append(np.interp(GRID,a[:,0],a[:,1],left=np.nan,right=np.nan))
             v=np.array([extract(a[:,0],a[:,1],lo,hi,'endpoint')[0] for lo,hi in BANDS])
@@ -115,6 +133,7 @@ def build(out):
         fine_names=[f'{lo}-{hi} {f}' for lo,hi in BANDS for f in FULL],**V)
     a={'verified':len(ids),'goal':100,'verified_sources':len(C),'remaining':100-len(ids),'bath_rows':0,
        'source_counts':dict(Counter(r['study'] for r in materials)),
+       'repeat_unit_smiles':sum(bool(r['repeat_smiles']) for r in materials),
        'by_property':dict(Counter(r['property'] for r in properties)),
        'with_some_columns':{k:int(np.isfinite(x).any(1).sum()) for k,x in V.items()},
        'warning':'Do not score a five-view benchmark until many more independent, structure-resolved materials are available.'}

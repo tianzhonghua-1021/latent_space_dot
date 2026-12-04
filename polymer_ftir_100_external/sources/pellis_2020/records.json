@@ -1,0 +1,447 @@
+[
+  {
+    "key": "BD1B",
+    "name": "1,3-BHMB succinate polyester",
+    "smiles": "*OCc1cccc(COC(=O)CCC(=O)*)c1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BD1B_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/1,3-BHMB/BD1B_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "2a68250f88a6271065c3fec3887132ab986b3e02e3c4c7594d1d9bf117e61d9d",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 1,3-BHMB; succinate linkage; DMS feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": -4,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 406.2,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/1,3-BHMB/DMS/BD1B.txt; original data lines 2373 and 2374",
+        "raw_sha256": "b6cda83ed07fea1b0483649a6959d1efec29aaccc5b08706b8df63cb9d1ad57c",
+        "bracketing_rows": [
+          [
+            39.529,
+            406.06,
+            -2.4721,
+            4.97904,
+            50.2933
+          ],
+          [
+            39.546,
+            406.24,
+            -2.4657,
+            4.94215,
+            49.9207
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BD2B",
+    "name": "1,3-BHMB adipate polyester",
+    "smiles": "*OCc1cccc(COC(=O)CCCCC(=O)*)c1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BD2B_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/1,3-BHMB/BD2B_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "6964baa2c2b570988cbda4d41d132fd8d17e95919f875a228af635826d97e5c8",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 1,3-BHMB; adipate linkage; DMA feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": null,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 388.02,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/1,3-BHMB/DMA/BD2B.txt; original data lines 2238 and 2239",
+        "raw_sha256": "204ddf3c77042b01d9a2f4b49ab8032bf09b6622077e82a801677930d2b79fe6",
+        "bracketing_rows": [
+          [
+            37.279,
+            387.94,
+            -2.0723,
+            5.41751,
+            50.1621
+          ],
+          [
+            37.296,
+            388.11,
+            -2.0726,
+            5.3815,
+            49.8287
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BD3A",
+    "name": "1,3-BHMB sebacate polyester",
+    "smiles": "*OCc1cccc(COC(=O)CCCCCCCCC(=O)*)c1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BD3A_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/1,3-BHMB/BD3A_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "2c7c00627505e1e8fe8f8ed86726a94f77a31ced57301e1cb3fed3502374f3b5",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 1,3-BHMB; sebacate linkage; DMSe feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": -52,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 402.66,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/1,3-BHMB/DMSe/BD3A.txt; original data lines 2350 and 2351",
+        "raw_sha256": "3d6c9594538338d1b59a056e73b3aac84b33b4d891b5a90b4d58746a56792c54",
+        "bracketing_rows": [
+          [
+            39.146,
+            402.58,
+            -2.0742,
+            5.72329,
+            50.2043
+          ],
+          [
+            39.163,
+            402.75,
+            -2.0696,
+            5.67586,
+            49.7882
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BE1B",
+    "name": "1,4-BHEB succinate polyester",
+    "smiles": "*OCCc1ccc(CCOC(=O)CCC(=O)*)cc1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BE1B_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/1,4-BHEB/BE1B_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "61ddf78ab5e3e62e64219c4322af6dbaac8eb17cb52999af2c59e061d67920c5",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 1,4-BHEB; succinate linkage; DMS feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": null,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 398.58,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/1,4-BHEB/DMS/BE1B.txt; original data lines 2318 and 2319",
+        "raw_sha256": "4d7ec8ed796fde5e504453a0c48cdef09129f19a9f47d7ab434546afabbc712b",
+        "bracketing_rows": [
+          [
+            38.613,
+            398.47,
+            -2.5985,
+            5.0158,
+            50.158
+          ],
+          [
+            38.629,
+            398.64,
+            -2.5918,
+            4.99165,
+            49.9165
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BE3A",
+    "name": "1,4-BHEB adipate polyester",
+    "smiles": "*OCCc1ccc(CCOC(=O)CCCCC(=O)*)cc1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BE3A_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/1,4-BHEB/BE3A_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "1ad812a7d2b83d781532744465720131b3888ae61f21ad9a2807436677cc7a95",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 1,4-BHEB; adipate linkage; diethyl adipate feed; chemically equivalent to dimethyl adipate synthesis. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": null,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 407.48,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/1,4-BHEB/Other diesters/BE3A.txt; original data lines 2377 and 2378",
+        "raw_sha256": "a32d4aa45fa0ff0269e6bd76cd93b724cde657056bc7b7f3ce75af21c138cfd6",
+        "bracketing_rows": [
+          [
+            39.596,
+            407.45,
+            -1.5061,
+            4.45374,
+            50.0421
+          ],
+          [
+            39.613,
+            407.62,
+            -1.5032,
+            4.43135,
+            49.7904
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BE2A",
+    "name": "1,4-BHEB sebacate polyester",
+    "smiles": "*OCCc1ccc(CCOC(=O)CCCCCCCCC(=O)*)cc1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BE2A_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/1,4-BHEB/BE2A_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "7abb4ae0d081d5a1e123ba8a5b5324ef696ebfd616fe23788346c48c2a3dac55",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 1,4-BHEB; sebacate linkage; DMSe feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": null,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 415.27,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/1,4-BHEB/DMSe/BE2A.txt; original data lines 2397 and 2398",
+        "raw_sha256": "b8e710f7416f06dcd5253cc6e3609d7b79c24efc9cb0e2c2bd6c3b63d600c6bd",
+        "bracketing_rows": [
+          [
+            39.929,
+            415.1,
+            -1.6863,
+            5.77542,
+            50.221
+          ],
+          [
+            39.946,
+            415.28,
+            -1.6815,
+            5.74863,
+            49.9881
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BM1B",
+    "name": "1,4-BHMB succinate polyester",
+    "smiles": "*OCc1ccc(COC(=O)CCC(=O)*)cc1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BM1B_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/1,4-BHMB/BM1B_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "b35a01e8a3c09f0a72343842cb0a57a433be2ab30ac5f3f4d92f3de94ea57836",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 1,4-BHMB; succinate linkage; DMS feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": null,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 389.85,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/1,4-BHMB/DMS/BM1B.txt; original data lines 2315 and 2316",
+        "raw_sha256": "2798faf5d68242506511deea2bf3fc718cb0e017e6147d1a9f4864976018d656",
+        "bracketing_rows": [
+          [
+            38.563,
+            389.7,
+            -2.5743,
+            5.04479,
+            50.4479
+          ],
+          [
+            38.579,
+            389.88,
+            -2.5756,
+            4.99209,
+            49.9209
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BM2A",
+    "name": "1,4-BHMB adipate polyester",
+    "smiles": "*OCc1ccc(COC(=O)CCCCC(=O)*)cc1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BM2A_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/1,4-BHMB/BM2A_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "54f97931fa5ddd8b71e1069894efa44501bbd0924441c49fd549a3a58db4d597",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 1,4-BHMB; adipate linkage; DMA feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": null,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 383.38,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/1,4-BHMB/DMA/BM2A.txt; original data lines 2219 and 2220",
+        "raw_sha256": "db75deaa12afe929664ff095b33c038c55441a3b1c823822b8ea5f8ebab0187f",
+        "bracketing_rows": [
+          [
+            36.963,
+            383.27,
+            -1.7659,
+            3.77261,
+            50.3015
+          ],
+          [
+            36.979,
+            383.44,
+            -1.7598,
+            3.73748,
+            49.8331
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BF1B",
+    "name": "2,5-BHMF succinate polyester",
+    "smiles": "*OCc1ccc(COC(=O)CCC(=O)*)o1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BF1B_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/2,5-BHMF/BF1B_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "c5d5ac04b637d251575704eaf88166061a47b02dfe06478c8be48440600791db",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 2,5-BHMF; succinate linkage; DMS feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": 10,
+    "tg_locator": "Paper Table 1, t.w. row (study material-level Tg, separate batch letter not given)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 270.27,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/2,5-BHMF/DMS/BF1B.txt; original data lines 1590 and 1591",
+        "raw_sha256": "bc67b5fee7483431e4240f6eb23759ee278f2b8e3dacb850f50c31b29a1a1ba8",
+        "bracketing_rows": [
+          [
+            26.479,
+            270.17,
+            -3.9169,
+            3.31714,
+            51.0329
+          ],
+          [
+            26.496,
+            270.33,
+            -3.9187,
+            3.21307,
+            49.4318
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BF2B",
+    "name": "2,5-BHMF adipate polyester",
+    "smiles": "*OCc1ccc(COC(=O)CCCCC(=O)*)o1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BF2B_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/2,5-BHMF/BF2B_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "8ff57d3b60a3f37c67e0c0e56f236f8c2c154c5bae16cd19aab8d820d4f10e3a",
+    "pairing": "same named polymer in the study, measured DSC Tg at the material level; TGA threshold ambiguous and not enrolled",
+    "recipe": "Aromatic diol 2,5-BHMF; adipate linkage; DMA feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": -15,
+    "tg_locator": "Paper Table 1, t.w. row (study material-level Tg, separate batch letter not given)",
+    "extra_properties": []
+  },
+  {
+    "key": "BF3B",
+    "name": "2,5-BHMF sebacate polyester",
+    "smiles": "*OCc1ccc(COC(=O)CCCCCCCCC(=O)*)o1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "BF3B_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/2,5-BHMF/BF3B_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "02cd3f59f0c4e71979533f6d5a8ca5307ec1bb3ebc64c188304f0123908cece9",
+    "pairing": "same named polymer in the study, measured DSC Tg at the material level; TGA threshold ambiguous and not enrolled",
+    "recipe": "Aromatic diol 2,5-BHMF; sebacate linkage; DMSe feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": -22,
+    "tg_locator": "Paper Table 1, t.w. row (study material-level Tg, separate batch letter not given)",
+    "extra_properties": []
+  },
+  {
+    "key": "D1A",
+    "name": "2,6-BHMP succinate polyester",
+    "smiles": "*OCc1cccc(COC(=O)CCC(=O)*)n1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "D1A_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/2,6-BHMP/D1A_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "46f70a93d5cb9f9cb6a246bec026c291762ed47b8c5482ebedeba71045013bbd",
+    "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
+    "recipe": "Aromatic diol 2,6-BHMP; succinate linkage; DMS feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": 4,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 338.69,
+        "unit": "degC",
+        "method": "TGA; first adjacent recorded points bracketing 50 wt%; linear interpolation in original mass-percent trace; derived from measured data",
+        "locator": "Data for DOI/TGA/2,6-BHMP/DMS/D1A.txt; original data lines 2004 and 2005",
+        "raw_sha256": "12277abb2d088ae29298baf219b7c54962b7340fff2b6eacc3f8918443a19451",
+        "bracketing_rows": [
+          [
+            33.379,
+            338.67,
+            -1.0887,
+            4.00298,
+            50.0373
+          ],
+          [
+            33.396,
+            338.84,
+            -1.0834,
+            3.98102,
+            49.7628
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "D2A",
+    "name": "2,6-BHMP sebacate polyester",
+    "smiles": "*OCc1cccc(COC(=O)CCCCCCCCC(=O)*)n1",
+    "ftir_format": "perkinelmer_asc_t",
+    "file": "spectra.zip",
+    "archive_member": "D2A_f.asc",
+    "ftir_locator": "Data for DOI/FT-IR/2,6-BHMP/D2A_f.asc; original spectrum, #DATA",
+    "spectrum_sha256": "91a9025314ff45a06e58676a40175a9bd44b8b9637cf150e17695b13c5a47825",
+    "pairing": "same named polymer in the study, measured DSC Tg at the material level; TGA threshold ambiguous and not enrolled",
+    "recipe": "Aromatic diol 2,6-BHMP; sebacate linkage; DMSe feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
+    "tg_C": -26,
+    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "extra_properties": []
+  }
+]

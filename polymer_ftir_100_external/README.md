@@ -1,24 +1,24 @@
 # Polymer FTIR 100 External｜仅外部聚合物
 
-**进度：13/100，Bath = 0。** 这是正在收集的数据，不是已经达到 100，也不构成外部预测性能验证。
+**进度：26/100，Bath = 0。** 这是正在收集的数据，不是已经达到 100，也不构成外部预测性能验证。
 
 | 外部研究 | 已入库 | 核对了什么 |
 |---|---:|---|
 | [Paszkiewicz 等](https://doi.org/10.3390/ma18174040) | 2 | PEF、PBF 各有原始 DPT，和同研究的 DSC Tg 一致对名；PBF 另有 Tm |
 | [Diepenbroek 等](https://doi.org/10.1016/j.polymer.2024.127934) | 1 | SPMA–HEMA 共聚网络的 **EDi-8b** 是实测 FTIR、实验 Tg、4 小时溶胀率的同编号交集；未用同研究的不同配比凑数 |
 | [Beneš 等](https://doi.org/10.1021/acspolymersau.6c00063) | 4 | 四种不同二胺／三胺组合的异山梨醇基交联网络，原始 SPA 能读取，样品编号 P1T/X1T/P1J/X1J 对应论文表 2 的 DSC Tg。只改比例的同单体配方或回收样不另计 |
-| [Bella 等](https://doi.org/10.1021/acssuschemeng.1c01882) | 2 | 一条原生软木硫酸盐木质素（PL），一条 PEGDGE 共价交联后的新网络（LM2）；数值谱工作簿和论文 DSC 图按样品代号配对。不另计氧化对照或同网络的其他配比 |
-
+| [Bella 等](https://doi.org/10.1021/acssuschemeng.1c01882) | 2 | 一条未改性的软木硫酸盐木质素（PL），一条 PEGDGE 共价交联后的新网络（LM2）；数值谱工作簿和论文 DSC 图按样品代号配对。不另计氧化对照或同网络的其他配比 |
 | [Hubina 等](https://doi.org/10.1039/D4RA06443G) | 3 | 不含 DAP 的聚酰亚胺、含 DAP 的中性共聚酰亚胺、N-甲基吡啶鎓共聚酰亚胺。按归档编号和表 3 配对；不把同成分不同比例或季铵化程度计作新聚合物 |
 | [Głosz 等](https://doi.org/10.1016/j.eurpolymj.2021.110878) | 1 | 同一接枝聚合物只留一条配方，数值红外谱和标注 DSC 按准确编号配对。数值谱 500–3500 cm⁻¹，高波数端留空 |
+| [Pellis 等](https://doi.org/10.1016/j.eurpolymj.2020.109680) | 13 | 芳香二醇与脂肪族二酸链段组成的不同线性聚酯。7 条有论文 DSC Tg；10 条可按与红外相同的批次编号从实测 TGA 提取 50% 失重温度。重复批次、3,4-BHMF 低聚物及档案归属冲突的谱不另计 |
 
 ## 纳入与使用
 
 - 必须有可读取的**实测数值谱**、可核对的聚合物身份、至少一项独立测得的物性，且文件和性质能回到具体样品或材料。原图截取、模拟谱、未知塑料类名、干扰物与重复扫描都不计数。
 - 线性聚合物去立体、规范化重复单元去重；交联网络按有文献结构依据的单体／交联组分组合去重。改变用量、牌号或处理条件，不自动成为新的聚合物。配对等级说明能对到哪里，不暗示逐片试样配对。
 - [材料表](data/materials.csv) · [谱目录与哈希](data/spectra.csv) · [物性及原表定位](data/properties.csv) · [数据验收](data/audit.json) · [出处和许可](sources/README.md)。
-- 12 种有实测 DSC Tg；另 1 种有实测热分解温度，但无 Tg，分别分析。目前只有 PEF、PBF 已提取并验证了可直接输入原有短链建模流程的重复单元。这两条有 RDKit、预训练 Polymer 和 N1/N3/N5 Chain；其他 11 条有可靠的谱与物性，但暂未生成同口径的分子特征，也不凭单体组合假造一条代表天然异质聚合物或交联网络的链。两类材料的**全谱、精细谱**方向和波段删除都能做；五模态联合只能在结构已落实的子集做。
-- 不把不同论文的测量设置默认当成一致。建模时按研究和化学体系分组，先做训练侧归一化、选轴、补缺，再看留出研究的结果；也不在 13 条上报告泛化 R²。
+- 19 种有实测 DSC Tg，另有按 TGA 数据单独保存的分解温度。**不同性质不混成一个预测目标。** 15 种有明确的重复单元；目前只有 PEF、PBF 已用原流程生成 RDKit、预训练 Polymer 和 N1/N3/N5 Chain。新入库的线性聚酯可以再生成这三类描述，不把尚未计算和无法定义混为一谈。也不为天然异质木质素或交联网络编造一条代表链。
+- 不把不同论文的测量设置默认当成一致。建模时按研究和化学体系分组，先做训练侧归一化、选轴、补缺，再看留出研究的结果；也不在 26 条上报告泛化 R²。
 
 ## 生成分析数组
 
@@ -27,7 +27,7 @@ python -m pip install -r polymer_ftir_100_external/requirements.txt
 python polymer_ftir_100_external/build_dataset.py
 ```
 
-`data/features.npz` 是一个简单的 NumPy 数据包（`polymer_id` 对齐各表）：全谱是在原始测量范围内插值的 641 维公共波数网格，细谱是 10 段 × 9 个局部描述量。原文件已提供波数轴，因此读取已有波数/强度，不重复做傅里叶变换。`rdkit`、`polymer` 和 `chain` 无法定义的行保留 NaN。原始 SPA 读取使用 [SpectroChemPy OMNIC Reader](https://github.com/spectrochempy/spectrochempy-omnic)。
+`data/features.npz` 是一个简单的 NumPy 数据包（`polymer_id` 对齐各表）：全谱是在原始测量范围内插值的 641 维公共波数网格，细谱是 10 段 × 9 个局部描述量。原文件已提供波数轴，因此读取已有波数/强度，不重复做傅里叶变换。Pellis 原谱为透过率百分比，特征生成时用 −log₁₀(%T/100) 转成吸光度，压缩包中的原始 ASC 保持不变。`rdkit`、`polymer` 和 `chain` 无法定义的行保留 NaN。原始 SPA 读取使用 [SpectroChemPy OMNIC Reader](https://github.com/spectrochempy/spectrochempy-omnic)。
 
 ## 下一批先查什么
 
