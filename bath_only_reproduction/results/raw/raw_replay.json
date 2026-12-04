@@ -1,0 +1,54 @@
+{
+  "archive": {
+    "label_rows": 204,
+    "link_rows": 860,
+    "csv_files": 860,
+    "csv_sha256_distinct": 858,
+    "positive_co2_items": 129,
+    "positive_co2_spectra": 854,
+    "atlas_matched_items": 124,
+    "fine_spectra_after_duplicate_removal": 809
+  },
+  "replay": {
+    "wavenumber_grid": {
+      "shape": [
+        714
+      ],
+      "max_abs_diff": 0.0,
+      "missing_values": 0
+    },
+    "CO2_log10_barrer": {
+      "shape": [
+        129
+      ],
+      "max_abs_diff": 0.0,
+      "missing_values": 0
+    },
+    "full": {
+      "shape": [
+        129,
+        714
+      ],
+      "max_abs_diff": 5.000000080634948e-09,
+      "missing_values": 0
+    },
+    "fine": {
+      "shape": [
+        124,
+        10,
+        9
+      ],
+      "max_abs_diff": 4.440892098500626e-16,
+      "missing_values": 1598
+    },
+    "rdkit": {
+      "shape": [
+        129,
+        10
+      ],
+      "max_abs_diff": 4.54545456829436e-09,
+      "missing_values": 40
+    }
+  },
+  "checks_passed": true
+}
