@@ -1,0 +1,65 @@
+[
+  {
+    "key": "DAP-0",
+    "name": "ODPA–BIS P polyimide",
+    "chemical_identity": "polyimide:ODPA+BIS-P",
+    "ftir_format": "abs_csv",
+    "structure_level": "documented linear polyimide; original five-view features not generated",
+    "file": "VZ2_016_021_VSCHT_D_0001.CSV",
+    "ftir_locator": "Archive README: Fig. 1, DAP-0; numeric ATR absorbance",
+    "recipe": "Selected one per monomer-set / covalent functionalization class; variable neutral ratios and quaternization levels are not additional polymers.",
+    "tg_C": 242,
+    "tg_locator": "Table 3 (VZ2_016_021_VSCHT_D_0019.csv) / DAP-0 / Tg",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 518,
+        "unit": "degC",
+        "locator": "Table 3 (VZ2_016_021_VSCHT_D_0019.csv) / DAP-0 / TD10",
+        "method": "TGA, 10 K/min in N2; temperature at 10% mass loss"
+      }
+    ]
+  },
+  {
+    "key": "DAP-0.5",
+    "name": "Neutral ODPA–BIS P–DAP copolyimide",
+    "chemical_identity": "copolyimide:ODPA+BIS-P+2,6-DAP:neutral",
+    "ftir_format": "abs_csv",
+    "structure_level": "documented linear polyimide; original five-view features not generated",
+    "file": "VZ2_016_021_VSCHT_D_0002.CSV",
+    "ftir_locator": "Archive README: Fig. 1, DAP-0.5; numeric ATR absorbance",
+    "recipe": "Selected one per monomer-set / covalent functionalization class; variable neutral ratios and quaternization levels are not additional polymers.",
+    "tg_C": 251,
+    "tg_locator": "Table 3 (VZ2_016_021_VSCHT_D_0019.csv) / DAP-0.5 / Tg",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 484,
+        "unit": "degC",
+        "locator": "Table 3 (VZ2_016_021_VSCHT_D_0019.csv) / DAP-0.5 / TD10",
+        "method": "TGA, 10 K/min in N2; temperature at 10% mass loss"
+      }
+    ]
+  },
+  {
+    "key": "DAP-0.3Q",
+    "name": "N-methylpyridinium ODPA–BIS P–DAP copolyimide",
+    "chemical_identity": "copolyimide:ODPA+BIS-P+2,6-DAP:N-methylpyridinium",
+    "ftir_format": "abs_csv",
+    "structure_level": "documented linear polyimide; original five-view features not generated",
+    "file": "VZ2_016_021_VSCHT_D_0007.CSV",
+    "ftir_locator": "Archive README: Fig. 6A, DAP-0.3Q; numeric ATR absorbance",
+    "recipe": "Selected one per monomer-set / covalent functionalization class; variable neutral ratios and quaternization levels are not additional polymers.",
+    "tg_C": null,
+    "tg_locator": "Table 3 (VZ2_016_021_VSCHT_D_0019.csv) / DAP-0.3Q / Tg",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 245,
+        "unit": "degC",
+        "locator": "Table 3 (VZ2_016_021_VSCHT_D_0019.csv) / DAP-0.3Q / TD10",
+        "method": "TGA, 10 K/min in N2; temperature at 10% mass loss"
+      }
+    ]
+  }
+]

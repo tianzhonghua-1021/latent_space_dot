@@ -1,0 +1,14 @@
+[
+  {
+    "key": "PMS-g-PDI0.5-PEG0.5",
+    "name": "Perylene-diimide and PEG cografted polymethylsiloxane",
+    "chemical_identity": "graft-polymer:polymethylsiloxane+PDI-allyl+PEG",
+    "file": "PMS-g-PDI0.5_PEG0.5.txt",
+    "ftir_format": "decimal_comma_tsv",
+    "structure_level": "documented graft copolymer, no unique two-endpoint chain",
+    "recipe": "Only the 0.5/0.5 PDI/PEG recipe is included for this chemistry; ratios 0.1/0.9 and 0.05/0.95 are not distinct entries.",
+    "ftir_locator": "Fig 1 IR data.zip / Fig 1 IR data / PMS-g-PDI0.5_PEG0.5.txt; numerical trace covers 500–3500 cm^-1",
+    "tg_C": 193.65,
+    "tg_locator": "Table 1 DSC data.zip / DSC data / PMS-g-PDI0.5-PEG0.5.tif; instrument mark Glass Transition, Midpoint ISO 193.65 °C; matching original .txt thermogram"
+  }
+]

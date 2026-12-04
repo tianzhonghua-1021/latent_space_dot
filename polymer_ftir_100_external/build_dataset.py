@@ -13,12 +13,21 @@ C=[
  ('diepenbroek_2025','https://doi.org/10.4121/c4b36806-f5de-49c3-85c1-3601b4163e4d.v1','https://doi.org/10.1016/j.polymer.2024.127934','DSC, mean of two experimental Tg determinations'),
  ('benes_2026','https://doi.org/10.5281/zenodo.21096098','https://doi.org/10.1021/acspolymersau.6c00063','DSC inflection, second heating, 10 K/min'),
  ('bella_2021','https://doi.org/10.5281/zenodo.14748633','https://doi.org/10.1021/acssuschemeng.1c01882','DSC, Tg values as reported in article thermograms'),
+ ('hubina_2024','https://doi.org/10.5281/zenodo.13384465','https://doi.org/10.1039/D4RA06443G','DSC, second heating, 10 K/min, in N2'),
+ ('glosz_2022','https://doi.org/10.17632/2yrw73rwpn.1','https://doi.org/10.1016/j.eurpolymj.2021.110878','DSC, instrument-reported ISO midpoint')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
 DPT=re.compile(r'^([+\-]?\d+\.\d+)\.([+\-]?\d+\.\d+)(?:\s*)$')
 def spectrum(path, record):
-    if path.suffix=='.xlsx':
+    if record.get('ftir_format')=='abs_csv':
+        a=np.loadtxt(path,delimiter=',')
+        unit='absorbance (dimensionless)'
+    elif record.get('ftir_format')=='decimal_comma_tsv':
+        rows=[v.strip().split() for v in path.read_text(encoding='ascii').splitlines() if v.strip()]
+        a=np.array([[float(c.replace(',','.')) for c in v] for v in rows if v!=['--','--']])
+        unit='intensity, as archived'
+    elif path.suffix=='.xlsx':
         from openpyxl import load_workbook
         with path.open('rb') as f:
             book=load_workbook(f,read_only=True,data_only=True)
@@ -82,9 +91,12 @@ def build(out):
                 if value is not None:properties.append(dict(polymer_id=uid,property=name,value=value,unit=unit,
                          archive=url,paper=paper,locator=loc,method=m))
             tab='Table 2' if group=='benes_2026' else 'Table 3'
-            add('Tg',round(r['tg_C']+273.15,2),'K',r.get('tg_locator',f'{tab}; {k}; Tg={r["tg_C"]} °C'),method)
+            if r.get('tg_C') is not None:
+                add('Tg',round(r['tg_C']+273.15,2),'K',r.get('tg_locator',f'{tab}; {k}; Tg={r["tg_C"]} °C'),method)
             if r.get('tm_C') is not None:add('Tm',round(r['tm_C']+273.15,2),'K',f'{tab}; {k}; Tm={r["tm_C"]} °C',method)
             add('swelling_4h',r.get('swelling_4h_g_g'),'g/g',r.get('swelling_locator'),'4 h Q_avg')
+            for q in r.get('extra_properties',[]):
+                add(q['property'],q['value'],q['unit'],q['locator'],q['method'])
             full.append(np.interp(GRID,a[:,0],a[:,1],left=np.nan,right=np.nan))
             v=np.array([extract(a[:,0],a[:,1],lo,hi,'endpoint')[0] for lo,hi in BANDS])
             fine.append(v[:,[FEATURES.index(n) for n in FULL]].ravel())
