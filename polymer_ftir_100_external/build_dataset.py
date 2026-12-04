@@ -1,0 +1,101 @@
+"""Assemble verified non-Bath spectra and measured properties. No Bath inputs."""
+from __future__ import annotations
+import argparse, csv, hashlib, json, re
+from collections import Counter
+from pathlib import Path
+import numpy as np
+from rdkit import Chem
+from fine_ftir import BANDS, FEATURES, FULL, extract
+
+HERE=Path(__file__).resolve().parent
+C=[
+ ('pasz_2025','https://doi.org/10.5281/zenodo.18923448','https://doi.org/10.3390/ma18174040','DSC, second heating, 10 K/min'),
+ ('diepenbroek_2025','https://doi.org/10.4121/c4b36806-f5de-49c3-85c1-3601b4163e4d.v1','https://doi.org/10.1016/j.polymer.2024.127934','DSC, mean of two experimental Tg determinations'),
+ ('benes_2026','https://doi.org/10.5281/zenodo.21096098','https://doi.org/10.1021/acspolymersau.6c00063','DSC inflection, second heating, 10 K/min')
+]
+GRID=np.arange(650.,3850.1,5.)
+MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
+DPT=re.compile(r'^([+\-]?\d+\.\d+)\.([+\-]?\d+\.\d+)(?:\s*)$')
+def spectrum(path):
+    if path.suffix=='.spa':
+        from spectrochempy_omnic import OMNICReader
+        n=OMNICReader(str(path))
+        a=np.c_[np.ravel(n.x),np.ravel(n.data)]
+        if str(n.x_units).strip() not in ('cm^-1','cm-1','1/cm','cm⁻¹'): raise ValueError(f'Unknown axis {n.x_units}')
+        unit=str(n.units)
+    elif path.name in MD5:
+        b=path.read_bytes()
+        if hashlib.md5(b).hexdigest()!=MD5[path.name]:raise ValueError('Wrong source bytes')
+        pairs=[DPT.fullmatch(v) for v in b.decode('ascii').splitlines() if v.strip()]
+        if not all(pairs):raise ValueError('Could not decode raw DPT')
+        a=np.array([m.groups() for m in pairs],float);unit='intensity, as archived'
+    else:
+        a=np.loadtxt(path);unit='intensity, as archived'
+    a=a[np.argsort(a[:,0])]
+    assert len(a)>100 and np.isfinite(a).all() and (np.diff(a[:,0])>0).all()
+    return a,unit
+
+def write(path,rows):
+    with path.open('w',encoding='utf8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+
+def manual_key(smiles, alternative):
+    if smiles:
+        m=Chem.MolFromSmiles(smiles)
+        assert m is not None
+        assert sum(a.GetAtomicNum()==0 for a in m.GetAtoms())==2
+        for a in m.GetAtoms():a.SetAtomMapNum(0)
+        return Chem.MolToSmiles(m,isomericSmiles=False)
+    assert alternative
+    return alternative
+
+def build(out):
+    out.mkdir(exist_ok=True,parents=True)
+    materials=[];spectra=[];properties=[];full=[];fine=[];rdkit=[];polymer=[];chain=[]
+    for group,url,paper,method in C:
+        path=HERE/'sources'/group
+        R=json.loads((path/'records.json').read_text())
+        f=path/'features.json'
+        X=json.loads(f.read_text())['features'] if f.is_file() else {}
+        for r in R:
+            k=r['key']; uid=group+':'+k; smiles=r.get('smiles')
+            materials.append(dict(polymer_id=uid,name=r['name'],study=group,source_item=k,repeat_smiles=smiles or '',
+                      chemical_key=manual_key(smiles,r.get('chemical_identity')),structure_level='two-endpoint repeat unit' if smiles else 'documented network constituents, no unique chain',
+                      pairing='same study and named material/sample; exact physical specimen not confirmed',recipe=r.get('recipe','')))
+            file=path/r['file'];a,unit=spectrum(file)
+            spectra.append(dict(polymer_id=uid,file=str(file.relative_to(HERE)),n_points=len(a),wn_min=a[0,0],wn_max=a[-1,0],
+                      intensity_unit=unit,archive=url,locator=r.get('ftir_locator',file.name),sha256=hashlib.sha256(file.read_bytes()).hexdigest()))
+            def add(name,value,unit,loc,m):
+                if value is not None:properties.append(dict(polymer_id=uid,property=name,value=value,unit=unit,
+                         archive=url,paper=paper,locator=loc,method=m))
+            tab='Table 2' if group=='benes_2026' else 'Table 3'
+            add('Tg',round(r['tg_C']+273.15,2),'K',r.get('tg_locator',f'{tab}; {k}; Tg={r["tg_C"]} °C'),method)
+            if r.get('tm_C') is not None:add('Tm',round(r['tm_C']+273.15,2),'K',f'{tab}; {k}; Tm={r["tm_C"]} °C',method)
+            add('swelling_4h',r.get('swelling_4h_g_g'),'g/g',r.get('swelling_locator'),'4 h Q_avg')
+            full.append(np.interp(GRID,a[:,0],a[:,1],left=np.nan,right=np.nan))
+            v=np.array([extract(a[:,0],a[:,1],lo,hi,'endpoint')[0] for lo,hi in BANDS])
+            fine.append(v[:,[FEATURES.index(n) for n in FULL]].ravel())
+            rdkit.append(X[k]['rdkit'] if k in X else [np.nan]*10)
+            polymer.append(X[k]['polymer'] if k in X else [np.nan]*128)
+            chain.append(X[k]['chain'] if k in X else [np.nan]*291)
+    ids=[r['polymer_id'] for r in materials]
+    assert len(ids)==len(set(ids))==len({r['chemical_key'] for r in materials})
+    assert len(ids)==len(set(s['sha256'] for s in spectra))
+    assert all(any(p['polymer_id']==u for p in properties) for u in ids)
+    V={k:np.asarray(v,float) for k,v in dict(full_ftir=full,fine_ftir=fine,rdkit=rdkit,polymer=polymer,chain=chain).items()}
+    assert all(np.isfinite(V['full_ftir']).sum(1)>300)
+    for name,rows in [('materials.csv',materials),('spectra.csv',spectra),('properties.csv',properties)]:write(out/name,rows)
+    # Each matrix uses identical row IDs; exclude all-NaN molecular blocks when training.
+    np.savez_compressed(out/'features.npz',polymer_id=ids,grid_cm1=GRID,
+        fine_names=[f'{lo}-{hi} {f}' for lo,hi in BANDS for f in FULL],**V)
+    a={'verified':len(ids),'goal':100,'verified_sources':len(C),'remaining':100-len(ids),'bath_rows':0,
+       'source_counts':dict(Counter(r['study'] for r in materials)),
+       'by_property':dict(Counter(r['property'] for r in properties)),
+       'with_some_columns':{k:int(np.isfinite(x).any(1).sum()) for k,x in V.items()},
+       'warning':'Do not score a five-view benchmark until many more independent, structure-resolved materials are available.'}
+    (out/'audit.json').write_text(json.dumps(a,indent=2)+'\n',encoding='utf8')
+    print(a)
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--out',type=Path,default=HERE/'data')
+    z=p.parse_args();build(z.out)

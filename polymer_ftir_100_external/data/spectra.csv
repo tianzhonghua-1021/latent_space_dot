@@ -1,0 +1,8 @@
+polymer_id,file,n_points,wn_min,wn_max,intensity_unit,archive,locator,sha256
+pasz_2025:PEF,sources/pasz_2025/PEF.dpt,1867,399.20627,3997.84833,"intensity, as archived",https://doi.org/10.5281/zenodo.18923448,PEF.dpt,013f441438913f105c8777e1a9d1742be80c7c20a43e7909586009ef31bf444e
+pasz_2025:PBF,sources/pasz_2025/PBF_F.dpt,1866,399.22976,3996.15494,"intensity, as archived",https://doi.org/10.5281/zenodo.18923448,PBF_F.dpt,1e3b2101ade7fb6a40449ea3c212c1c3a886b365af87fc5cd8b22834127c0364
+diepenbroek_2025:EDi-8b,sources/diepenbroek_2025/EDi-8b.0.dpt,1764,399.85943,3996.55424,"intensity, as archived",https://doi.org/10.4121/c4b36806-f5de-49c3-85c1-3601b4163e4d.v1,FTIR Dataset.zip / 20231130 FTIR SPMA-rat EDi-8b.0.dpt; FTIR Sample Names.xlsx row EDi-8b,53c0cd78f9b532038e0e87c4f214908d3d744583f110034c41d924f501712697
+benes_2026:P1T,sources/benes_2026/P1T.spa,7572,350.0167236328125,4000.1220703125,absorbance,https://doi.org/10.5281/zenodo.21096098,P1T.spa,5377727a1990aa2d47ac63b44fbf57604ef4fe26862c825402618949efe5a871
+benes_2026:X1T,sources/benes_2026/X1T.spa,7572,350.0167236328125,4000.1220703125,absorbance,https://doi.org/10.5281/zenodo.21096098,X1T.spa,76398beb8d52bad27724ad558c25e9e6ec5eb7652d71a1d4338ef53448c674ad
+benes_2026:P1J,sources/benes_2026/P1J.spa,7572,350.0167236328125,4000.1220703125,absorbance,https://doi.org/10.5281/zenodo.21096098,P1J.spa,7d620cfdcd1c8108f4483b550bda962b7a9f819570b9a0849329484d39bf8033
+benes_2026:X1J,sources/benes_2026/X1J.spa,7572,350.0167236328125,4000.1220703125,absorbance,https://doi.org/10.5281/zenodo.21096098,X1J.spa,21dd2f0dc396fd43ee9bf0c92c7839c118ffa39f60130df82e9c44d727488e02

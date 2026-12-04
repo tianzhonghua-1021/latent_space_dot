@@ -1,0 +1,4 @@
+[
+  {"key":"PEF","name":"Poly(ethylene 2,5-furandicarboxylate)","smiles":"*OCCOC(=O)c1ccc(C(*)=O)o1","file":"PEF.dpt","tg_C":86.7,"tm_C":null},
+  {"key":"PBF","name":"Poly(butylene 2,5-furandicarboxylate)","smiles":"*OCCCCOC(=O)c1ccc(C(*)=O)o1","file":"PBF_F.dpt","tg_C":36.2,"tm_C":169.0}
+]

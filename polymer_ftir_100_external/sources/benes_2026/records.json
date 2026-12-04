@@ -1,0 +1,6 @@
+[
+ {"key":"P1T","name":"Isosorbide vinylogous urethane network (ISO-AA + PDFA + TREN)","chemical_identity":"can_isoaa_pdfa_tren","smiles":null,"file":"P1T.spa","tg_C":114,"recipe":"diamine/triamine 1:1; ISO-AA/PDFA/TREN 67/19/14 wt%"},
+ {"key":"X1T","name":"Isosorbide vinylogous urethane network (ISO-AA + XYDI + TREN)","chemical_identity":"can_isoaa_xydi_tren","smiles":null,"file":"X1T.spa","tg_C":125,"recipe":"diamine/triamine 1:1; ISO-AA/XYDI/TREN 72/14/15 wt% as reported"},
+ {"key":"P1J","name":"Isosorbide vinylogous urethane network (ISO-AA + PDFA + JEFF)","chemical_identity":"can_isoaa_pdfa_jeff","smiles":null,"file":"P1J.spa","tg_C":60,"recipe":"diamine/triamine 1:1; ISO-AA/PDFA/JEFF 53/15/32 wt%"},
+ {"key":"X1J","name":"Isosorbide vinylogous urethane network (ISO-AA + XYDI + JEFF)","chemical_identity":"can_isoaa_xydi_jeff","smiles":null,"file":"X1J.spa","tg_C":66,"recipe":"diamine/triamine 1:1; ISO-AA/XYDI/JEFF 55/11/34 wt%"}
+]

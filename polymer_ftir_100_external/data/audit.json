@@ -1,0 +1,25 @@
+{
+  "verified": 7,
+  "goal": 100,
+  "verified_sources": 3,
+  "remaining": 93,
+  "bath_rows": 0,
+  "source_counts": {
+    "pasz_2025": 2,
+    "diepenbroek_2025": 1,
+    "benes_2026": 4
+  },
+  "by_property": {
+    "Tg": 7,
+    "Tm": 1,
+    "swelling_4h": 1
+  },
+  "with_some_columns": {
+    "full_ftir": 7,
+    "fine_ftir": 7,
+    "rdkit": 2,
+    "polymer": 2,
+    "chain": 2
+  },
+  "warning": "Do not score a five-view benchmark until many more independent, structure-resolved materials are available."
+}

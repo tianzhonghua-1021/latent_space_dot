@@ -1,0 +1,10 @@
+polymer_id,property,value,unit,archive,paper,locator,method
+pasz_2025:PEF,Tg,359.85,K,https://doi.org/10.5281/zenodo.18923448,https://doi.org/10.3390/ma18174040,Table 3; PEF; Tg=86.7 °C,"DSC, second heating, 10 K/min"
+pasz_2025:PBF,Tg,309.35,K,https://doi.org/10.5281/zenodo.18923448,https://doi.org/10.3390/ma18174040,Table 3; PBF; Tg=36.2 °C,"DSC, second heating, 10 K/min"
+pasz_2025:PBF,Tm,442.15,K,https://doi.org/10.5281/zenodo.18923448,https://doi.org/10.3390/ma18174040,Table 3; PBF; Tm=169.0 °C,"DSC, second heating, 10 K/min"
+diepenbroek_2025:EDi-8b,Tg,444.32,K,https://doi.org/10.4121/c4b36806-f5de-49c3-85c1-3601b4163e4d.v1,https://doi.org/10.1016/j.polymer.2024.127934,DSC Dataset.zip / DSC-Fox-Analysis.xlsx / Sheet1 / EDi-8b / avg-Tg (Tg-exp1 171.8; Tg-exp2 170.54),"DSC, mean of two experimental Tg determinations"
+diepenbroek_2025:EDi-8b,swelling_4h,61.7,g/g,https://doi.org/10.4121/c4b36806-f5de-49c3-85c1-3601b4163e4d.v1,https://doi.org/10.1016/j.polymer.2024.127934,"Synthesis + Swelling Dataset.xlsx / Sheet1 / EDi-8b, 4 h / Q_avg",4 h Q_avg
+benes_2026:P1T,Tg,387.15,K,https://doi.org/10.5281/zenodo.21096098,https://doi.org/10.1021/acspolymersau.6c00063,Table 2; P1T; Tg=114 °C,"DSC inflection, second heating, 10 K/min"
+benes_2026:X1T,Tg,398.15,K,https://doi.org/10.5281/zenodo.21096098,https://doi.org/10.1021/acspolymersau.6c00063,Table 2; X1T; Tg=125 °C,"DSC inflection, second heating, 10 K/min"
+benes_2026:P1J,Tg,333.15,K,https://doi.org/10.5281/zenodo.21096098,https://doi.org/10.1021/acspolymersau.6c00063,Table 2; P1J; Tg=60 °C,"DSC inflection, second heating, 10 K/min"
+benes_2026:X1J,Tg,339.15,K,https://doi.org/10.5281/zenodo.21096098,https://doi.org/10.1021/acspolymersau.6c00063,Table 2; X1J; Tg=66 °C,"DSC inflection, second heating, 10 K/min"

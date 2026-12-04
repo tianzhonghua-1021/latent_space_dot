@@ -1,0 +1,14 @@
+[
+  {
+    "key":"EDi-8b",
+    "name":"Crosslinked poly(SPMA-co-HEMA), 50:50 nominal molar feed",
+    "chemical_identity":"crosslinked_p_spma_co_hema",
+    "smiles":null,
+    "file":"EDi-8b.0.dpt",
+    "tg_C":171.17,
+    "swelling_4h_g_g":61.7,
+    "ftir_locator":"FTIR Dataset.zip / 20231130 FTIR SPMA-rat EDi-8b.0.dpt; FTIR Sample Names.xlsx row EDi-8b",
+    "tg_locator":"DSC Dataset.zip / DSC-Fox-Analysis.xlsx / Sheet1 / EDi-8b / avg-Tg (Tg-exp1 171.8; Tg-exp2 170.54)",
+    "swelling_locator":"Synthesis + Swelling Dataset.xlsx / Sheet1 / EDi-8b, 4 h / Q_avg"
+  }
+]

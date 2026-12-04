@@ -1,0 +1,32 @@
+# Polymer FTIR 100 External｜仅外部聚合物
+
+**进度：7/100，Bath = 0。** 这是正在收集的首批，不是已经达到 100，也不构成外部预测性能验证。
+
+| 外部研究 | 已入库 | 核对了什么 |
+|---|---:|---|
+| [Paszkiewicz 等](https://doi.org/10.3390/ma18174040) | 2 | PEF、PBF 各有原始 DPT，和同研究的 DSC Tg 一致对名；PBF 另有 Tm |
+| [Diepenbroek 等](https://doi.org/10.1016/j.polymer.2024.127934) | 1 | SPMA–HEMA 共聚网络的 **EDi-8b** 是实测 FTIR、实验 Tg、4 小时溶胀率的同编号交集；未用同研究的不同配比凑数 |
+| [Beneš 等](https://doi.org/10.1021/acspolymersau.6c00063) | 4 | 四种不同二胺／三胺组合的异山梨醇基交联网络，原始 SPA 能读取，样品编号 P1T/X1T/P1J/X1J 对应论文表 2 的 DSC Tg。只改比例的同单体配方或回收样不另计 |
+
+## 纳入与使用
+
+- 必须有可读取的**实测数值谱**、可核对的聚合物身份、至少一项独立测得的物性，且文件和性质能回到具体样品或材料。原图截取、模拟谱、未知塑料类名、干扰物与重复扫描都不计数。
+- 线性聚合物去立体、规范化重复单元去重；交联网络按有文献结构依据的单体／交联组分组合去重。改变用量、牌号或处理条件，不自动成为新的聚合物。配对等级说明能对到哪里，不暗示逐片试样配对。
+- [材料表](data/materials.csv) · [谱目录与哈希](data/spectra.csv) · [物性及原表定位](data/properties.csv) · [数据验收](data/audit.json) · [出处和许可](sources/README.md)。
+- 7 个都记录 DSC Tg。只有 PEF、PBF 有唯一、可直接输入原有短链建模流程的重复单元。这两条有 RDKit、预训练 Polymer 和 N1/N3/N5 Chain；其他 5 条有可靠的谱与物性，但不能凭单体组合假造一条代表整个网络的链。两类材料的**全谱、精细谱**方向和波段删除都能做；五模态联合只能在结构已落实的子集做。
+- 不把不同论文的测量设置默认当成一致。建模时按研究和化学体系分组，先做训练侧归一化、选轴、补缺，再看留出研究的结果；也不在 7 条上报告泛化 R²。
+
+## 生成分析数组
+
+```bash
+python -m pip install -r polymer_ftir_100_external/requirements.txt
+python polymer_ftir_100_external/build_dataset.py
+```
+
+`data/features.npz` 是一个简单的 NumPy 数据包（`polymer_id` 对齐各表）：全谱是在原始测量范围内插值的 641 维公共波数网格，细谱是 10 段 × 9 个局部描述量。原文件已提供波数轴，因此读取已有波数/强度，不重复做傅里叶变换。`rdkit`、`polymer` 和 `chain` 无法定义的行保留 NaN。原始 SPA 读取使用 [SpectroChemPy OMNIC Reader](https://github.com/spectrochempy/spectrochempy-omnic)。
+
+## 下一批先查什么
+
+- [INFRA-ART 实测参照谱](https://doi.org/10.5281/zenodo.21993883)：先识别有确切聚合物身份的项，再核对能否和可信的实验性质、原对象或明确重复单元配对；只按名称匹配的条目留候选。不把艺术材料商品名当成结构。
+- [PolIReS 聚合物实测反射谱](https://spectradb.ifac.cnr.it/polires/)：先核允许数值谱利用的范围；反射谱单列，不伪装成 ATR。
+- [NIMS PoLyInfo 参考谱](https://doi.org/10.1080/27660400.2024.2354649) 是大规模线索（论文列 170 种有参考 IR），但[官网不允许批量采集](https://polymer.nims.go.jp/en/)，未纳入，不能视作到手数据。
