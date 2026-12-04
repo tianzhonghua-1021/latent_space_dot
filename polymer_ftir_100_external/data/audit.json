@@ -1,22 +1,23 @@
 {
-  "verified": 7,
+  "verified": 9,
   "goal": 100,
-  "verified_sources": 3,
-  "remaining": 93,
+  "verified_sources": 4,
+  "remaining": 91,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 2,
     "diepenbroek_2025": 1,
-    "benes_2026": 4
+    "benes_2026": 4,
+    "bella_2021": 2
   },
   "by_property": {
-    "Tg": 7,
+    "Tg": 9,
     "Tm": 1,
     "swelling_4h": 1
   },
   "with_some_columns": {
-    "full_ftir": 7,
-    "fine_ftir": 7,
+    "full_ftir": 9,
+    "fine_ftir": 9,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

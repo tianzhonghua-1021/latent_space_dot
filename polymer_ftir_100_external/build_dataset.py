@@ -11,13 +11,26 @@ HERE=Path(__file__).resolve().parent
 C=[
  ('pasz_2025','https://doi.org/10.5281/zenodo.18923448','https://doi.org/10.3390/ma18174040','DSC, second heating, 10 K/min'),
  ('diepenbroek_2025','https://doi.org/10.4121/c4b36806-f5de-49c3-85c1-3601b4163e4d.v1','https://doi.org/10.1016/j.polymer.2024.127934','DSC, mean of two experimental Tg determinations'),
- ('benes_2026','https://doi.org/10.5281/zenodo.21096098','https://doi.org/10.1021/acspolymersau.6c00063','DSC inflection, second heating, 10 K/min')
+ ('benes_2026','https://doi.org/10.5281/zenodo.21096098','https://doi.org/10.1021/acspolymersau.6c00063','DSC inflection, second heating, 10 K/min'),
+ ('bella_2021','https://doi.org/10.5281/zenodo.14748633','https://doi.org/10.1021/acssuschemeng.1c01882','DSC, Tg values as reported in article thermograms'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
 DPT=re.compile(r'^([+\-]?\d+\.\d+)\.([+\-]?\d+\.\d+)(?:\s*)$')
-def spectrum(path):
-    if path.suffix=='.spa':
+def spectrum(path, record):
+    if path.suffix=='.xlsx':
+        from openpyxl import load_workbook
+        with path.open('rb') as f:
+            book=load_workbook(f,read_only=True,data_only=True)
+            sheet=book[record['ftir_sheet']]
+            from openpyxl.utils.cell import column_index_from_string
+            lo,hi=map(column_index_from_string,record['ftir_columns'].split(':'))
+            rows=list(sheet.iter_rows(min_col=lo,max_col=hi,values_only=True))
+            book.close()
+        if rows[0][0]!=record['key'] or rows[2][0]!='(cm-1)':
+            raise ValueError(f'Incorrect sample or axis: {path}')
+        a=np.asarray(rows[3:],float);unit='absorbance (a.u.), as archived'
+    elif path.suffix=='.spa':
         from spectrochempy_omnic import OMNICReader
         n=OMNICReader(str(path))
         a=np.c_[np.ravel(n.x),np.ravel(n.data)]
@@ -60,9 +73,9 @@ def build(out):
         for r in R:
             k=r['key']; uid=group+':'+k; smiles=r.get('smiles')
             materials.append(dict(polymer_id=uid,name=r['name'],study=group,source_item=k,repeat_smiles=smiles or '',
-                      chemical_key=manual_key(smiles,r.get('chemical_identity')),structure_level='two-endpoint repeat unit' if smiles else 'documented network constituents, no unique chain',
+                      chemical_key=manual_key(smiles,r.get('chemical_identity')),structure_level='two-endpoint repeat unit' if smiles else r.get('structure_level','documented network constituents, no unique chain'),
                       pairing='same study and named material/sample; exact physical specimen not confirmed',recipe=r.get('recipe','')))
-            file=path/r['file'];a,unit=spectrum(file)
+            file=path/r['file'];a,unit=spectrum(file,r)
             spectra.append(dict(polymer_id=uid,file=str(file.relative_to(HERE)),n_points=len(a),wn_min=a[0,0],wn_max=a[-1,0],
                       intensity_unit=unit,archive=url,locator=r.get('ftir_locator',file.name),sha256=hashlib.sha256(file.read_bytes()).hexdigest()))
             def add(name,value,unit,loc,m):

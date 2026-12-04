@@ -1,0 +1,27 @@
+[
+  {
+    "key": "PL",
+    "name": "Unmodified softwood kraft lignin (Indulin AT)",
+    "chemical_identity": "softwood-kraft-lignin:uncrosslinked:indulin-AT",
+    "structure_level": "documented heterogeneous natural polymer, no unique chain",
+    "recipe": "Pristine softwood kraft lignin, distinct from its PEG-crosslinked network; exclude the merely oxidized OL counterpart from counts.",
+    "file": "Figure 2.xlsx",
+    "ftir_sheet": "Sheet1",
+    "ftir_columns": "A:B",
+    "ftir_locator": "Figure 2.xlsx / Sheet1 / A:B / PL; archived numerical FTIR curve",
+    "tg_C": 168,
+    "tg_locator": "Article Figure 3(a), PL Tg label 168 °C; archive DSC data Figure 3a.xlsx / Sheet1 / A:B / PL"
+  },
+  {
+    "key": "LM2",
+    "name": "PEGDGE-crosslinked oxidized softwood kraft lignin",
+    "chemical_identity": "network:oxidized-softwood-kraft-lignin+PEGDGE",
+    "recipe": "New covalently crosslinked OL–PEGDGE polymer network, OL/PEGDGE 2:1 g/g. LM2 is the only representative of this chemistry; other composition ratios are not new polymers.",
+    "file": "Figure 4.xlsx",
+    "ftir_sheet": "Sheet1",
+    "ftir_columns": "A:B",
+    "ftir_locator": "Figure 4.xlsx / Sheet1 / A:B / LM2; archived numerical FTIR curve",
+    "tg_C": 42,
+    "tg_locator": "Article Figure 5(a), LM2 Tg label 42 °C; archive DSC data Figure 5a.xlsx / Sheet1 / A:B / LM2"
+  }
+]

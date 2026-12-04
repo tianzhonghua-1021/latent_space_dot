@@ -8,3 +8,5 @@ benes_2026:P1T,Tg,387.15,K,https://doi.org/10.5281/zenodo.21096098,https://doi.o
 benes_2026:X1T,Tg,398.15,K,https://doi.org/10.5281/zenodo.21096098,https://doi.org/10.1021/acspolymersau.6c00063,Table 2; X1T; Tg=125 °C,"DSC inflection, second heating, 10 K/min"
 benes_2026:P1J,Tg,333.15,K,https://doi.org/10.5281/zenodo.21096098,https://doi.org/10.1021/acspolymersau.6c00063,Table 2; P1J; Tg=60 °C,"DSC inflection, second heating, 10 K/min"
 benes_2026:X1J,Tg,339.15,K,https://doi.org/10.5281/zenodo.21096098,https://doi.org/10.1021/acspolymersau.6c00063,Table 2; X1J; Tg=66 °C,"DSC inflection, second heating, 10 K/min"
+bella_2021:PL,Tg,441.15,K,https://doi.org/10.5281/zenodo.14748633,https://doi.org/10.1021/acssuschemeng.1c01882,"Article Figure 3(a), PL Tg label 168 °C; archive DSC data Figure 3a.xlsx / Sheet1 / A:B / PL","DSC, Tg values as reported in article thermograms"
+bella_2021:LM2,Tg,315.15,K,https://doi.org/10.5281/zenodo.14748633,https://doi.org/10.1021/acssuschemeng.1c01882,"Article Figure 5(a), LM2 Tg label 42 °C; archive DSC data Figure 5a.xlsx / Sheet1 / A:B / LM2","DSC, Tg values as reported in article thermograms"
