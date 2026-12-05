@@ -43,6 +43,7 @@ C=[
  ('zeng_co2_2026','https://doi.org/10.6084/m9.figshare.30476813.v1','https://doi.org/10.1038/s41467-026-70046-6','DSC, Netzsch DSC 214 under nitrogen at 10 K/min; author annotations Fig. 3f'),
  ('hyperpi_2026','https://pmc-oa-opendata.s3.amazonaws.com/PMC13454631.1/41467_2026_74830_MOESM3_ESM.xlsx','https://doi.org/10.1038/s41467-026-74830-2','DSC, Hitachi DSC200 under nitrogen at 10 K/min; inflection point, Supplementary Fig. S14'),
  ('ma_2019','https://doi.org/10.17632/djp2fs8x64.1','https://doi.org/10.1016/j.polymer.2018.12.047','No glass transition used; see experimental TGA label'),
+ ('rivero_crespo_2021','https://doi.org/10.5281/zenodo.8116794','https://doi.org/10.1021/jacs.1c09884','No DSC Tg label; nitrogen adsorption and thermogravimetric measurements'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
@@ -61,7 +62,7 @@ def spectrum(path, record):
             raise ValueError('Nonpositive transmittance cannot convert to absorbance')
         a[:,1]=-np.log10(a[:,1]/100.)
         unit='absorbance (dimensionless), converted from archived %T'
-    elif record.get('ftir_format') in ('zip_numeric_ir','zip_abs_csv','zip_percent_t','zip_fraction_t'):
+    elif record.get('ftir_format') in ('zip_numeric_ir','zip_abs_csv','zip_percent_t','zip_fraction_t','zip_fraction_t_raw'):
         with zipfile.ZipFile(path) as z:
             b=z.read(record['archive_member'])
         if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:
@@ -81,6 +82,10 @@ def spectrum(path, record):
                 raise ValueError('Unexpected fractional transmission range')
             a[:,1]=-np.log10(a[:,1])
             unit='absorbance (dimensionless), converted from archived fractional transmittance'
+        elif record['ftir_format']=='zip_fraction_t_raw':
+            if not np.all((a[:,1]>=0)&(a[:,1]<=1)):
+                raise ValueError('Fractional transmittance must lie in [0,1]')
+            unit='transmittance (fraction), as archived'
         elif record['ftir_format']=='zip_numeric_ir':
             unit='intensity, as archived; workbook units ambiguous'
     elif record.get('ftir_format')=='shimadzu_txt_t':
@@ -206,8 +211,9 @@ def build(out, include_local_only=False):
                     assert q['value']==round(lo[1]+(50-lo[4])*(hi[1]-lo[1])/(hi[4]-lo[4]),2)
                 if 'tga_bracket_index_C_pct' in q:
                     lo,hi=q['tga_bracket_index_C_pct']
-                    assert lo[2]>50>=hi[2] and hi[1]>lo[1] and hi[0]==lo[0]+1
-                    assert q['value']==round(lo[1]+(50-lo[2])*(hi[1]-lo[1])/(hi[2]-lo[2]),2)
+                    threshold = {'Td50':50, 'Td10':90}[q['property']]
+                    assert lo[2]>threshold>=hi[2] and hi[1]>lo[1] and hi[0]==lo[0]+1
+                    assert q['value']==round(lo[1]+(threshold-lo[2])*(hi[1]-lo[1])/(hi[2]-lo[2]),2)
                 add(q['property'],q['value'],q['unit'],q['locator'],q['method'])
             assert np.sum((GRID>=a[0,0])&(GRID<=a[-1,0]))>300
             if r.get('local_derivatives_only'):
@@ -216,8 +222,15 @@ def build(out, include_local_only=False):
                 full.append(np.full(GRID.size,np.nan))
                 fine.append(np.full(len(BANDS)*len(FULL),np.nan))
             else:
-                full.append(np.interp(GRID,a[:,0],a[:,1],left=np.nan,right=np.nan))
-                v=np.array([extract(a[:,0],a[:,1],lo,hi,'endpoint')[0] for lo,hi in BANDS])
+                intensity=a[:,1]
+                if r.get('ftir_format')=='zip_fraction_t_raw':
+                    intensity=np.full(len(a),np.nan)
+                    np.log10(a[:,1],out=intensity,where=a[:,1]>0)
+                    intensity=-intensity
+                full.append(np.interp(GRID,a[:,0],intensity,left=np.nan,right=np.nan))
+                v=np.array([np.full(len(FEATURES),np.nan)
+                            if np.any(~np.isfinite(intensity[(a[:,0]>=lo)&(a[:,0]<=hi)]))
+                            else extract(a[:,0],intensity,lo,hi,'endpoint')[0] for lo,hi in BANDS])
                 fine.append(v[:,[FEATURES.index(n) for n in FULL]].ravel())
             rdkit.append(X[k]['rdkit'] if k in X else [np.nan]*10)
             polymer.append(X[k]['polymer'] if k in X else [np.nan]*128)
@@ -267,7 +280,11 @@ def build(out, include_local_only=False):
     # Each matrix uses identical row IDs; exclude all-NaN molecular blocks when training.
     np.savez_compressed(out/'features.npz',polymer_id=ids,grid_cm1=GRID,
         fine_names=[f'{lo}-{hi} {f}' for lo,hi in BANDS for f in FULL],**V)
-    a={'verified':len(ids),'goal':100,'verified_sources':len(C),'remaining':100-len(ids),'bath_rows':0,
+    target=101
+    qualified=tg_identity_counts['dsc']['has_psmiles_or_defined_monomers']
+    a={'verified':len(ids),'goal':target,'goal_count':qualified,
+       'goal_metric':'ftir_tg_structure_cohort.dsc.has_psmiles_or_defined_monomers',
+       'verified_sources':len(C),'remaining':max(0,target-qualified),'bath_rows':0,
        'source_counts':dict(Counter(r['study'] for r in materials)),
        'repeat_unit_smiles':sum(bool(r['repeat_smiles']) for r in materials),
        'by_property':dict(Counter(r['property'] for r in properties)),

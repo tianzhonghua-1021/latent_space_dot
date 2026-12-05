@@ -1,8 +1,10 @@
 {
-  "verified": 86,
-  "goal": 100,
-  "verified_sources": 34,
-  "remaining": 14,
+  "verified": 91,
+  "goal": 101,
+  "goal_count": 50,
+  "goal_metric": "ftir_tg_structure_cohort.dsc.has_psmiles_or_defined_monomers",
+  "verified_sources": 35,
+  "remaining": 51,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 3,
@@ -38,18 +40,19 @@
     "donor_2026": 3,
     "zeng_co2_2026": 2,
     "hyperpi_2026": 2,
-    "ma_2019": 3
+    "ma_2019": 3,
+    "rivero_crespo_2021": 5
   },
   "repeat_unit_smiles": 24,
   "by_property": {
     "Tg": 58,
     "Tm": 10,
     "swelling_4h": 1,
-    "Td10": 13,
+    "Td10": 18,
     "Td50": 13,
     "Td5": 5,
     "Td_onset": 3,
-    "BET_surface_area": 2,
+    "BET_surface_area": 7,
     "ionic_conductivity": 1,
     "swelling_equilibrium": 1,
     "Tg_DMA": 4,
@@ -97,8 +100,8 @@
   ],
   "includes_local_only_derivatives": false,
   "with_some_columns": {
-    "full_ftir": 80,
-    "fine_ftir": 80,
+    "full_ftir": 85,
+    "fine_ftir": 85,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

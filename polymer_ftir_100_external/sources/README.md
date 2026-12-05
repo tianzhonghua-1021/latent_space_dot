@@ -52,3 +52,5 @@
 - **超支化聚酰亚胺**：[原工作簿](https://pmc-oa-opendata.s3.amazonaws.com/PMC13454631.1/41467_2026_74830_MOESM3_ESM.xlsx)、[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC13454631.1/41467_2026_74830_MOESM1_ESM.pdf)；与[论文](https://doi.org/10.1038/s41467-026-74830-2)图 S1、S14 核对，只取 PI-L 与不同化学构成的 PI-LB4。保留 CC BY-NC-ND 4.0 作者工作簿原样，公开特征不发布派生结果。
 
 - **Ma 等聚酰亚胺纤维**：[原始档案](https://doi.org/10.17632/djp2fs8x64.1) CC BY-NC 3.0；取三组亚胺化态。分别按 PPD=POP-0%、ODA=POP-100%、ODA/PPD=POP-20% 连接原始 TGA，计算 10% 失重温度，不把分解热流当 Tg。
+
+- **五种聚芳基硫醚**：[原始工作簿](https://doi.org/10.5281/zenodo.8116794) CC BY 4.0；[论文](https://doi.org/10.1021/jacs.1c09884) 和[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC8704200.1/ja1c09884_si_001.pdf)。入库 P1–P5 as synthesized；谱来自 FiguresS16toS22，面积见 Table S12，Td10 从 FigureS38 的氮气实测质量曲线计算。

@@ -1,6 +1,6 @@
 # Polymer FTIR 100 External｜仅外部聚合物
 
-**进度：86/100，Bath = 0。** 这是正在收集的数据，不是已经达到 100，也不构成外部预测性能验证。
+**外部库：91 种，Bath = 0。同时满足数值 FTIR/IR、实测 DSC Tg、明确结构：50/101 种。** 停表条件是严格条目超过 100；其他实测物性另列，不计入严格目标。此库尚未做外部预测验证。
 
 [跳到逐条光谱图、物性和结构](#逐条光谱图物性和结构)
 
@@ -40,12 +40,13 @@
 | [VTFP–MA 共聚物与碳酸酯交联网络](https://doi.org/10.6084/m9.figshare.30476813.v1) | 2 | 线性链和其共价交联后形成的网络；Fig. 3b 的数值红外与 Fig. 3f 的 DSC Tg 16.2/21.3 °C 逐项配对。 |
 | [线性与超支化聚酰亚胺](https://doi.org/10.1038/s41467-026-74830-2) | 2 | PI-L 与引入新四胺支化点的 PI-LB4；源工作簿实测数值谱与补图 S14 DSC Tg 224.6/205.9 °C 对齐。不计同单体的不同掺量；只保留原始工作簿，公开特征留空。 |
 | [Ma 等：聚酰亚胺纤维](https://doi.org/10.17632/djp2fs8x64.1) | 3 | PMDA–PPD、PMDA–ODA 和同时含两种二胺的一种共聚酰亚胺；用亚胺化态实测红外与同样品命名的 TGA 分解温度配对，不计碳化、石墨化或同单体改比例。CC BY-NC 3.0。 |
+| [Rivero-Crespo 等：多孔聚芳基硫醚](https://doi.org/10.5281/zenodo.8116794) | 5 | P1–P5 分别用不同共价网络节点，实测 FTIR 和同名材料的 BET 比表面积及氮气 TGA 配对；不计后处理或加金属样品。 |
 
 <!-- SPECTRA_INDEX_START -->
 
 ## 逐条光谱图、物性和结构
 
-共 **86 种非 Bath 聚合物**；80 张公开 PNG，另 6 条因许可只链接原始数据。点缩略图看大图。横轴高波数在左；曲线来自各自的原始数值点，不平滑、不补齐仪器未覆盖的波数，纵轴按归档可确认的强度单位标注，不能把跨来源的峰高直接当成同标尺比较。每张图遵循原数据许可，部分仅限非商业使用。
+共 **91 种非 Bath 聚合物**；85 张公开 PNG，另 6 条因许可只链接原始数据。点缩略图看大图。横轴高波数在左；曲线来自各自的原始数值点，不平滑、不补齐仪器未覆盖的波数，纵轴按归档可确认的强度单位标注，不能把跨来源的峰高直接当成同标尺比较。五条芳基硫醚谱保留作者文件里的零透过率点；生成吸光度特征时，这些点按缺失处理，不假定峰高。每张图遵循原数据许可，部分仅限非商业使用。
 
 物性列列出该材料已入库的全部实测标签；温度统一展示为 °C，DSC 和 DMA 分开写。结构列优先用已核实的重复单元 PSMILES，其次用已登记的单体 SMILES（如有），否则列聚合物名称或已核实的单体/组分名称，不猜结构。方法、样品编号和更精确的原文件位置在 [光谱索引](data/spectra.csv)、[物性原表](data/properties.csv) 和 [Tg / 结构证据表](data/tg_structure_cohort.csv)。
 
@@ -139,12 +140,17 @@
 | PMDA-PPD polyimide fiber (as-imidized)<br><code>ma_2019:PMDA-PPD</code> | <a href="spectra_png/ma_2019--PMDA-PPD.png"><img src="spectra_png/ma_2019--PMDA-PPD.png" width="205" alt="ma_2019:PMDA-PPD FTIR"></a><br>[数值来源](https://doi.org/10.17632/djp2fs8x64.1) | Td₁₀ 511.96 °C | 聚合物名称／结构依据：pyromellitic dianhydride (PMDA); 1,4-phenylenediamine (PPD) |
 | PMDA-ODA polyimide fiber (as-imidized)<br><code>ma_2019:PMDA-ODA</code> | <a href="spectra_png/ma_2019--PMDA-ODA.png"><img src="spectra_png/ma_2019--PMDA-ODA.png" width="205" alt="ma_2019:PMDA-ODA FTIR"></a><br>[数值来源](https://doi.org/10.17632/djp2fs8x64.1) | Td₁₀ 497.74 °C | 聚合物名称／结构依据：pyromellitic dianhydride (PMDA); 4,4′-oxydianiline (ODA) |
 | PMDA-ODA-PPD polyimide fiber (as-imidized)<br><code>ma_2019:PMDA-ODA-PPD</code> | <a href="spectra_png/ma_2019--PMDA-ODA-PPD.png"><img src="spectra_png/ma_2019--PMDA-ODA-PPD.png" width="205" alt="ma_2019:PMDA-ODA-PPD FTIR"></a><br>[数值来源](https://doi.org/10.17632/djp2fs8x64.1) | Td₁₀ 530.01 °C | 聚合物名称／结构依据：pyromellitic dianhydride (PMDA); 1,4-phenylenediamine (PPD); 4,4′-oxydianiline (ODA) |
+| Porous poly(aryl thioether) P1 (benzene node)<br><code>rivero_crespo_2021:P1</code> | <a href="spectra_png/rivero_crespo_2021--P1.png"><img src="spectra_png/rivero_crespo_2021--P1.png" width="205" alt="rivero_crespo_2021:P1 FTIR"></a><br>[数值来源](https://doi.org/10.5281/zenodo.8116794) | BET 比表面积 192 m²/g<br>Td₁₀ 500.5 °C | 聚合物名称／结构依据：1,3,5-tris(4-phenylthiophenyl)benzene |
+| Porous poly(aryl thioether) P2 (tetraphenylethene node)<br><code>rivero_crespo_2021:P2</code> | <a href="spectra_png/rivero_crespo_2021--P2.png"><img src="spectra_png/rivero_crespo_2021--P2.png" width="205" alt="rivero_crespo_2021:P2 FTIR"></a><br>[数值来源](https://doi.org/10.5281/zenodo.8116794) | BET 比表面积 18 m²/g<br>Td₁₀ 452.66 °C | 聚合物名称／结构依据：1,1,2,2-tetrakis(4-(phenylthio)phenyl)ethene |
+| Porous poly(aryl thioether) P3 (pyrene node)<br><code>rivero_crespo_2021:P3</code> | <a href="spectra_png/rivero_crespo_2021--P3.png"><img src="spectra_png/rivero_crespo_2021--P3.png" width="205" alt="rivero_crespo_2021:P3 FTIR"></a><br>[数值来源](https://doi.org/10.5281/zenodo.8116794) | BET 比表面积 410 m²/g<br>Td₁₀ 493.83 °C | 聚合物名称／结构依据：1,3,6,8-tetrakis(4-phenylthiophenyl)pyrene |
+| Porous poly(aryl thioether) P4 (tetraphenylmethane node)<br><code>rivero_crespo_2021:P4</code> | <a href="spectra_png/rivero_crespo_2021--P4.png"><img src="spectra_png/rivero_crespo_2021--P4.png" width="205" alt="rivero_crespo_2021:P4 FTIR"></a><br>[数值来源](https://doi.org/10.5281/zenodo.8116794) | BET 比表面积 526 m²/g<br>Td₁₀ 467.72 °C | 聚合物名称／结构依据：tetrakis((4-phenylthio)phenyl)methane |
+| Porous poly(aryl thioether) P5 (tetraphenylsilane node)<br><code>rivero_crespo_2021:P5</code> | <a href="spectra_png/rivero_crespo_2021--P5.png"><img src="spectra_png/rivero_crespo_2021--P5.png" width="205" alt="rivero_crespo_2021:P5 FTIR"></a><br>[数值来源](https://doi.org/10.5281/zenodo.8116794) | BET 比表面积 421 m²/g<br>Td₁₀ 422.45 °C | 聚合物名称／结构依据：tetrakis(4-(phenylthio)phenyl)silane |
 
 <!-- SPECTRA_INDEX_END -->
 
 ## 有多少材料能做实测红外＋Tg＋结构分析？
 
-按聚合物去重，不把同一材料的多种 Tg 测法当新条目。Tg 分清作者标注和依据公开数字热流曲线重算的值；后者保留重算脚本和基线范围。用 DSC 做主口径：86 种都有数值红外谱，58 种有 DSC Tg。其中 **50 种有已编码的重复单元 PSMILES 或可明确查到的单体名称**：16 种已有两端星号的重复单元 PSMILES，34 种可明确查到单体名称但尚未编码一个重复单元。另有 6 种主要反应组分有名，但包含商业混合二胺、聚合物型原料或接枝组分，不能给出一套确定的小分子单体结构；按“已知反应组分名称”的宽口径，合计 **56 种**。另外两种含复杂木质素，不计入结构明确子集。
+按聚合物去重，不把同一材料的多种 Tg 测法当新条目。Tg 分清作者标注和依据公开数字热流曲线重算的值；后者保留重算脚本和基线范围。用 DSC 做主口径：91 种都有数值红外谱，58 种有 DSC Tg。其中 **50 种有已编码的重复单元 PSMILES 或可明确查到的单体名称**：16 种已有两端星号的重复单元 PSMILES，34 种可明确查到单体名称但尚未编码一个重复单元。另有 6 种主要反应组分有名，但包含商业混合二胺、聚合物型原料或接枝组分，不能给出一套确定的小分子单体结构；按“已知反应组分名称”的宽口径，合计 **56 种**。另外两种含复杂木质素，不计入结构明确子集。
 
 如果允许用 DMA 机械测量的 Tg，也分别记录：增加 1 种只测到 DMA Tg、单体明确的聚酰亚胺，所以严格口径 **51 种**、宽口径 **57 种**。详细样品、谱文件、Tg 数值、原始测量定位和单体/结构证据见 [可筛选的逐条清单](data/tg_structure_cohort.csv)。已知名字不等于已经有 Chain 特征，不能直接当成现成五模态数据。
 
@@ -154,7 +160,7 @@
 - 线性聚合物去立体、规范化重复单元去重；交联网络按有文献结构依据的单体／交联组分组合去重。改变用量、牌号或处理条件，不自动成为新的聚合物。配对等级说明能对到哪里，不暗示逐片试样配对。
 - [材料表](data/materials.csv) · [谱目录与哈希](data/spectra.csv) · [物性及原表定位](data/properties.csv) · [数据验收](data/audit.json) · [出处和许可](sources/README.md)。
 - 58 种有实测 DSC Tg，另有 4 种有用机械振动测得的 Tg（其中 3 种同时测了 DSC Tg），两种测试方法分列；分解温度也单独保存。**不同性质不混成一个预测目标。** 24 种有明确的重复单元；其中目前只有 PEF、PBF 已用原流程生成 RDKit、预训练 Polymer 和 N1/N3/N5 Chain。新入库的线性聚酯可以再生成这三类描述，不把尚未计算和无法定义混为一谈。也不为天然异质木质素或交联网络编造一条代表链。
-- 不把不同论文的测量设置默认当成一致。建模时按研究和化学体系分组，先做训练侧归一化、选轴、补缺，再看留出研究的结果；也不在 86 条上报告泛化 R²。Pebax 1657 和 Cowger 等七种的谱及派生数据遵循各自原档案的 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；不得把整个包默认当成可商用。
+- 不把不同论文的测量设置默认当成一致。建模时按研究和化学体系分组，先做训练侧归一化、选轴、补缺，再看留出研究的结果；也不在 91 条上报告泛化 R²。Pebax 1657 和 Cowger 等七种的谱及派生数据遵循各自原档案的 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)；不得把整个包默认当成可商用。
 
 ## 生成分析数组
 
@@ -165,7 +171,7 @@ python polymer_ftir_100_external/build_dataset.py
 
 `data/features.npz` 是一个简单的 NumPy 数据包（`polymer_id` 对齐各表）：全谱是在原始测量范围内插值的 641 维公共波数网格，细谱是 10 段 × 9 个局部描述量。原文件已提供波数轴，因此读取已有波数/强度，不重复做傅里叶变换。Pellis、Kulyabin、Saini、Lozano Perez、Bhuyan、Zeng 和 Staiano 的原谱为透过率百分比，特征生成时用 −log₁₀(%T/100) 转成吸光度，保留源波数和强度数值。Bai 的源强度是 0–1 左右的透过率分数，用 −log₁₀(T)；没有乘入错误的百分比系数。Cheng 的工作簿列头与曲线方向不一致，保留源强度，不擅自做透过率换算。`rdkit`、`polymer` 和 `chain` 无法定义的行保留 NaN。原始 SPA 读取使用 [SpectroChemPy OMNIC Reader](https://github.com/spectrochempy/spectrochempy-omnic)。
 
-Du 等两个研究中的四条原始光谱和两条 PI 原始谱所在作者工作簿，按 CC BY-NC-ND 4.0 原样保留。公开的特征包这六条的全谱和细谱特征留空；全部 86 条的数值谱和物性仍能打开核对。如要在本地进行非商业分析，可单独生成包含这六条的派生特征，**不要重新分发该输出**：
+Du 等两个研究中的四条原始光谱和两条 PI 原始谱所在作者工作簿，按 CC BY-NC-ND 4.0 原样保留。公开的特征包这六条的全谱和细谱特征留空；全部 91 条的数值谱和物性仍能打开核对。如要在本地进行非商业分析，可单独生成包含这六条的派生特征，**不要重新分发该输出**：
 
     python polymer_ftir_100_external/build_dataset.py --include-local-only --out polymer_ftir_features_local
 

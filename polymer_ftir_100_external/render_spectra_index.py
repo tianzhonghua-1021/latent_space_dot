@@ -56,6 +56,8 @@ def y_label(unit):
     low = unit.casefold()
     if "absorbance" in low:
         return "Absorbance (a.u.)"
+    if "transmittance (fraction)" in low:
+        return "Transmittance (fraction)"
     if "%t" in low or "percent transmittance" in low:
         return "Transmittance (%)"
     if "transmittance" in low:
@@ -112,7 +114,7 @@ def index(emit_readme=False, private_root=None):
     out = private_root if private_root is not None else public
     out.mkdir(exist_ok=True, parents=True)
     rows = [START, "", "## 逐条光谱图、物性和结构",
-            "", f"共 **{len(ids)} 种非 Bath 聚合物**；{len(ids)-len(restricted)} 张公开 PNG，另 {len(restricted)} 条因许可只链接原始数据。点缩略图看大图。横轴高波数在左；曲线来自各自的原始数值点，不平滑、不补齐仪器未覆盖的波数，纵轴按归档可确认的强度单位标注，不能把跨来源的峰高直接当成同标尺比较。每张图遵循原数据许可，部分仅限非商业使用。",
+            "", f"共 **{len(ids)} 种非 Bath 聚合物**；{len(ids)-len(restricted)} 张公开 PNG，另 {len(restricted)} 条因许可只链接原始数据。点缩略图看大图。横轴高波数在左；曲线来自各自的原始数值点，不平滑、不补齐仪器未覆盖的波数，纵轴按归档可确认的强度单位标注，不能把跨来源的峰高直接当成同标尺比较。五条芳基硫醚谱保留作者文件里的零透过率点；生成吸光度特征时，这些点按缺失处理，不假定峰高。每张图遵循原数据许可，部分仅限非商业使用。",
             "",
             "物性列列出该材料已入库的全部实测标签；温度统一展示为 °C，DSC 和 DMA 分开写。结构列优先用已核实的重复单元 PSMILES，其次用已登记的单体 SMILES（如有），否则列聚合物名称或已核实的单体/组分名称，不猜结构。方法、样品编号和更精确的原文件位置在 [光谱索引](data/spectra.csv)、[物性原表](data/properties.csv) 和 [Tg / 结构证据表](data/tg_structure_cohort.csv)。",
             "",
@@ -152,6 +154,10 @@ def index(emit_readme=False, private_root=None):
     if emit_readme:
         readme = HERE / "README.md"
         body = readme.read_text(encoding="utf-8")
+        progress = (f"**外部库：{audit['verified']} 种，Bath = {audit['bath_rows']}。"
+                    f"同时满足数值 FTIR/IR、实测 DSC Tg、明确结构：{audit['goal_count']}/{audit['goal']} 种。** "
+                    "停表条件是严格条目超过 100；其他实测物性另列，不计入严格目标。此库尚未做外部预测验证。")
+        body = re.sub(r"^\*\*(?:进度|外部库)：.*$", lambda _: progress, body, count=1, flags=re.M)
         section = "\n".join(rows)
         if START in body:
             assert body.count(START)==body.count(STOP)==1

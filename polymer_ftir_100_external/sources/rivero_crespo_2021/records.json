@@ -1,0 +1,212 @@
+[
+  {
+    "key": "P1",
+    "name": "Porous poly(aryl thioether) P1 (benzene node)",
+    "chemical_identity": "rivero2021:porous-aryl-thioether:benzene node",
+    "file": "spectra.zip",
+    "archive_member": "P1.csv",
+    "ftir_format": "zip_fraction_t_raw",
+    "spectrum_sha256": "b341b7aa251833317cbbe1037bef096c47ca228b0686d65bbb0d662c741f43de",
+    "ftir_locator": "FiguresS16toS22.xlsx / Sheet1 / O:P, P1 as synthesized; SI Figure S17",
+    "recipe": "Network prepared from 1,3,5-tris(4-phenylthiophenyl)benzene (label 1-Ph). As-synthesized product only; no deliberately Pd-loaded or treated variant.",
+    "license": "CC BY 4.0; Rivero-Crespo, Toupalas and Morandi, Zenodo data",
+    "structure_level": "Named monomer; crosslinked network with no unique periodic PSMILES",
+    "pairing": "Same named polymer P1 in source spectra, untreated BET and N2 TGA, no identical specimen claim.",
+    "extra_properties": [
+      {
+        "property": "BET_surface_area",
+        "value": 192,
+        "unit": "m2/g",
+        "method": "Nitrogen physisorption, BET surface area",
+        "locator": "Article SI Table S12, P1, standard conditions; source workbook FigureS29toS37.xlsx, named untreated P1 sorption isotherm"
+      },
+      {
+        "property": "Td10",
+        "value": 500.5,
+        "unit": "°C",
+        "method": "TGA in nitrogen; interpolation to 90 wt% on measured mass trajectory; not Tg",
+        "locator": "FigureS38.xlsx / Sheet1 / A & C rows 2826–2827; SI Figure S38a",
+        "tga_bracket_index_C_pct": [
+          [
+            2826.0,
+            500.5,
+            90.0002
+          ],
+          [
+            2827.0,
+            500.667,
+            89.9824
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "P2",
+    "name": "Porous poly(aryl thioether) P2 (tetraphenylethene node)",
+    "chemical_identity": "rivero2021:porous-aryl-thioether:tetraphenylethene node",
+    "file": "spectra.zip",
+    "archive_member": "P2.csv",
+    "ftir_format": "zip_fraction_t_raw",
+    "spectrum_sha256": "484524ab2fe9c5b0b517de1dbfe02e9a73a0f6cecdc961ddd028b938886e870f",
+    "ftir_locator": "FiguresS16toS22.xlsx / Sheet1 / U:V, P2 as synthesized; SI Figure S18",
+    "recipe": "Network prepared from 1,1,2,2-tetrakis(4-(phenylthio)phenyl)ethene (label 2-Ph). As-synthesized product only; no deliberately Pd-loaded or treated variant.",
+    "license": "CC BY 4.0; Rivero-Crespo, Toupalas and Morandi, Zenodo data",
+    "structure_level": "Named monomer; crosslinked network with no unique periodic PSMILES",
+    "pairing": "Same named polymer P2 in source spectra, untreated BET and N2 TGA, no identical specimen claim.",
+    "extra_properties": [
+      {
+        "property": "BET_surface_area",
+        "value": 18,
+        "unit": "m2/g",
+        "method": "Nitrogen physisorption, BET surface area",
+        "locator": "Article SI Table S12, P2, standard conditions; source workbook FigureS29toS37.xlsx, named untreated P2 sorption isotherm"
+      },
+      {
+        "property": "Td10",
+        "value": 452.66,
+        "unit": "°C",
+        "method": "TGA in nitrogen; interpolation to 90 wt% on measured mass trajectory; not Tg",
+        "locator": "FigureS38.xlsx / Sheet1 / A & D rows 2538–2539; SI Figure S38a",
+        "tga_bracket_index_C_pct": [
+          [
+            2538.0,
+            452.5,
+            90.0256
+          ],
+          [
+            2539.0,
+            452.667,
+            89.9995
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "P3",
+    "name": "Porous poly(aryl thioether) P3 (pyrene node)",
+    "chemical_identity": "rivero2021:porous-aryl-thioether:pyrene node",
+    "file": "spectra.zip",
+    "archive_member": "P3.csv",
+    "ftir_format": "zip_fraction_t_raw",
+    "spectrum_sha256": "605aab14f175e15c82fdc1914acd3643a8497821c403af18e9555a272bc1df6c",
+    "ftir_locator": "FiguresS16toS22.xlsx / Sheet1 / Z:AA, P3 as synthesized; SI Figure S19",
+    "recipe": "Network prepared from 1,3,6,8-tetrakis(4-phenylthiophenyl)pyrene (label 3-Ph). As-synthesized product only; no deliberately Pd-loaded or treated variant.",
+    "license": "CC BY 4.0; Rivero-Crespo, Toupalas and Morandi, Zenodo data",
+    "structure_level": "Named monomer; crosslinked network with no unique periodic PSMILES",
+    "pairing": "Same named polymer P3 in source spectra, untreated BET and N2 TGA, no identical specimen claim.",
+    "extra_properties": [
+      {
+        "property": "BET_surface_area",
+        "value": 410,
+        "unit": "m2/g",
+        "method": "Nitrogen physisorption, BET surface area",
+        "locator": "Article SI Table S12, P3, standard conditions; source workbook FigureS29toS37.xlsx, named untreated P3 sorption isotherm"
+      },
+      {
+        "property": "Td10",
+        "value": 493.83,
+        "unit": "°C",
+        "method": "TGA in nitrogen; interpolation to 90 wt% on measured mass trajectory; not Tg",
+        "locator": "FigureS38.xlsx / Sheet1 / A & E rows 2786–2787; SI Figure S38a",
+        "tga_bracket_index_C_pct": [
+          [
+            2786.0,
+            493.833,
+            90.0001
+          ],
+          [
+            2787.0,
+            494.0,
+            89.9845
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "P4",
+    "name": "Porous poly(aryl thioether) P4 (tetraphenylmethane node)",
+    "chemical_identity": "rivero2021:porous-aryl-thioether:tetraphenylmethane node",
+    "file": "spectra.zip",
+    "archive_member": "P4.csv",
+    "ftir_format": "zip_fraction_t_raw",
+    "spectrum_sha256": "05b70defb2ba259212cbde63f2c4c2728ed81df40773a142da8bb3dde1446dd0",
+    "ftir_locator": "FiguresS16toS22.xlsx / Sheet1 / AD:AE, P4 as synthesized; SI Figure S20",
+    "recipe": "Network prepared from tetrakis((4-phenylthio)phenyl)methane (label 4-Ph). As-synthesized product only; no deliberately Pd-loaded or treated variant.",
+    "license": "CC BY 4.0; Rivero-Crespo, Toupalas and Morandi, Zenodo data",
+    "structure_level": "Named monomer; crosslinked network with no unique periodic PSMILES",
+    "pairing": "Same named polymer P4 in source spectra, untreated BET and N2 TGA, no identical specimen claim.",
+    "extra_properties": [
+      {
+        "property": "BET_surface_area",
+        "value": 526,
+        "unit": "m2/g",
+        "method": "Nitrogen physisorption, BET surface area",
+        "locator": "Article SI Table S12, P4, standard conditions; source workbook FigureS29toS37.xlsx, named untreated P4 sorption isotherm"
+      },
+      {
+        "property": "Td10",
+        "value": 467.72,
+        "unit": "°C",
+        "method": "TGA in nitrogen; interpolation to 90 wt% on measured mass trajectory; not Tg",
+        "locator": "FigureS38.xlsx / Sheet1 / A & F rows 2629–2630; SI Figure S38a",
+        "tga_bracket_index_C_pct": [
+          [
+            2629.0,
+            467.667,
+            90.0133
+          ],
+          [
+            2630.0,
+            467.833,
+            89.9695
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "P5",
+    "name": "Porous poly(aryl thioether) P5 (tetraphenylsilane node)",
+    "chemical_identity": "rivero2021:porous-aryl-thioether:tetraphenylsilane node",
+    "file": "spectra.zip",
+    "archive_member": "P5.csv",
+    "ftir_format": "zip_fraction_t_raw",
+    "spectrum_sha256": "8798edb1344396e4082a7c0bc085beb2362c8833c5824fdf3c69e8f1adafdc39",
+    "ftir_locator": "FiguresS16toS22.xlsx / Sheet1 / AH:AI, P5 as synthesized; SI Figure S21",
+    "recipe": "Network prepared from tetrakis(4-(phenylthio)phenyl)silane (label 5-Ph). As-synthesized product only; no deliberately Pd-loaded or treated variant.",
+    "license": "CC BY 4.0; Rivero-Crespo, Toupalas and Morandi, Zenodo data",
+    "structure_level": "Named monomer; crosslinked network with no unique periodic PSMILES",
+    "pairing": "Same named polymer P5 in source spectra, untreated BET and N2 TGA, no identical specimen claim.",
+    "extra_properties": [
+      {
+        "property": "BET_surface_area",
+        "value": 421,
+        "unit": "m2/g",
+        "method": "Nitrogen physisorption, BET surface area",
+        "locator": "Article SI Table S12, P5, standard conditions; source workbook FigureS29toS37.xlsx, named untreated P5 sorption isotherm"
+      },
+      {
+        "property": "Td10",
+        "value": 422.45,
+        "unit": "°C",
+        "method": "TGA in nitrogen; interpolation to 90 wt% on measured mass trajectory; not Tg",
+        "locator": "FigureS38.xlsx / Sheet1 / A & G rows 2357–2358; SI Figure S38a",
+        "tga_bracket_index_C_pct": [
+          [
+            2357.0,
+            422.333,
+            90.0184
+          ],
+          [
+            2358.0,
+            422.5,
+            89.9928
+          ]
+        ]
+      }
+    ]
+  }
+]
