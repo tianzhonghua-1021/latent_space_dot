@@ -1,10 +1,10 @@
 {
-  "verified": 93,
+  "verified": 97,
   "goal": 101,
-  "goal_count": 51,
+  "goal_count": 55,
   "goal_metric": "ftir_tg_structure_cohort.dsc.has_psmiles_or_defined_monomers",
-  "verified_sources": 36,
-  "remaining": 50,
+  "verified_sources": 37,
+  "remaining": 46,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 3,
@@ -42,11 +42,12 @@
     "hyperpi_2026": 2,
     "ma_2019": 3,
     "rivero_crespo_2021": 5,
-    "crosslink_pei_2026": 2
+    "crosslink_pei_2026": 2,
+    "yang_rotaxane_2022": 4
   },
   "repeat_unit_smiles": 24,
   "by_property": {
-    "Tg": 60,
+    "Tg": 64,
     "Tm": 10,
     "swelling_4h": 1,
     "Td10": 18,
@@ -72,22 +73,22 @@
   },
   "ftir_tg_structure_cohort": {
     "dsc": {
-      "all_tg": 60,
+      "all_tg": 64,
       "repeat_unit_psmiles": 16,
-      "named_monomers_or_precursors": 42,
+      "named_monomers_or_precursors": 46,
       "not_resolved": 2,
-      "has_structure": 58,
+      "has_structure": 62,
       "named_polymeric_precursor_only": 7,
-      "has_psmiles_or_defined_monomers": 51
+      "has_psmiles_or_defined_monomers": 55
     },
     "dsc_or_dma": {
-      "all_tg": 61,
+      "all_tg": 65,
       "repeat_unit_psmiles": 16,
-      "named_monomers_or_precursors": 43,
+      "named_monomers_or_precursors": 47,
       "not_resolved": 2,
-      "has_structure": 59,
+      "has_structure": 63,
       "named_polymeric_precursor_only": 7,
-      "has_psmiles_or_defined_monomers": 52
+      "has_psmiles_or_defined_monomers": 56
     }
   },
   "raw_spectra_available_for_all_rows": true,
@@ -101,8 +102,8 @@
   ],
   "includes_local_only_derivatives": false,
   "with_some_columns": {
-    "full_ftir": 87,
-    "fine_ftir": 87,
+    "full_ftir": 91,
+    "fine_ftir": 91,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

@@ -45,6 +45,7 @@ C=[
  ('ma_2019','https://doi.org/10.17632/djp2fs8x64.1','https://doi.org/10.1016/j.polymer.2018.12.047','No glass transition used; see experimental TGA label'),
  ('rivero_crespo_2021','https://doi.org/10.5281/zenodo.8116794','https://doi.org/10.1021/jacs.1c09884','No DSC Tg label; nitrogen adsorption and thermogravimetric measurements'),
  ('crosslink_pei_2026','https://doi.org/10.6084/m9.figshare.33439756.v1','https://doi.org/10.1038/s41467-026-78724-1','DSC TA Q200, nitrogen, 10 K/min, baseline step midpoint; Fig. 2g / SI Fig. S17'),
+ ('yang_rotaxane_2022','https://pmc-oa-opendata.s3.amazonaws.com/PMC9636211.1/41467_2022_34286_MOESM3_ESM.zip','https://doi.org/10.1038/s41467-022-34286-6','DSC, second heating, 10 K/min under nitrogen; measured Tg labels in Fig. 3a / Supplementary Fig. 22'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}

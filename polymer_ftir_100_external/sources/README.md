@@ -56,3 +56,5 @@
 - **五种聚芳基硫醚**：[原始工作簿](https://doi.org/10.5281/zenodo.8116794) CC BY 4.0；[论文](https://doi.org/10.1021/jacs.1c09884) 和[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC8704200.1/ja1c09884_si_001.pdf)。入库 P1–P5 as synthesized；谱来自 FiguresS16toS22，面积见 Table S12，Td10 从 FigureS38 的氮气实测质量曲线计算。
 
 - **PEI 与共价交联 PEI**：[Figshare 原数据](https://doi.org/10.6084/m9.figshare.33439756.v1)，[登记的 CC BY 4.0](https://api.datacite.org/dois/10.6084/m9.figshare.33439756.v1)；[论文](https://doi.org/10.1038/s41467-026-78724-1)。S11 数值红外、S17 DSC 原始曲线及 Figure 2g 精确 Tg 对应。原始 Ultem 1000 的 [生产商专利表 1](https://patents.google.com/patent/EP4444786B1/en) 明确 BPADA–mPD；交联网络不作为严格三项。
+
+- **轮烷硫醇–烯聚合物**：[Yang 等论文](https://doi.org/10.1038/s41467-022-34286-6)、[数值工作簿原包](https://pmc-oa-opendata.s3.amazonaws.com/PMC9636211.1/41467_2022_34286_MOESM3_ESM.zip)、[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC9636211.1/41467_2022_34286_MOESM1_ESM.pdf)，均据材料编号配对。原工作簿 Fig.S16/S17 对应正式补充材料图 S18/S19。MIN-1、MIN-4、MIN-7 和 Control 的合成组分不同，保留四条严格配对。

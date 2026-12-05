@@ -63,3 +63,10 @@
 
 - [Morozov 图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC6806451.1/gr3.jpg) 两条 Tg 已按原数字标签核实；酸型补测值、未磺化前体新增，不计反离子变化。
 - [Trapping crystallinity 工作簿](https://doi.org/10.48436/9d7a0-wqh32) 已核五种精确 ATR–DMA 配方对应；三种可从第二次 DSC 热流可靠重算 Tg，其中两种交联组分完全明确，可进入严格数。
+
+### 新核对：轮烷、聚酰亚胺和聚氨酯
+
+- [Yang 等轮烷聚合物](https://doi.org/10.1038/s41467-022-34286-6)：MIN-1、MIN-4、MIN-7、Control 已核同编号数值 FTIR 和实测 DSC。MIN-1 不含 DODT，MIN-7 不含 PETMP；Control 换用明确绘制结构的轮烷单体 2。MIN-2/3/5/6 仅改变 MIN-4 两种含巯基试剂的比例，未计。
+- [Wan 等 PEI/TPEI](https://doi.org/10.6084/m9.figshare.29327069.v1)：正文标注两条不同的 DSC Tg，归档的 Fig. 3a 却把两个样品的红外波数和强度逐点重复（7469 行全部相同）。不能判定数值谱真正属于哪一个；两条都暂不计。
+- [Murphy 等嵌段聚合物](https://doi.org/10.5061/dryad.dr7sqvb9t)：90 个聚合物并非都测了 FTIR。作者 README 明确列出聚四氟苯基丙烯酸酯均聚物的数值 FTIR 和二次 DSC（58 °C），但原始 ZIP 的公开下载返回 403；需找到可读取的原始谱后才计。
+- [BOTTLE 商用聚合物](https://doi.org/10.1039/D4GC00659C)：另查了[更正](https://doi.org/10.1039/D4GC90052A)，仅修订作者贡献，没有补数据链接；仍未找到可核对的原始谱档案。
