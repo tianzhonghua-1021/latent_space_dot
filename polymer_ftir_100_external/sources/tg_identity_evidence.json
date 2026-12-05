@@ -300,5 +300,10 @@
     "names": "Study-defined [2]rotaxane 2; 3,6-dioxa-1,8-octanedithiol (DODT); pentaerythritol tetrakis(3-mercaptopropionate) (PETMP)",
     "locator": "https://doi.org/10.1038/s41467-022-34286-6 Fig. 1 and https://pmc-oa-opendata.s3.amazonaws.com/PMC9636211.1/41467_2022_34286_MOESM1_ESM.pdf, pp. S5–S8 (procedure and structures); control uses the separately drawn [2]rotaxane 2.",
     "note": "Control uses a different discrete [2]rotaxane monomer, not a shift in the crosslinker loading."
+  },
+  "chen_polypeptide_2025:PBLG30-PTPLG30": {
+    "names": "N-carboxyanhydride of γ-benzyl L-glutamate (BLG-NCA); N-carboxyanhydride of γ-(3-chloropropyl) L-glutamate (ClPLG-NCA); defined triazolyl-ammonium postfunctionalization and TFSI counterion (Fig. 1)",
+    "locator": "https://doi.org/10.1038/s41467-025-57784-9 Figure 1 and Supplementary Information §§2.1–2.2",
+    "note": "Both chain-forming NCAs and the final side chain are structurally defined; PBLG30-b-PTPLG10/75 differ in block length, not in monomer identities. No salt-added blends or repeated rows."
   }
 }

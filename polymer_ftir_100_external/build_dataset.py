@@ -46,6 +46,8 @@ C=[
  ('rivero_crespo_2021','https://doi.org/10.5281/zenodo.8116794','https://doi.org/10.1021/jacs.1c09884','No DSC Tg label; nitrogen adsorption and thermogravimetric measurements'),
  ('crosslink_pei_2026','https://doi.org/10.6084/m9.figshare.33439756.v1','https://doi.org/10.1038/s41467-026-78724-1','DSC TA Q200, nitrogen, 10 K/min, baseline step midpoint; Fig. 2g / SI Fig. S17'),
  ('yang_rotaxane_2022','https://pmc-oa-opendata.s3.amazonaws.com/PMC9636211.1/41467_2022_34286_MOESM3_ESM.zip','https://doi.org/10.1038/s41467-022-34286-6','DSC, second heating, 10 K/min under nitrogen; measured Tg labels in Fig. 3a / Supplementary Fig. 22'),
+ ('zhu_ppz_2023', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC10394022.1/41467_2023_40394_MOESM6_ESM.xlsx', 'https://doi.org/10.1038/s41467-023-40394-8', 'Experimental DSC TA Q200, 5 K/min; Figure 3c author label, neat PPZ'),
+ ('chen_polypeptide_2025', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC11897142.1/41467_2025_57784_MOESM3_ESM.xlsx', 'https://doi.org/10.1038/s41467-025-57784-9', 'Q2500 DSC, second heating half-height, 10 K/min under N2 (Fig. 2d)'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
@@ -138,6 +140,31 @@ def spectrum(path, record):
             raise ValueError('Unexpected named spectrum')
         a[:,1]-=record['plot_offset']
         unit='measured absorbance (a.u.); constant author plot offset removed in local derivatives'
+    elif record.get('ftir_format')=='author_xlsx_unitless_abs_nd':
+        from openpyxl import load_workbook
+        from openpyxl.utils.cell import column_index_from_string
+        from io import BytesIO
+        from urllib.request import urlopen
+        url=record['remote_original_url']
+        if not url.startswith('https://pmc-oa-opendata.s3.amazonaws.com/'):
+            raise ValueError('Unexpected archive host')
+        if path.is_file():
+            blob=path.read_bytes()
+        else:
+            with urlopen(url,timeout=60) as response:
+                blob=response.read(8*1024*1024)
+        if hashlib.sha256(blob).hexdigest()!=record['source_sha256']:
+            raise ValueError('Original source workbook changed')
+        book=load_workbook(BytesIO(blob),read_only=True,data_only=True)
+        lo,hi=map(column_index_from_string,record['ftir_columns'].split(':'))
+        rows=list(book[record['ftir_sheet']].iter_rows(min_col=lo,max_col=hi,values_only=True))
+        book.close()
+        if rows[0]!=(record['workbook_label'],None):
+            raise ValueError('Wrong spectrum sample')
+        a=np.asarray([r for r in rows[1:] if any(v is not None for v in r)],dtype='<f8')
+        if hashlib.sha256(a.tobytes()).hexdigest()!=record['spectrum_sha256']:
+            raise ValueError('Unexpected named spectrum')
+        unit='absorbance (arbitrary units), as archived'
     elif path.suffix=='.xlsx':
         from openpyxl import load_workbook
         with path.open('rb') as f:
@@ -195,8 +222,15 @@ def build(out, include_local_only=False):
             materials.append(dict(polymer_id=uid,name=r['name'],study=group,source_item=k,repeat_smiles=smiles or '',
                       chemical_key=manual_key(smiles,r.get('chemical_identity')),structure_level='two-endpoint repeat unit' if smiles else r.get('structure_level','documented network constituents, no unique chain'),
                       pairing=r.get('pairing','same study and named material/sample; exact physical specimen not confirmed'),recipe=r.get('recipe',''),reuse_restriction=r.get('license','')))
-            file=path/r['file'];a,unit=spectrum(file,r)
-            spectra.append(dict(polymer_id=uid,file=str(file.relative_to(HERE))+(('#'+r['archive_member']) if 'archive_member' in r else ''),n_points=len(a),wn_min=a[0,0],wn_max=a[-1,0],
+            file=path/r['file']
+            remote=r.get('remote_original_url')
+            metadata_only=bool(remote and r.get('local_derivatives_only') and not include_local_only)
+            if metadata_only:
+                n_pts,wn_min,wn_max,unit=(r[x] for x in ('n_points','wn_min','wn_max','raw_unit'))
+            else:
+                a,unit=spectrum(file,r)
+                n_pts,wn_min,wn_max=len(a),a[0,0],a[-1,0]
+            spectra.append(dict(polymer_id=uid,file=remote or (str(file.relative_to(HERE))+(('#'+r['archive_member']) if 'archive_member' in r else '')),n_points=n_pts,wn_min=wn_min,wn_max=wn_max,
                       intensity_unit=unit,archive=url,locator=r.get('ftir_locator',file.name),sha256=r.get('spectrum_sha256') or hashlib.sha256(file.read_bytes()).hexdigest()))
             def add(name,value,unit,loc,m):
                 if value is not None:properties.append(dict(polymer_id=uid,property=name,value=value,unit=unit,
@@ -217,7 +251,7 @@ def build(out, include_local_only=False):
                     assert lo[2]>threshold>=hi[2] and hi[1]>lo[1] and hi[0]==lo[0]+1
                     assert q['value']==round(lo[1]+(threshold-lo[2])*(hi[1]-lo[1])/(hi[2]-lo[2]),2)
                 add(q['property'],q['value'],q['unit'],q['locator'],q['method'])
-            assert np.sum((GRID>=a[0,0])&(GRID<=a[-1,0]))>300
+            assert np.sum((GRID>=wn_min)&(GRID<=wn_max))>300
             if r.get('local_derivatives_only'):
                 local_only.append(uid)
             if r.get('local_derivatives_only') and not include_local_only:

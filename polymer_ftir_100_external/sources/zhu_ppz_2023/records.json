@@ -1,0 +1,16 @@
+[
+  {
+    "key": "PPZ",
+    "name": "Neat poly[bis(methoxytriethoxy)phosphazene] (PPZ)",
+    "smiles": "*N=P(OCCOCCOCCOC)(OCCOCCOCCOC)*",
+    "file": "spectra.zip",
+    "archive_member": "PPZ.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "0beb807fc0d24a5f9265cc0dc6f60673e991ebbed85f1948ad062787b8fe7f9b",
+    "ftir_locator": "Figure 3a C:D (PPZ), full 7468-point measured mid-IR; source value scale matches percentage transmittance. Published panel zooms to lower wavenumbers.",
+    "tg_C": -78.19,
+    "tg_locator": "Figure 3c I:J (PPZ) and published Figure 3c, author-labeled −78.19 °C. Excludes PPZ-8/16/24/40.",
+    "recipe": "Phosphonitrilic chloride trimer (hexachlorocyclotriphosphazene); triethylene glycol monomethyl ether (TGME) side chains. Pure PPZ, no LiTFSI or supporting glass fiber.",
+    "license": "CC BY 4.0 (article and accompanying Source Data)"
+  }
+]

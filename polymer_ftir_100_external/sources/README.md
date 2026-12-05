@@ -58,3 +58,6 @@
 - **PEI 与共价交联 PEI**：[Figshare 原数据](https://doi.org/10.6084/m9.figshare.33439756.v1)，[登记的 CC BY 4.0](https://api.datacite.org/dois/10.6084/m9.figshare.33439756.v1)；[论文](https://doi.org/10.1038/s41467-026-78724-1)。S11 数值红外、S17 DSC 原始曲线及 Figure 2g 精确 Tg 对应。原始 Ultem 1000 的 [生产商专利表 1](https://patents.google.com/patent/EP4444786B1/en) 明确 BPADA–mPD；交联网络不作为严格三项。
 
 - **轮烷硫醇–烯聚合物**：[Yang 等论文](https://doi.org/10.1038/s41467-022-34286-6)、[数值工作簿原包](https://pmc-oa-opendata.s3.amazonaws.com/PMC9636211.1/41467_2022_34286_MOESM3_ESM.zip)、[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC9636211.1/41467_2022_34286_MOESM1_ESM.pdf)，均据材料编号配对。原工作簿 Fig.S16/S17 对应正式补充材料图 S18/S19。MIN-1、MIN-4、MIN-7 和 Control 的合成组分不同，保留四条严格配对。
+
+- **纯 PPZ**：[Zhu 等论文](https://doi.org/10.1038/s41467-023-40394-8)、[Source Data](https://pmc-oa-opendata.s3.amazonaws.com/PMC10394022.1/41467_2023_40394_MOESM6_ESM.xlsx)；数值谱和 DSC 按 PPZ 同编号相连，配上可复用的重复单元 PSMILES。
+- **螺旋嵌段聚肽**：[Chen 等论文](https://doi.org/10.1038/s41467-025-57784-9)、[原版工作簿](https://pmc-oa-opendata.s3.amazonaws.com/PMC11897142.1/41467_2025_57784_MOESM3_ESM.xlsx)；Figure 2c 全谱、Figure 2d 二次 DSC、Figure 1 单体对应。CC BY-NC-ND，只链接不变的原版数据。

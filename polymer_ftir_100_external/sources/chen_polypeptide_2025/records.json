@@ -1,0 +1,26 @@
+[
+  {
+    "key": "PBLG30-PTPLG30",
+    "name": "Helical ionic diblock polypeptide PBLG30-b-PTPLG30 (TFSI)",
+    "chemical_identity": "pblg-ptplg-cationic-triazole-diblock-tfsi",
+    "file": "original_source.xlsx",
+    "ftir_format": "author_xlsx_unitless_abs_nd",
+    "ftir_sheet": "Figure 2c",
+    "ftir_columns": "C:D",
+    "workbook_label": "PBLG30-PTPLG30",
+    "source_sha256": "47ae7eb6b1e7e7efb7358e7f73db7588b580515e6accb33d5722c3c4a297bb25",
+    "spectrum_sha256": "0fa3a317329967a48848586b6bcd2c6d12f5856b2d5bc6976f67c490593f2106",
+    "ftir_locator": "Figure 2c C:D, 1747 measured absorbance points (a.u. as published) across 399.59–3995.95 cm⁻¹. Published panel shows a smaller wavenumber range.",
+    "tg_C": 21.85,
+    "tg_locator": "Figure 2d E:F, named PBLG30-PTPLG30, author’s second-heating DSC Tg 295 K = 21.85 °C; Supplementary Figure 10b confirms scan.",
+    "recipe": "N-carboxyanhydride of γ-benzyl L-glutamate (BLG-NCA); N-carboxyanhydride of γ-(3-chloropropyl) L-glutamate (ClPLG-NCA); defined triazolyl-ammonium postfunctionalization and TFSI counterion (Fig. 1)",
+    "structure_level": "Two exact NCA monomers and postmodification structure in Fig. 1; no single linear PSMILES claimed for diblock.",
+    "license": "CC BY-NC-ND 4.0; intact source only, no published derived spectrum",
+    "local_derivatives_only": true,
+    "remote_original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11897142.1/41467_2025_57784_MOESM3_ESM.xlsx",
+    "n_points": 1747,
+    "wn_min": 399.59452,
+    "wn_max": 3995.94521,
+    "raw_unit": "absorbance (arbitrary units), as archived"
+  }
+]

@@ -1,0 +1,1 @@
+[Zhu et al.](https://doi.org/10.1038/s41467-023-40394-8), CC BY 4.0, and [unmodified author workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC10394022.1/41467_2023_40394_MOESM6_ESM.xlsx), SHA-256 5d5986d95ae84edda160b8725af09480af3ecfedebbda10c26ba5f0ea6bb33e8. Figure 3a C:D numeric points extracted without changing values. Separate Figure 3c confirms the Tg of salt-free PPZ.
