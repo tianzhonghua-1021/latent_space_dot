@@ -1,8 +1,8 @@
 {
-  "verified": 57,
+  "verified": 59,
   "goal": 100,
-  "verified_sources": 25,
-  "remaining": 43,
+  "verified_sources": 26,
+  "remaining": 41,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 2,
@@ -29,11 +29,12 @@
     "kulyabin_2025_polyamides": 2,
     "gamberini_2026": 1,
     "konieczkowska_2024": 1,
-    "du_2025": 2
+    "du_2025": 2,
+    "du_myrcene_2025": 2
   },
   "repeat_unit_smiles": 20,
   "by_property": {
-    "Tg": 38,
+    "Tg": 40,
     "Tm": 5,
     "swelling_4h": 1,
     "Td10": 7,
@@ -52,32 +53,35 @@
     "oxidation_induction_time": 1,
     "Tc_peak_cooling_5Kmin": 2,
     "Tm_PEO_segment": 1,
-    "Tm_PA_segment": 1
+    "Tm_PA_segment": 1,
+    "Tg_hard_domain": 1
   },
   "ftir_tg_structure_cohort": {
     "dsc": {
-      "all_tg": 38,
+      "all_tg": 40,
       "repeat_unit_psmiles": 14,
-      "named_monomers_or_precursors": 22,
+      "named_monomers_or_precursors": 24,
       "not_resolved": 2,
-      "has_structure": 36,
+      "has_structure": 38,
       "named_polymeric_precursor_only": 5,
-      "has_psmiles_or_defined_monomers": 31
+      "has_psmiles_or_defined_monomers": 33
     },
     "dsc_or_dma": {
-      "all_tg": 39,
+      "all_tg": 41,
       "repeat_unit_psmiles": 14,
-      "named_monomers_or_precursors": 23,
+      "named_monomers_or_precursors": 25,
       "not_resolved": 2,
-      "has_structure": 37,
+      "has_structure": 39,
       "named_polymeric_precursor_only": 5,
-      "has_psmiles_or_defined_monomers": 32
+      "has_psmiles_or_defined_monomers": 34
     }
   },
   "raw_spectra_available_for_all_rows": true,
   "ftir_feature_rows_local_noncommercial_only": [
     "du_2025:PAM",
-    "du_2025:AM-LA10"
+    "du_2025:AM-LA10",
+    "du_myrcene_2025:diblock",
+    "du_myrcene_2025:statistical"
   ],
   "includes_local_only_derivatives": false,
   "with_some_columns": {

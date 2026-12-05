@@ -126,5 +126,15 @@
     "names": "N-Acryloylmorpholine; α-lipoic acid",
     "locator": "https://doi.org/10.3390/polym17233125 / §2.2, Table 1, and Figure 7",
     "note": "Unambiguous monomer identities; the copolymer has no unique fixed sequence."
+  },
+  "du_myrcene_2025:diblock": {
+    "names": "Styrene; β-myrcene; 2-(acetoacetoxy)ethyl methacrylate",
+    "locator": "https://doi.org/10.1002/pi.6767 / §§2–3, Tables 1–2 and Figure 3B",
+    "note": "defined monomers and covalently distinct sequence architecture; not one periodic PSMILES"
+  },
+  "du_myrcene_2025:statistical": {
+    "names": "Styrene; β-myrcene; 2-(acetoacetoxy)ethyl methacrylate",
+    "locator": "https://doi.org/10.1002/pi.6767 / §§2–3, Tables 1–2 and Figure 3B",
+    "note": "defined monomers and covalently distinct sequence architecture; not one periodic PSMILES"
   }
 }

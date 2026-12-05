@@ -1,0 +1,47 @@
+[
+  {
+    "key": "diblock",
+    "name": "PS-b-P(Myr-co-AAEMA)",
+    "chemical_identity": "du-2025:styrene-myrcene-aaema:diblock",
+    "file": "original_FTIR.zip",
+    "archive_member": "CYD_FA_PS-b-MyrAA_p.tab",
+    "ftir_format": "zip_percent_t",
+    "exclude_instrument_edge_zeros": true,
+    "local_derivatives_only": true,
+    "spectrum_sha256": "b655ea40d59cb9ddc1220d65ca42c122aef5359bfa1d75dfd688b8a23316851f",
+    "ftir_locator": "CYD_FA_PS-b-MyrAA_p.tab, Borealis datafile 880980, Figure 4B; uncrosslinked p sample",
+    "tg_C": -62,
+    "tg_locator": "Figure 3B and §3.1; CYD_FA_PS-b-MyrAA-p-DSC.tri (datafile 881829); soft P(Myr-co-AAEMA) domain −62 °C; hard PS domain measured separately at +52 °C",
+    "license": "CC BY-NC-ND 4.0; original spectra unmodified; transformed features for local noncommercial analysis only",
+    "pairing": "same primary study and explicitly coded uncrosslinked state, separate instrument specimens",
+    "structure_level": "defined monomers and covalently distinct sequence architecture; not one periodic PSMILES",
+    "recipe": "Uncrosslinked isolated macromolecule; block and statistical chain architectures are independently synthesized and confirmed, not merely two feed ratios.",
+    "extra_properties": [
+      {
+        "property": "Tg_hard_domain",
+        "value": 325.15,
+        "unit": "K",
+        "method": "DSC second heating, 15 K/min under nitrogen, half-height analysis (TRIOS)",
+        "locator": "Figure 3B and §3.1; CYD_FA_PS-b-MyrAA-p-DSC.tri (datafile 881829); soft P(Myr-co-AAEMA) domain −62 °C; hard PS domain measured separately at +52 °C"
+      }
+    ]
+  },
+  {
+    "key": "statistical",
+    "name": "P(S-co-Myr-co-AAEMA)",
+    "chemical_identity": "du-2025:styrene-myrcene-aaema:statistical",
+    "file": "original_FTIR.zip",
+    "archive_member": "CYD_StyMyrAA_p.tab",
+    "ftir_format": "zip_percent_t",
+    "exclude_instrument_edge_zeros": true,
+    "local_derivatives_only": true,
+    "spectrum_sha256": "c612d27dcfa09c5924addb1a313abdf36bf1e29c2013dd2ec5b48f178f65b134",
+    "ftir_locator": "CYD_StyMyrAA_p.tab, Borealis datafile 880981, Figure 4B; uncrosslinked p sample",
+    "tg_C": -11,
+    "tg_locator": "Figure 3B and §3.1; CYD_FA_StyMyrAA-p-DSC.tri (datafile 881824); single measured Tg −11 °C; not the Fox estimate of −22 °C",
+    "license": "CC BY-NC-ND 4.0; original spectra unmodified; transformed features for local noncommercial analysis only",
+    "pairing": "same primary study and explicitly coded uncrosslinked state, separate instrument specimens",
+    "structure_level": "defined monomers and covalently distinct sequence architecture; not one periodic PSMILES",
+    "recipe": "Uncrosslinked isolated macromolecule; block and statistical chain architectures are independently synthesized and confirmed, not merely two feed ratios."
+  }
+]

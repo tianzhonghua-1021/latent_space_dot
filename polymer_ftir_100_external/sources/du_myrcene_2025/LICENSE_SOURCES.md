@@ -1,0 +1,1 @@
+Original spectra from [Borealis data record 0ZYXDP](https://doi.org/10.5683/SP3/0ZYXDP), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). ZIP members are unmodified data files. Do not publish derived or resampled spectra. [DSC methods and Figure 3B](https://doi.org/10.1002/pi.6767).

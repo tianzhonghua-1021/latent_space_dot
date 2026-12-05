@@ -30,3 +30,5 @@
 - **Gamberini 等（1）**：[AMSActa 原始档案](https://doi.org/10.6092/unibo/amsacta/8384)，CC BY 4.0。只提取固化表标明的 DOM-MVL 两列，不使用未固化的光谱。转为数字 CSV 时把十进制逗号转成点；原强度为约 0–1 的透过率分数。论文表 3 第二次 DSC 加热、淬冷后 Tg 32 ± 1 °C。
 - **Konieczkowska 等（1）**：[RepOD 原始档案](https://doi.org/10.18150/3B7ZZS)，CC BY 4.0。以仓库文件 MD5 核对原始 FTIR，仅抽取数值两列，不重构光谱。与论文表 1 的同名偶氮吡啶修饰样品配对，不使用未修饰的对照 Tg。
 - **Du 等（2）**：[Borealis 原始档案](https://doi.org/10.5683/SP3/YFANDE)，CC BY-NC-ND 4.0。ZIP 内是官网下载的、未修改的两份数据文件。实测 Tg 来自[论文图 7 的明确数字标签](https://pmc.ncbi.nlm.nih.gov/articles/PMC12694544/#polymers-17-03125-f007)，不是截图拟合。公开版不包含这两种的派生特征，只能按顶层 README 在本地非商业生成。
+
+- **Du 等：β-月桂烯共聚物（2）**：[Borealis 原始档案](https://doi.org/10.5683/SP3/0ZYXDP)，CC BY-NC-ND 4.0；[论文](https://doi.org/10.1002/pi.6767) §§2–3、图 3B。未交联的嵌段共聚物和统计共聚物是独立合成、已有实验表征的两种链架构，不是同一种链换配比。实测 DSC Tg 分别为软段 −62 °C（硬段 +52 °C 单列）和 −11 °C；不使用 Fox 估算。ZIP 内原始谱文件未经修改，公开派生特征保留为空。
