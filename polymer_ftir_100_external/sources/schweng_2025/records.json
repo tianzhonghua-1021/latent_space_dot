@@ -1,0 +1,42 @@
+[
+  {
+    "key": "B-HCP-3",
+    "name": "Hypercrosslinked network derived from 4,4′-bis(chloromethyl)biphenyl (BCMBP)",
+    "chemical_identity": "schweng:coconut-oil:4,4′-bis(chloromethyl)biphenyl (BCMBP):hypercrosslinked",
+    "file": "B-HCP-3.txt",
+    "ftir_format": "archived_tabulated_ir",
+    "ftir_locator": "FTIR.7z / FTIR/B-HCP-3.txt; corresponds to Figure 2d",
+    "spectrum_sha256": "d5bf9dc11081857254056ae2c998d59adb3237b1a0e14be57c7e96d2bc3851f8",
+    "pairing": "same named network B-HCP-3 in archive FTIR and article Table 1; Table 1 summary across replicate measurements, not same specimen assertion",
+    "recipe": "Hypercrosslinked 4,4′-bis(chloromethyl)biphenyl (BCMBP) network from coconut oil, at the catalyst ratio identified by suffix 3; covalently incorporated fatty acid species inferred by authors, no unique linear repeat unit.",
+    "extra_properties": [
+      {
+        "property": "BET_surface_area",
+        "value": 447,
+        "unit": "m2/g",
+        "locator": "Article Table 1, B-HCP-3, mean 447 ± 94 m²/g",
+        "method": "N2 adsorption–desorption at −196 °C; BET surface area"
+      }
+    ]
+  },
+  {
+    "key": "D-HCP-3",
+    "name": "Hypercrosslinked network derived from α,α′-dichloro-p-xylene (DCX)",
+    "chemical_identity": "schweng:coconut-oil:α,α′-dichloro-p-xylene (DCX):hypercrosslinked",
+    "file": "D-HCP-3.txt",
+    "ftir_format": "archived_tabulated_ir",
+    "ftir_locator": "FTIR.7z / FTIR/D-HCP-3.txt; corresponds to Figure 2d",
+    "spectrum_sha256": "dd4825d7e3837eebffb280b4942708a6f4548566508e07b4298ed627477f7047",
+    "pairing": "same named network D-HCP-3 in archive FTIR and article Table 1; Table 1 summary across replicate measurements, not same specimen assertion",
+    "recipe": "Hypercrosslinked α,α′-dichloro-p-xylene (DCX) network from coconut oil, at the catalyst ratio identified by suffix 3; covalently incorporated fatty acid species inferred by authors, no unique linear repeat unit.",
+    "extra_properties": [
+      {
+        "property": "BET_surface_area",
+        "value": 96,
+        "unit": "m2/g",
+        "locator": "Article Table 1, D-HCP-3, mean 96 ± 9 m²/g",
+        "method": "N2 adsorption–desorption at −196 °C; BET surface area"
+      }
+    ]
+  }
+]

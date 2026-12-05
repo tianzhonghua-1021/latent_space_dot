@@ -1,0 +1,25 @@
+[
+  {
+    "key": "SHPPhNB",
+    "name": "Sulfonated hydrogenated poly(5-phenyl norbornene), acid form",
+    "file": "SHPPhNB.csv",
+    "ftir_format": "abs_csv",
+    "ftir_locator": "Mendeley FTIR spectra / Figure 2b SHPPhNB.0, absorbance block a (cm−1); Fig. 2(b)",
+    "pairing": "named covalent polymer in Fig. 2(b); article Table 1 SPPhNB at 100% is the neat membrane of the sulfonated hydrogenated polymer; not same physical specimen",
+    "recipe": "Sulfonated hydrogenated ring-opened poly(5-phenyl norbornene). No positional or substitution fraction assumed in a single repeat unit. Alternative counterions do not count as distinct backbones.",
+    "numeric_export_from": "Figure 2b SHPPhNB.0",
+    "source_sha256": "91cb638de4bd8bdde0fcae87d1bfb8fb83c34d7d0c59330a1bf7cf49f3f42638",
+    "chemical_identity": "morozov:covalently-sulfonated-hydrogenated-poly-5-phenyl-norbornene",
+    "structure_level": "sulfonated polymer, degree/position not encoded in one chain",
+    "extra_properties": [
+      {
+        "property": "ionic_conductivity",
+        "value": 0.014,
+        "unit": "mS/cm",
+        "locator": "Article Table 1, SPPhNB, 100%, 0.014 ± 0.0086 mS/cm",
+        "method": "AC impedance, neat 83 µm membrane, 0.1 Hz–0.5 MHz, 5 mV, room temperature per Specifications Table"
+      }
+    ],
+    "spectrum_sha256": "392a5f6b9cdb6708a3ae7ebed73d7f69e1bb3ec0120dc882a03dadc79a81cfed"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "key": "DR1",
+    "name": "Poly(ethylene terephthalate), as-spun PET monofilament",
+    "file": "PET.csv",
+    "ftir_format": "abs_csv",
+    "ftir_locator": "Mendeley ATR-FTIR / DR1_1.0, principal absorbance block a (cm−1); raw DSC available as DSC / ExpDat_DR1-1.txt",
+    "pairing": "same monofilament code DR1, digital ATR-FTIR and Table 3 DSC",
+    "recipe": "Independently measured from the named study; same structure only counted once. DR2/DR4 different draw ratios not separate chemistries; not imported from Bath.",
+    "numeric_export_from": "DR1_1.0",
+    "source_sha256": "14aac4fa52978e00858d7a9bdf07218843fb286a3a386b8bfa47a67c1ccf05aa",
+    "smiles": "*OCCOC(=O)c1ccc(C(=O)*)cc1",
+    "tm_C": 257.9,
+    "tm_locator": "Article Table 3, DR1, Tm=257.9 °C",
+    "spectrum_sha256": "73202af9730ee8d8183beed68f4ce6aa4b54a01e178428ae7b48cc6ae88ff584"
+  }
+]

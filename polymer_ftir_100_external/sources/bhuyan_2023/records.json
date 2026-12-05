@@ -1,0 +1,23 @@
+[
+  {
+    "key": "DMAA-AMPSA-10kGy",
+    "name": "Poly(DMAA-co-AMPSA) crosslinked hydrogel",
+    "chemical_identity": "bhuyan:DMAA-AMPSA:crosslinked",
+    "file": "DMAA-AMPSA.csv",
+    "ftir_format": "archived_csv_percent_t",
+    "ftir_locator": "DMAA-AMPSA database.zip / 1. FTIR / FTIR .xlsx, Sheet1 A:B; Sheet2 is identical; peak positions match article Fig. 3(b) gel, not Fig. 3(a) AMPSA powder",
+    "source_sha256": "8bdcdb346a38178dcff0e8c4a411243048397dc6fc1d42d26675767221ac9dc1",
+    "pairing": "same named hydrogel formulation; assignment of workbook to gel via the distinctive 1035, 1149, and 1610 cm−1 bands; same physical specimen not asserted",
+    "recipe": "Covalent DMAA–AMPSA crosslinked hydrogel using equal starting mass percentages; only the 10 kGy representative is counted.",
+    "extra_properties": [
+      {
+        "property": "swelling_equilibrium",
+        "value": 26324.9,
+        "unit": "%",
+        "locator": "Article section 2.1, Figs. 1–2, 10 kGy sample",
+        "method": "Water equilibrium swelling, neutral pH, room temperature; percentage of dried gel weight, see article methods"
+      }
+    ],
+    "spectrum_sha256": "ab6fcef48a13547f44797c83930b04370e85ecb3666e3303f6828efe65e40d3e"
+  }
+]

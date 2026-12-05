@@ -18,7 +18,11 @@ C=[
  ('pellis_2020','https://doi.org/10.15124/73d14ed1-52b1-4a0f-bf32-0b4766e81bf8','https://doi.org/10.1016/j.eurpolymj.2020.109680','DSC; journal-reported at the named polymer level'),
  ('kulyabin_2026','https://doi.org/10.17630/32a82d0d-e1f0-4f02-9758-799e8b1ec826','https://doi.org/10.1002/anie.202521838','DSC, heating after heat/cool cycle to erase thermal history, 10 K/min under N2'),
  ('saini_2025','https://doi.org/10.17630/15c7c187-a8d6-42db-abea-c5df539e14e6','https://doi.org/10.1021/acssuschemeng.5c00886','NETZSCH DSC glass transition midpoint, 10 K/min under N2'),
- ('lozano_2026','https://doi.org/10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1','https://doi.org/10.1002/anie.202525705','DSC')
+ ('lozano_2026','https://doi.org/10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1','https://doi.org/10.1002/anie.202525705','DSC'),
+ ('schweng_2025','https://doi.org/10.5281/zenodo.16572485','https://doi.org/10.1039/D5GC03906A','DSC'),
+ ('perret_2021_pet','https://doi.org/10.17632/gx9mbxvnf2.2','https://doi.org/10.1016/j.dib.2021.107416','DSC under N2, first heating, 10 K/min'),
+ ('morozov_2019','https://doi.org/10.17632/wcx58k2rp2.1','https://doi.org/10.1016/j.dib.2019.104626','DSC'),
+ ('bhuyan_2023','https://doi.org/10.17632/6f2cgkv86x.1','https://doi.org/10.3390/gels9050426','DSC')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
@@ -49,9 +53,22 @@ def spectrum(path, record):
             raise ValueError('Nonpositive transmittance cannot convert to absorbance')
         a[:,1]=-np.log10(a[:,1]/100.)
         unit='absorbance (dimensionless), converted from archived %T'
-    elif record.get('ftir_format')=='abs_csv':
+    elif record.get('ftir_format')=='archived_tabulated_ir':
+        b=path.read_bytes()
+        if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:
+            raise ValueError('Source tabulated IR changed')
+        a=np.loadtxt(b.decode('ascii').splitlines())
+        unit='intensity, as archived'
+    elif record.get('ftir_format') in ('abs_csv','archived_csv_percent_t'):
+        if record.get('spectrum_sha256') and hashlib.sha256(path.read_bytes()).hexdigest()!=record['spectrum_sha256']:
+            raise ValueError('Numeric spectrum export changed')
         a=np.loadtxt(path,delimiter=',')
         unit='absorbance (dimensionless)'
+        if record['ftir_format']=='archived_csv_percent_t':
+            if not (a[:,1]>0).all():
+                raise ValueError('Nonpositive percent transmittance')
+            a[:,1]=-np.log10(a[:,1]/100.)
+            unit='absorbance (dimensionless), converted from archived %T'
     elif record.get('ftir_format')=='decimal_comma_tsv':
         rows=[v.strip().split() for v in path.read_text(encoding='ascii').splitlines() if v.strip()]
         a=np.array([[float(c.replace(',','.')) for c in v] for v in rows if v!=['--','--']])
