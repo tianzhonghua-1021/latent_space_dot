@@ -350,5 +350,10 @@
     "names": "Succinic acid; 1,4-butanediol",
     "locator": "https://doi.org/10.1002/pen.27203 | Section 2.3, neat PBS synthesis",
     "note": "Neat linear PBS synthesized by melt polycondensation of succinic acid and 1,4-butanediol (published section 2.3). Not the physical PLA/PBS blend or the blocky PLA-co-PBS compatibilizer."
+  },
+  "brodie_peie_2024:Entry1": {
+    "names": "Ethanolamine (2-aminoethanol)",
+    "locator": "https://doi.org/10.1038/s41467-024-50403-z | Supplementary Table 1 and section 1.3, Entry 1",
+    "note": "Branched partially ethoxylated polyethyleneimine from the explicitly reported single molecular feed ethanolamine (2-aminoethanol), Supplementary Table 1 Entry 1; topology and ethoxylation are not uniform so no unique PSMILES. Do not count other conditions with the same molecular feed separately."
   }
 }

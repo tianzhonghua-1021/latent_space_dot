@@ -1,0 +1,18 @@
+[
+  {
+    "key": "Entry1",
+    "name": "Branched partially ethoxylated polyethylenimine (PEIE)",
+    "file": "spectra.zip",
+    "archive_member": "Entry1-percent-transmittance.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "2a58efbce6b6cb37451bf85d241fac59f83055fa2eb82c33ec0f988f3884eff9",
+    "chemical_identity": "brodie:ethanolamine_br_peie",
+    "structure_level": "exact small-molecule feed; branched and partially ethoxylated, no unique PSMILES",
+    "pairing": "Same author Entry 1 through numeric archived ATR spectrum, archived DSC and paper SI. Does not imply that the exact same physical aliquot was shared.",
+    "recipe": "Branched partially ethoxylated polyethyleneimine from the explicitly reported single molecular feed ethanolamine (2-aminoethanol), Supplementary Table 1 Entry 1; topology and ethoxylation are not uniform so no unique PSMILES. Do not count other conditions with the same molecular feed separately.",
+    "ftir_locator": "Nat. Comm_Data for PURE entry / Reaction optimisation / IR / Entry 1.txt; original columns Wavenumber (cm⁻¹), %T; 1868 points 399.264912–4000.364384 cm⁻¹. Unexplained third signal does not numerically agree with conventional absorbance and is not used. Standard absorbance transform is applied only to the archived %T.",
+    "tg_C": -8.2,
+    "tg_locator": "Author supplementary information §1.3 Entry 1 (p. S8), §1.3.5 Supplementary Fig. 72; Tg −8.2 °C from the same Entry 1, NETZSCH DSC204F1 under N2, 10 K/min. Archived Entry 1.pdf identifies CNB097 and DSC program. Tg is the author-reported value, not from the later endothermic peaks annotated on the full-range trace.",
+    "license": "CC BY (St Andrews original data); original numeric %T points retained with credit."
+  }
+]
