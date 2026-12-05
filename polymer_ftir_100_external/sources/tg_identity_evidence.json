@@ -229,5 +229,20 @@
     "names": "4,4′-(4,4′-isopropylidenediphenoxy)diphthalic anhydride; 4,4′-diaminodiphenyl ether; 4,4′-sulfonylbis(benzene-1,2-diamine)",
     "locator": "https://doi.org/10.1038/s41467-026-74830-2, Methods and Fig. 1b; supplementary Table S5",
     "note": "No other PI-LB loading of the same three monomers is counted. No unique periodic repeat is assigned to the network."
+  },
+  "ma_2019:PMDA-PPD": {
+    "names": "pyromellitic dianhydride (PMDA); 1,4-phenylenediamine (PPD)",
+    "locator": "https://doi.org/10.1016/j.polymer.2018.12.047; study monomer series; archive TG workbook POP-0%",
+    "note": "Only one representative POP copolymer composition counted; not a Tg entry."
+  },
+  "ma_2019:PMDA-ODA": {
+    "names": "pyromellitic dianhydride (PMDA); 4,4′-oxydianiline (ODA)",
+    "locator": "https://doi.org/10.1016/j.polymer.2018.12.047; study monomer series; archive TG workbook POP-100%",
+    "note": "Only one representative POP copolymer composition counted; not a Tg entry."
+  },
+  "ma_2019:PMDA-ODA-PPD": {
+    "names": "pyromellitic dianhydride (PMDA); 1,4-phenylenediamine (PPD); 4,4′-oxydianiline (ODA)",
+    "locator": "https://doi.org/10.1016/j.polymer.2018.12.047; study monomer series; archive TG workbook POP-20%",
+    "note": "Only one representative POP copolymer composition counted; not a Tg entry."
   }
 }

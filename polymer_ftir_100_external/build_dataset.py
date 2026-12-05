@@ -42,6 +42,7 @@ C=[
  ('donor_2026','https://doi.org/10.6084/m9.figshare.31288396.v1','https://doi.org/10.1038/s41467-026-69788-0','DSC; author Fig. 3(d) and Supplementary Table 5'),
  ('zeng_co2_2026','https://doi.org/10.6084/m9.figshare.30476813.v1','https://doi.org/10.1038/s41467-026-70046-6','DSC, Netzsch DSC 214 under nitrogen at 10 K/min; author annotations Fig. 3f'),
  ('hyperpi_2026','https://pmc-oa-opendata.s3.amazonaws.com/PMC13454631.1/41467_2026_74830_MOESM3_ESM.xlsx','https://doi.org/10.1038/s41467-026-74830-2','DSC, Hitachi DSC200 under nitrogen at 10 K/min; inflection point, Supplementary Fig. S14'),
+ ('ma_2019','https://doi.org/10.17632/djp2fs8x64.1','https://doi.org/10.1016/j.polymer.2018.12.047','No glass transition used; see experimental TGA label'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}

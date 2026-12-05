@@ -1,8 +1,8 @@
 {
-  "verified": 83,
+  "verified": 86,
   "goal": 100,
-  "verified_sources": 33,
-  "remaining": 17,
+  "verified_sources": 34,
+  "remaining": 14,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 3,
@@ -37,14 +37,15 @@
     "kohlan_2024": 2,
     "donor_2026": 3,
     "zeng_co2_2026": 2,
-    "hyperpi_2026": 2
+    "hyperpi_2026": 2,
+    "ma_2019": 3
   },
   "repeat_unit_smiles": 24,
   "by_property": {
     "Tg": 58,
     "Tm": 10,
     "swelling_4h": 1,
-    "Td10": 10,
+    "Td10": 13,
     "Td50": 13,
     "Td5": 5,
     "Td_onset": 3,
@@ -96,8 +97,8 @@
   ],
   "includes_local_only_derivatives": false,
   "with_some_columns": {
-    "full_ftir": 77,
-    "fine_ftir": 77,
+    "full_ftir": 80,
+    "fine_ftir": 80,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

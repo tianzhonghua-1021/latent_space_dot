@@ -1,0 +1,98 @@
+[
+  {
+    "key": "PMDA-PPD",
+    "name": "PMDA-PPD polyimide fiber (as-imidized)",
+    "chemical_identity": "ma:polyimide:PMDA-PPD",
+    "file": "PMDA-PPD.spa",
+    "spectrum_sha256": "e1d0d95ace80356f86da0ff2066a01f65e9240e7e506de903564497f90a9fdb3",
+    "ftir_locator": "Mendeley archive / 共聚亚胺化-FTIR/PPD亚胺化-2.SPA; original instrument SPA; full measured absorbance",
+    "pairing": "Same study and named as-imidized chemistry/formulation, spectra and TGA are not guaranteed to come from the same fiber specimen.",
+    "structure_level": "Study-defined dianhydride and diamine feed; no repeat PSMILES stored.",
+    "recipe": "pyromellitic dianhydride (PMDA); 1,4-phenylenediamine (PPD); POP-0%; no carbonization or graphitization.",
+    "license": "CC BY-NC 3.0; original source and derived PNG for noncommercial use only",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 511.96,
+        "unit": "°C",
+        "method": "TGA (STA 449 C, 10 K/min, O2); linear interpolation crossing 90 wt% in measured raw trace; not Tg",
+        "locator": "共聚纤维亚胺化丝TG-DSC-O2/1000-10K-O2-PMDA-PPD-亚胺化丝/20170321-1000-10K-O2-2号 亚胺化.txt; rows 131–132; local unmodified copy source_tga.zip#PMDA-PPD.txt. Author workbook summary / 1 / POP-0%: 512 °C (separate approximate check).",
+        "raw_sha256": "d970a217713984e9b73b1ae853bc01f3e654391616c1f831dcfb4781efeee799",
+        "bracketing_T_C_mass_pct": [
+          [
+            511.825,
+            90.03469
+          ],
+          [
+            516.825,
+            88.79156
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "PMDA-ODA",
+    "name": "PMDA-ODA polyimide fiber (as-imidized)",
+    "chemical_identity": "ma:polyimide:PMDA-ODA",
+    "file": "PMDA-ODA.spa",
+    "spectrum_sha256": "215aee9389d37d2385fc75181b28d1104e1c1365b8043c740bb07b905db69131",
+    "ftir_locator": "Mendeley archive / 共聚亚胺化-FTIR/ODA亚胺化.SPA; original instrument SPA; full measured absorbance",
+    "pairing": "Same study and named as-imidized chemistry/formulation, spectra and TGA are not guaranteed to come from the same fiber specimen.",
+    "structure_level": "Study-defined dianhydride and diamine feed; no repeat PSMILES stored.",
+    "recipe": "pyromellitic dianhydride (PMDA); 4,4′-oxydianiline (ODA); POP-100%; no carbonization or graphitization.",
+    "license": "CC BY-NC 3.0; original source and derived PNG for noncommercial use only",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 497.74,
+        "unit": "°C",
+        "method": "TGA (STA 449 C, 10 K/min, O2); linear interpolation crossing 90 wt% in measured raw trace; not Tg",
+        "locator": "共聚纤维亚胺化丝TG-DSC-O2/20160706-1000-10K-02-PMDA-ODA亚胺化丝/20160706-1000-10K-02-03.txt; rows 7869–7870; local unmodified copy source_tga.zip#PMDA-ODA.txt. Author workbook summary / 1 / POP-100%: 498 °C (separate approximate check).",
+        "raw_sha256": "1c648a265c728e244e5971574d9d321c64a30b103501060c2d1c465542530790",
+        "bracketing_T_C_mass_pct": [
+          [
+            497.7331,
+            90.00458
+          ],
+          [
+            497.7922,
+            89.97278
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "PMDA-ODA-PPD",
+    "name": "PMDA-ODA-PPD polyimide fiber (as-imidized)",
+    "chemical_identity": "ma:polyimide:PMDA-ODA-PPD",
+    "file": "PMDA-ODA-PPD.spa",
+    "spectrum_sha256": "b10df8674532dd8becfec999496e8cdcb6ceb2bf4bbb2b3e0ce54cb92ebd7141",
+    "ftir_locator": "Mendeley archive / 共聚亚胺化-FTIR/0.2-0.8亚胺化.SPA; original instrument SPA; full measured absorbance",
+    "pairing": "Same study and named as-imidized chemistry/formulation, spectra and TGA are not guaranteed to come from the same fiber specimen.",
+    "structure_level": "Study-defined dianhydride and diamine feed; no repeat PSMILES stored.",
+    "recipe": "pyromellitic dianhydride (PMDA); 1,4-phenylenediamine (PPD); 4,4′-oxydianiline (ODA); POP-20%; no carbonization or graphitization.",
+    "license": "CC BY-NC 3.0; original source and derived PNG for noncommercial use only",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 530.01,
+        "unit": "°C",
+        "method": "TGA (STA 449 C, 10 K/min, O2); linear interpolation crossing 90 wt% in measured raw trace; not Tg",
+        "locator": "共聚纤维亚胺化丝TG-DSC-O2/20160524-1000-10K-02-1-ODA-PPD=0.2-0.8亚胺化丝/20160524-1000-10K-02-1.txt; rows 134–135; local unmodified copy source_tga.zip#PMDA-ODA-PPD.txt. Author workbook summary / 1 / POP-20%: 528 °C (separate approximate check).",
+        "raw_sha256": "19070c2f8616540317e668b3c7399de9e460cc0d47251491e0242770e17ee53d",
+        "bracketing_T_C_mass_pct": [
+          [
+            526.917,
+            91.86485
+          ],
+          [
+            531.917,
+            88.85009
+          ]
+        ]
+      }
+    ]
+  }
+]
