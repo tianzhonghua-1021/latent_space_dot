@@ -372,5 +372,15 @@
     "monomer_smiles": [
       "O=C1CCCCCO1"
     ]
+  },
+  "lu_2026:PBAD": {
+    "names": "1,4-butanediol; adipic acid; thiophene-2,5-dicarboxylic acid",
+    "monomer_smiles": [
+      "OCCCCO",
+      "O=C(O)CCCCC(=O)O",
+      "O=C(O)c1ccc(C(=O)O)s1"
+    ],
+    "locator": "Author materials list and complete sample-13 archive crosswalk; https://doi.org/10.17632/bgsfv5w7sr.1",
+    "note": "Complete author archive crosswalk: seven declared formulations (PBAT, five PTA/TDCA substitutions, PBAD endpoint) and identical seven FTIR/DSC IDs. Tensile folders explicitly map 1=PBAT, 8=TDCA10%, 9=30%, 10=50%, 11=70%, 12=90%, leaving 13 uniquely for the no-PTA PBAD endpoint. FTIR/13 report independently lacks the ca. 725–731 and 872–876 cm−1 maxima present in all six PTA-bearing samples. Separate SEM numbering is not used: e.g. PBAT is SEM 5, FTIR/DSC 1. Distinct TDCA/adipate feed with no PTA; no periodic PSMILES assumed. RDKit checks discrete monomer graphs and formulas."
   }
 }

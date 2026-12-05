@@ -1,0 +1,1 @@
+Numerical FTIR source: Bo Lu, *Data for: Bio-based 2,5-thiophenedicarboxylic acid copolymer-modified PBAT*, Mendeley Data V1, DOI: https://doi.org/10.17632/bgsfv5w7sr.1, CC BY 4.0. The three archive members are CSV re-exports of the corresponding measured FTIR traces. Figures are redrawn from the numerical data. The original DSC reports and raw traces remain at the source.

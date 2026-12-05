@@ -36,5 +36,23 @@
     "file": "spectra.zip",
     "archive_member": "PBAT-TDCA50.csv",
     "spectrum_sha256": "46162c7d0b06f2d3c38c6b602b471ca99ac77652ede408c7f8b6b06c79f13027"
+  },
+  {
+    "key": "PBAD",
+    "name": "Poly(butylene adipate-co-thiophene-2,5-dicarboxylate) (PBAD; no terephthalate feed)",
+    "chemical_identity": "lu:butylene-adipate-thiophene-2-5-dicarboxylate-no-terephthalate",
+    "structure_level": "copolyester constituents confirmed; no unique periodic sequence",
+    "source_sha256": "d04d0f6f4ee83bc575598f3a9696b9aeb88863f125612366712767b95a37abf6",
+    "ftir_format": "zip_abs_csv",
+    "ftir_locator": "Original archive FTIR/13.txt, native absorbance, 1868 points 399.264912–4000.364384 cm−1.",
+    "pairing": "Complete author archive crosswalk: seven declared formulations (PBAT, five PTA/TDCA substitutions, PBAD endpoint) and identical seven FTIR/DSC IDs. Tensile folders explicitly map 1=PBAT, 8=TDCA10%, 9=30%, 10=50%, 11=70%, 12=90%, leaving 13 uniquely for the no-PTA PBAD endpoint. FTIR/13 report independently lacks the ca. 725–731 and 872–876 cm−1 maxima present in all six PTA-bearing samples. Separate SEM numbering is not used: e.g. PBAT is SEM 5, FTIR/DSC 1.",
+    "recipe": "Author labels PBAD as 0/100 PTA/TDCA endpoint in aromatic diacid fraction; the same dataset describes its base as adipate copolyester. Distinct monomer set, not another middle feed ratio.",
+    "tg_C": -26.06,
+    "tg_locator": "Original numbered DSC instrument report DSC/!&]5[2604070395-13.jpg, printed ISO midpoint −26.06 °C, onset −28.56 °C and end −23.58 °C; same numbered raw second-heating trace.",
+    "dsc_source_sha256": "d76a32b7437f291ea7d0c992fac40549e03e0cb02f1e53f59e8df308e8021aa4",
+    "dsc_report_sha256": "128d64c1c6c122d71f6597dcc46abfab3884516bb430e30eabdc62d48cf5190c",
+    "file": "spectra.zip",
+    "archive_member": "PBAD.csv",
+    "spectrum_sha256": "1d472499b593ff2361b894392f71e4ebbad25c10834bbbc5cef54f60c63a8ce2"
   }
 ]

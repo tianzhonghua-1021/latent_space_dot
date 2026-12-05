@@ -1,6 +1,6 @@
 # Polymer FTIR 100 External｜仅外部聚合物
 
-**外部库：110 种，Bath = 0。同时满足数值 FTIR/IR、实测 DSC Tg、明确结构：69/101 种。** 停表条件是严格条目超过 100；其他实测物性另列，不计入严格目标。此库尚未做外部预测验证。
+**外部库：111 种，Bath = 0。同时满足数值 FTIR/IR、实测 DSC Tg、明确结构：70/101 种。** 停表条件是严格条目超过 100；其他实测物性另列，不计入严格目标。[外部 Tg Atlas](../external_tg_atlas/README.md) 用早期版本做过子集验证，未重跑本表所有材料。
 
 [跳到逐条光谱图、物性和结构](#逐条光谱图物性和结构)
 
@@ -25,7 +25,7 @@
 | [Staiano 等](https://doi.org/10.5281/zenodo.21451752) | 1 | 保留共价支化 PLLA–TAP；线性对照由有完整实测 Tg 的独立来源替换，不跨论文借标签，也不计不同 TAP 添加量。 |
 | [Bai 等](https://doi.org/10.17632/fhrypr7rdv.1) | 3 | 加成型聚降冰片烯的 PNB、PNBCA、PNBTES，红外、TGA 文件名与仪器编号交叉核对。其他三种的编号未核清，暂不计 |
 | [Floreková 等](https://doi.org/10.1016/j.seppur.2025.135107) | 1 | 无填料 Pebax 1657 的全谱和同配方 DSC，软段、硬段熔点分别保存，不移用有支撑层膜的气体渗透率。来源限非商业用途 |
-| [Lu 等](https://doi.org/10.17632/bgsfv5w7sr.1) | 2 | PBAT 对照和引入噻吩二羧酸的共聚酯，红外与 DSC 用归档样号匹配；只留一个新共聚组成，不把调整比例算成不同材料 |
+| [Lu 等](https://doi.org/10.17632/bgsfv5w7sr.1) | 3 | PBAT、含对苯二甲酸和噻吩二羧酸的代表性共聚酯，以及不含对苯二甲酸的 PBAD。PBAD 为 FTIR/DSC 共同编号 13；同一单体组合只改配比的不另计 |
 | [Kulyabin 等](https://doi.org/10.1021/acs.macromol.5c02730) | 2 | 同用一种命名的商业二聚二胺，分别与癸二酸或含二硫键的二酸形成聚酰胺；数值谱与 DSC Tg 同编号。混合原料组分未完全解析，不计入严口径 |
 | [Gamberini 等](https://doi.org/10.6092/unibo/amsacta/8384) | 1 | 纯固化 DOM-MVL 亚胺网络，配对数值 ATR-FTIR 和第二次 DSC 加热的 Tg（32 °C） |
 | [Konieczkowska 等](https://doi.org/10.18150/3B7ZZS) | 1 | 偶氮吡啶修饰的 HEMA/MMA 共聚物，配对数值 FTIR 和 DSC Tg（113 °C） |
@@ -71,7 +71,7 @@
 
 ## 逐条光谱图、物性和结构
 
-共 **110 种非 Bath 聚合物**；101 张公开 PNG，另 9 条因许可只链接原始数据。点缩略图看大图。横轴高波数在左；曲线来自各自的原始数值点，不平滑、不补齐仪器未覆盖的波数，纵轴按归档可确认的强度单位标注，不能把跨来源的峰高直接当成同标尺比较。五条芳基硫醚谱保留作者文件里的零透过率点；生成吸光度特征时，这些点按缺失处理，不假定峰高。每张图遵循原数据许可，部分仅限非商业使用。
+共 **111 种非 Bath 聚合物**；102 张公开 PNG，另 9 条因许可只链接原始数据。点缩略图看大图。横轴高波数在左；曲线来自各自的原始数值点，不平滑、不补齐仪器未覆盖的波数，纵轴按归档可确认的强度单位标注，不能把跨来源的峰高直接当成同标尺比较。五条芳基硫醚谱保留作者文件里的零透过率点；生成吸光度特征时，这些点按缺失处理，不假定峰高。每张图遵循原数据许可，部分仅限非商业使用。
 
 物性列列出该材料已入库的全部实测标签；温度统一展示为 °C，DSC 和 DMA 分开写。结构列优先用已核实的重复单元 PSMILES，其次用已登记的单体 SMILES（如有），否则列聚合物名称或已核实的单体/组分名称，不猜结构。方法、样品编号和更精确的原文件位置在 [光谱索引](data/spectra.csv)、[物性原表](data/properties.csv) 和 [Tg / 结构证据表](data/tg_structure_cohort.csv)。
 
@@ -130,6 +130,7 @@
 | Pebax 1657 (unfilled polyether-block-amide)<br><code>florekova_2026:Pebax1657-neat</code> | <a href="spectra_png/florekova_2026--Pebax1657-neat.png"><img src="spectra_png/florekova_2026--Pebax1657-neat.png" width="205" alt="florekova_2026:Pebax1657-neat FTIR"></a><br>[数值来源](https://doi.org/10.5281/zenodo.18196625) | Tm（PA 段） 204.7 °C<br>Tm（PEO 段） 17.2 °C | 聚合物名称：Pebax 1657 (unfilled polyether-block-amide) |
 | Poly(butylene adipate-co-terephthalate)<br><code>lu_2026:PBAT</code> | <a href="spectra_png/lu_2026--PBAT.png"><img src="spectra_png/lu_2026--PBAT.png" width="205" alt="lu_2026:PBAT FTIR"></a><br>[数值来源](https://doi.org/10.17632/bgsfv5w7sr.1) | Tg（DSC） -27.98 °C<br>Tm 137.39 °C | 聚合物名称／结构依据：1,4-butanediol; adipic acid; terephthalic acid |
 | PBAT-based copolyester with thiophene-2,5-dicarboxylate, nominal 50% in aromatic acid feed<br><code>lu_2026:PBAT-TDCA50</code> | <a href="spectra_png/lu_2026--PBAT-TDCA50.png"><img src="spectra_png/lu_2026--PBAT-TDCA50.png" width="205" alt="lu_2026:PBAT-TDCA50 FTIR"></a><br>[数值来源](https://doi.org/10.17632/bgsfv5w7sr.1) | Tg（DSC） -24.38 °C<br>Tm 84.93 °C | 聚合物名称／结构依据：1,4-butanediol; adipic acid; terephthalic acid; thiophene-2,5-dicarboxylic acid |
+| Poly(butylene adipate-co-thiophene-2,5-dicarboxylate) (PBAD; no terephthalate feed)<br><code>lu_2026:PBAD</code> | <a href="spectra_png/lu_2026--PBAD.png"><img src="spectra_png/lu_2026--PBAD.png" width="205" alt="lu_2026:PBAD FTIR"></a><br>[数值来源](https://doi.org/10.17632/bgsfv5w7sr.1) | Tg（DSC） -26.06 °C | 单体 SMILES：<code>OCCCCO</code><br><code>O=C(O)CCCCC(=O)O</code><br><code>O=C(O)c1ccc(C(=O)O)s1</code> |
 | Semirenewable sebacate polyamide (PA-2)<br><code>kulyabin_2025_polyamides:PA-2</code> | <a href="spectra_png/kulyabin_2025_polyamides--PA-2.png"><img src="spectra_png/kulyabin_2025_polyamides--PA-2.png" width="205" alt="kulyabin_2025_polyamides:PA-2 FTIR"></a><br>[数值来源](https://doi.org/10.17630/b07996e5-71c7-4c7d-a9c2-f39fc07172ca) | Tg（DSC） -9 °C | 已知组分（含聚合物型或商业原料）：sebacic acid; Priamine 1075 (C36 dimer diamine mixture) |
 | Semirenewable dithiodibutyrate polyamide (PS-2)<br><code>kulyabin_2025_polyamides:PS-2</code> | <a href="spectra_png/kulyabin_2025_polyamides--PS-2.png"><img src="spectra_png/kulyabin_2025_polyamides--PS-2.png" width="205" alt="kulyabin_2025_polyamides:PS-2 FTIR"></a><br>[数值来源](https://doi.org/10.17630/b07996e5-71c7-4c7d-a9c2-f39fc07172ca) | Tg（DSC） -12 °C | 已知组分（含聚合物型或商业原料）：4,4′-dithiodibutyric acid; Priamine 1075 (C36 dimer diamine mixture) |
 | Cured DOM-MVL imine covalent adaptable network<br><code>gamberini_2026:DOM-MVL-CAN</code> | <a href="spectra_png/gamberini_2026--DOM-MVL-CAN.png"><img src="spectra_png/gamberini_2026--DOM-MVL-CAN.png" width="205" alt="gamberini_2026:DOM-MVL-CAN FTIR"></a><br>[数值来源](https://doi.org/10.6092/unibo/amsacta/8384) | Tg（DSC） 32 °C | 聚合物名称／结构依据：Methacrylated vanillin; 2,2′-(ethylenedioxy)bis(ethylamine) |

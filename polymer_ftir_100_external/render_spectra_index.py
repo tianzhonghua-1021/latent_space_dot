@@ -157,7 +157,7 @@ def index(emit_readme=False, private_root=None):
         body = readme.read_text(encoding="utf-8")
         progress = (f"**外部库：{audit['verified']} 种，Bath = {audit['bath_rows']}。"
                     f"同时满足数值 FTIR/IR、实测 DSC Tg、明确结构：{audit['goal_count']}/{audit['goal']} 种。** "
-                    "停表条件是严格条目超过 100；其他实测物性另列，不计入严格目标。此库尚未做外部预测验证。")
+                    "停表条件是严格条目超过 100；其他实测物性另列，不计入严格目标。[外部 Tg Atlas](../external_tg_atlas/README.md) 用早期版本做过子集验证，未重跑本表所有材料。")
         body = re.sub(r"^\*\*(?:进度|外部库)：.*$", lambda _: progress, body, count=1, flags=re.M)
         section = "\n".join(rows)
         if START in body:
