@@ -1,0 +1,18 @@
+[
+  {
+    "key": "CNB139",
+    "name": "Water-soluble DF1–DA2 polyurea (CNB139, Entry 14)",
+    "file": "spectra.zip",
+    "archive_member": "CNB139-percent-transmittance.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "caaf19fec92f3418053b37e06fbb181a58c6d64f302cc1e6081a5a45d799fb0e",
+    "chemical_identity": "mcluskie:DF1-DA2-polyurea",
+    "structure_level": "two exact small-molecule feeds; mixed linking sequence not uniquely resolved",
+    "pairing": "Same identified sample via archived Table S1 key; spectroscopy and DSC portions not independently verified as the same physical aliquot.",
+    "recipe": "Water-soluble polyurea from 1,4-phenylenediformamide (DF1) and 4,7,10-trioxa-1,13-tridecanediamine (DA2), structures in supporting section 5 Scheme and Table S1. GPC/MALDI do not establish a unique alternating sequence; defined small-molecule feeds rather than an invented periodic PSMILES.",
+    "ftir_locator": "Dataset_Polyurea_CatSciTech / characterisation for water soluble polyurea / IR / CNB139.txt, 1868 measured points 399.264912–4000.364384 cm⁻¹; Key.docx in the same folder identifies CNB139 as Table S1 Entry 14; spectral plot also in Fig. S57. Original measured %T retained, including reference offsets above 100%.",
+    "tg_C": -20.2,
+    "tg_locator": "Supplementary Table S1 Entry 14, footnote d: DSC Tg −20.2 °C. Key.docx explicitly pairs Entry 14 with CNB139. Not derived from the high-temperature decomposition peak in Fig. S84.",
+    "license": "CC BY 4.0; named original percent-transmittance coordinates preserved and replotted."
+  }
+]

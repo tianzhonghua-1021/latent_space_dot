@@ -1,0 +1,5 @@
+McLuskie et al., [original University of St Andrews dataset](https://doi.org/10.17630/36c115ac-4dbb-4a87-a3e9-c042f8f1a91e), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [archive](https://research-portal.st-andrews.ac.uk/p/file/document/286192792/Dataset_Polyurea_CatSciTech.zip), [associated article](https://doi.org/10.1039/D3CY00284E). CNB139.txt SHA-256: `95824f70d240850fc516f9dd3f7cf4c10308cf61b9fc218d183fdba39feb1254`; archived Key.docx SHA-256: `b4f794df87f10c39c533e004364ced9020ad4541875ef644971c85537ad22b1e`.
+
+Dataset_Polyurea_CatSciTech / characterisation for water soluble polyurea / IR / CNB139.txt, 1868 measured points 399.264912–4000.364384 cm⁻¹; Key.docx in the same folder identifies CNB139 as Table S1 Entry 14; spectral plot also in Fig. S57. Original measured %T retained, including reference offsets above 100%.
+
+Supplementary Table S1 Entry 14, footnote d: DSC Tg −20.2 °C. Key.docx explicitly pairs Entry 14 with CNB139. Not derived from the high-temperature decomposition peak in Fig. S84.

@@ -57,6 +57,7 @@ C=[
  ('bikiaris_peaz_2025','https://doi.org/10.5281/zenodo.15235199','https://doi.org/10.1039/D5MA00014A','PerkinElmer Pyris Diamond DSC, nitrogen, heating at 20 °C/min after melt quench (Table 2)'),
  ('lathira_pbs_2025','https://doi.org/10.5281/zenodo.15181676','https://doi.org/10.1002/pen.27203','DSC; author-reported approximate Tg of neat PBS (Section 3.5 and supporting Fig. S4)'),
  ('brodie_peie_2024','https://doi.org/10.17630/b31cd4a0-ad35-439d-a14c-e5a9e1ad4d48','https://doi.org/10.1038/s41467-024-50403-z','DSC, authors reported Entry 1 Tg, 10 K/min under nitrogen'),
+ ('mcluskie_polyurea_2023','https://doi.org/10.17630/36c115ac-4dbb-4a87-a3e9-c042f8f1a91e','https://doi.org/10.1039/D3CY00284E','DSC Tg reported for Entry 14 in Table S1 footnote d'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
