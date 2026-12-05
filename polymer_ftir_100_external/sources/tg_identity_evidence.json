@@ -209,5 +209,25 @@
     "names": "Th4(SH)4 (precision quaterthiophene-tetrakis(3-mercaptopropionate); exact structure in Fig. 1a); NDI(ene)2 (bis-enamine-functionalized naphthalenediimide; exact structure in Fig. 2a)",
     "locator": "https://doi.org/10.1038/s41467-026-69788-0, Figs. 1a, 2a, 3a–b; https://pmc-oa-opendata.s3.amazonaws.com/PMC13315617.1/41467_2026_69788_MOESM1_ESM.pdf, precise structures, preparations and mass spectrometry",
     "note": "Both reagents are intentionally isolated and structurally defined, not commercial polymeric precursors. NDI(ene)2 is identical across rows and the thiophene topology is distinct."
+  },
+  "zeng_co2_2026:VTFP-MA-20": {
+    "names": "4-vinyltrifluoroacetophenone (VTFP); methyl acrylate (MA)",
+    "locator": "https://doi.org/10.1038/s41467-026-70046-6, Fig. 3a and Methods (linear synthesis and synthesis of CANs)",
+    "note": "The precursor is made in-house from two identified small-molecule monomers; original and recycled batches or only altered counterions/monomer ratios are not separate entries."
+  },
+  "zeng_co2_2026:CO2-CAN": {
+    "names": "4-vinyltrifluoroacetophenone (VTFP); methyl acrylate (MA); carbonate crosslink supplied by tetrabutylammonium carbonate (TBAC) formed from CO2 and tetrabutylammonium hydroxide (TBAH)",
+    "locator": "https://doi.org/10.1038/s41467-026-70046-6, Fig. 3a and Methods (linear synthesis and synthesis of CANs)",
+    "note": "The precursor is made in-house from two identified small-molecule monomers; original and recycled batches or only altered counterions/monomer ratios are not separate entries."
+  },
+  "hyperpi_2026:PI-L": {
+    "names": "4,4′-(4,4′-isopropylidenediphenoxy)diphthalic anhydride; 4,4′-diaminodiphenyl ether",
+    "locator": "https://doi.org/10.1038/s41467-026-74830-2, Methods and Fig. 1b; supplementary Table S5",
+    "note": "No other PI-LB loading of the same three monomers is counted. No unique periodic repeat is assigned to the network."
+  },
+  "hyperpi_2026:PI-LB4": {
+    "names": "4,4′-(4,4′-isopropylidenediphenoxy)diphthalic anhydride; 4,4′-diaminodiphenyl ether; 4,4′-sulfonylbis(benzene-1,2-diamine)",
+    "locator": "https://doi.org/10.1038/s41467-026-74830-2, Methods and Fig. 1b; supplementary Table S5",
+    "note": "No other PI-LB loading of the same three monomers is counted. No unique periodic repeat is assigned to the network."
   }
 }

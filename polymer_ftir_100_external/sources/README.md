@@ -47,3 +47,6 @@
 - **Behroozi Kohlan 等**：[数值归档](https://doi.org/10.5281/zenodo.10996743)，CC BY 4.0，[论文](https://doi.org/10.1016/j.carbpol.2024.122173)。原始 ASC 对应两种不同共价键网络，取同名未自愈参考样的 Discovery HR-2 平行板初始时间扫描，37 °C、10 Hz 的 G′；以 OpenReadout 0.4.0 换算并取这 20 个点的中位数。红外和流变按配方对齐，未声称同一试件，无 DSC Tg。
 
 - **供体–受体系列**：[源工作簿](https://doi.org/10.6084/m9.figshare.31288396.v1)，CC BY 4.0；[论文](https://doi.org/10.1038/s41467-026-69788-0)与[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC13315617.1/41467_2026_69788_MOESM1_ESM.pdf)。三种不同的巯基供体均是结构精确并单独表征的分子，不是商业聚合物型混合原料。用补图 39、40 和正文图 3c 各自产物列的实测数值谱，与图 3d 和补表 5 的 DSC Tg 及 TGA 值按材料名对应。
+
+- **CO₂ 衍生交联材料**：[Figshare 工作簿](https://doi.org/10.6084/m9.figshare.30476813.v1)，CC BY 4.0；[论文](https://doi.org/10.1038/s41467-026-70046-6) Fig. 3。以相同聚合物标签配数值 FTIR 与作者明确标注的 DSC Tg。
+- **超支化聚酰亚胺**：[原工作簿](https://pmc-oa-opendata.s3.amazonaws.com/PMC13454631.1/41467_2026_74830_MOESM3_ESM.xlsx)、[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC13454631.1/41467_2026_74830_MOESM1_ESM.pdf)；与[论文](https://doi.org/10.1038/s41467-026-74830-2)图 S1、S14 核对，只取 PI-L 与不同化学构成的 PI-LB4。保留 CC BY-NC-ND 4.0 作者工作簿原样，公开特征不发布派生结果。

@@ -1,0 +1,34 @@
+[
+  {
+    "key": "VTFP-MA-20",
+    "name": "P(VTFP-MA)-20",
+    "chemical_identity": "co2-upcycle-2026:VTFP-MA-20",
+    "file": "spectra.zip",
+    "archive_member": "VTFP-MA-20.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "7f86b4aa0736fa17b633c442ccbdff4b095ae4b447ce074cca550e0ab984caaf",
+    "ftir_locator": "Source Data for Main Manuscript.xlsx / Fig.3 / B:C, rows 5–905; Fig. 3b measured ATR-FTIR",
+    "tg_C": 16.2,
+    "tg_locator": "Published Fig. 3f explicit DSC Tg annotation (16.2 °C); Fig.3 source workbook AJ:AK",
+    "license": "CC BY 4.0; Figshare source data",
+    "pairing": "Exact named product in Fig. 3b and 3f of the same study",
+    "recipe": "Well-defined VTFP and MA copolymer; linear precursor; one representative feed ratio, no uniquely periodic PSMILES.",
+    "structure_level": "defined linear copolymer monomers; no unique periodic repeat"
+  },
+  {
+    "key": "CO2-CAN",
+    "name": "CO2-derived CAN",
+    "chemical_identity": "co2-upcycle-2026:CO2-CAN",
+    "file": "spectra.zip",
+    "archive_member": "CO2-CAN.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "d433dd99856fb3696ccb26bbc9a824fdb6a8af8815f3cafb338c370723e22d4f",
+    "ftir_locator": "Source Data for Main Manuscript.xlsx / Fig.3 / E:F, rows 5–905; Fig. 3b measured ATR-FTIR",
+    "tg_C": 21.3,
+    "tg_locator": "Published Fig. 3f explicit DSC Tg annotation (21.3 °C); Fig.3 source workbook AM:AN",
+    "license": "CC BY 4.0; Figshare source data",
+    "pairing": "Exact named product in Fig. 3b and 3f of the same study",
+    "recipe": "Well-defined VTFP and MA copolymer; its interchain carbonate crosslinks are covalent and structurally distinct from the linear precursor (Fig. 3a).",
+    "structure_level": "documented covalent carbonate network"
+  }
+]
