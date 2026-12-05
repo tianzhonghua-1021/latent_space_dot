@@ -32,3 +32,5 @@
 - **Du 等（2）**：[Borealis 原始档案](https://doi.org/10.5683/SP3/YFANDE)，CC BY-NC-ND 4.0。ZIP 内是官网下载的、未修改的两份数据文件。实测 Tg 来自[论文图 7 的明确数字标签](https://pmc.ncbi.nlm.nih.gov/articles/PMC12694544/#polymers-17-03125-f007)，不是截图拟合。公开版不包含这两种的派生特征，只能按顶层 README 在本地非商业生成。
 
 - **Du 等：β-月桂烯共聚物（2）**：[Borealis 原始档案](https://doi.org/10.5683/SP3/0ZYXDP)，CC BY-NC-ND 4.0；[论文](https://doi.org/10.1002/pi.6767) §§2–3、图 3B。未交联的嵌段共聚物和统计共聚物是独立合成、已有实验表征的两种链架构，不是同一种链换配比。实测 DSC Tg 分别为软段 −62 °C（硬段 +52 °C 单列）和 −11 °C；不使用 Fox 估算。ZIP 内原始谱文件未经修改，公开派生特征保留为空。
+
+- **Cowger 等，共 7 种（含 PET 代表样替换）**：[实测归档](https://doi.org/10.5281/zenodo.7772572)，CC BY-NC 4.0；[论文](https://doi.org/10.1007/s00216-024-05127-w) Sample preparation 段；[原试剂盒 DSC 技术说明](https://www.hpu.edu/cncs/cmdr/img/polymerkit1.0_marketingbrochure.pdf)。从作者发布的 ATR plate 2 明确命名的数值行提取原波数（399.2773–3996.632 cm⁻¹）和吸光度，不改变数值。通过 cell_information.csv 的同一 Plate/Cell 追到 HPU 编号，再从 library_metadata.csv 的同一编号读取 Tg/Tm。原归档未给出 DSC 的升温程序，不填猜测值。ABS 与 EVA 不编造唯一重复单元；商业添加物未作独立排查。PET 改以同一 HPU 编号下同时有实测 FTIR、DSC Tg 和 Tm 的样本作代表；Perret 的 DR1 谱和 Tm 原记录仍保留在 perret_2021_pet 目录作为同化学结构的独立数据，不与 PET1_HPU 混用，也不重复计数。

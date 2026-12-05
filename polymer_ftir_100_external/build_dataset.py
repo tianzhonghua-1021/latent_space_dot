@@ -20,7 +20,6 @@ C=[
  ('saini_2025','https://doi.org/10.17630/15c7c187-a8d6-42db-abea-c5df539e14e6','https://doi.org/10.1021/acssuschemeng.5c00886','NETZSCH DSC glass transition midpoint, 10 K/min under N2'),
  ('lozano_2026','https://doi.org/10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1','https://doi.org/10.1002/anie.202525705','DSC 204 Phoenix, heat/cool/heat, 10 K/min under N2 (Supporting Information)'),
  ('schweng_2025','https://doi.org/10.5281/zenodo.16572485','https://doi.org/10.1039/D5GC03906A','DSC'),
- ('perret_2021_pet','https://doi.org/10.17632/gx9mbxvnf2.2','https://doi.org/10.1016/j.dib.2021.107416','DSC under N2, first heating, 10 K/min'),
  ('morozov_2019','https://doi.org/10.17632/wcx58k2rp2.1','https://doi.org/10.1016/j.dib.2019.104626','DSC'),
  ('bhuyan_2023','https://doi.org/10.17632/6f2cgkv86x.1','https://doi.org/10.3390/gels9050426','DSC'),
  ('cheng_2019','https://doi.org/10.5061/dryad.7q704rn','https://doi.org/10.1098/rsos.190196','DSC, second heating inflection/mid-transition, 5 K/min under N2'),
@@ -35,6 +34,7 @@ C=[
  ('konieczkowska_2024','https://doi.org/10.18150/3B7ZZS','https://doi.org/10.1038/s41598-024-59704-1','DSC under nitrogen; article Table 1'),
  ('du_2025','https://doi.org/10.5683/SP3/YFANDE','https://doi.org/10.3390/polym17233125','DSC, second heating half-height at 10 K/min under N2'),
  ('du_myrcene_2025', 'https://doi.org/10.5683/SP3/0ZYXDP', 'https://doi.org/10.1002/pi.6767', 'DSC second heating, 15 K/min under nitrogen, half-height analysis (TRIOS)'),
+ ('cowger_2024', 'https://doi.org/10.5281/zenodo.7772572', 'https://doi.org/10.1007/s00216-024-05127-w', 'HPU Polymer Kit 1.0 DSC (TRIOS); run parameters unavailable in public sample metadata'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}

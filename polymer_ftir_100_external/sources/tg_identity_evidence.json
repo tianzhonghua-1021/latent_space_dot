@@ -136,5 +136,20 @@
     "names": "Styrene; β-myrcene; 2-(acetoacetoxy)ethyl methacrylate",
     "locator": "https://doi.org/10.1002/pi.6767 / §§2–3, Tables 1–2 and Figure 3B",
     "note": "defined monomers and covalently distinct sequence architecture; not one periodic PSMILES"
+  },
+  "cowger_2024:PET1_HPU": {
+    "names": "Ethylene glycol; terephthalic acid",
+    "locator": "databasedata/library_metadata.csv / Number=PET1_HPU; https://doi.org/10.1007/s00216-024-05127-w, Sample preparation; independent HPU kit technical document: https://www.hpu.edu/cncs/cmdr/img/polymerkit1.0_marketingbrochure.pdf",
+    "note": "Two-ended repeat unit from explicit reference material identity; not a candidate material ID match."
+  },
+  "cowger_2024:ABS_HPU": {
+    "names": "Acrylonitrile; butadiene; styrene",
+    "locator": "databasedata/library_metadata.csv / Number=ABS_HPU; https://doi.org/10.1007/s00216-024-05127-w, Sample preparation; independent HPU kit technical document: https://www.hpu.edu/cncs/cmdr/img/polymerkit1.0_marketingbrochure.pdf",
+    "note": "Known named polymer constituents; no assigned unique ABS sequence or commercial additive formulation."
+  },
+  "cowger_2024:PS_HPU": {
+    "names": "Styrene",
+    "locator": "databasedata/library_metadata.csv / Number=PS_HPU; https://doi.org/10.1007/s00216-024-05127-w, Sample preparation; independent HPU kit technical document: https://www.hpu.edu/cncs/cmdr/img/polymerkit1.0_marketingbrochure.pdf",
+    "note": "Two-ended repeat unit from explicit reference material identity; not a candidate material ID match."
   }
 }

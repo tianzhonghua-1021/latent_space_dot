@@ -58,3 +58,5 @@
 - [固化 DOM-MVL](https://doi.org/10.6092/unibo/amsacta/8384)、[azo(HEMA-co-MMA)](https://doi.org/10.18150/3B7ZZS) 和 [PAM / AM-LA10](https://doi.org/10.5683/SP3/YFANDE) 已核对全谱、DSC 和单体。不计未固化物、PLLA 配比、NaOH 处理样或降解样。
 - [含硼酸酯的丙烯酸共聚物/网络](https://doi.org/10.5683/SP3/3L8ZKJ) 已读取 FTIR.tab（实际是 Excel）。P1-S-GM、P2-S-VP、P3-B-VP 和 N-S/N-X 有具名列、DSC 表可查。下轮核实 C13MA 是否单一明确分子、N-B1 R0 与 P3-B-VP 复制曲线冲突，并单独处理 CC BY-NC-ND 许可。
 - [T 型偶氮聚酰亚胺](https://doi.org/10.18150/IGOVBK) 有两条数值谱和同名 DSC 文件，但作者指出分子量低、呈低聚性质，暂未纳入。独立 [PI-2](https://doi.org/10.18150/ULOCAM) 的 Mw 约 6500，分散度 6.1，不能把它与同化学结构的高分子量 PI-1 算成两个。
+
+- [Cowger/HPU](https://doi.org/10.5281/zenodo.7772572)：数值 ATR plate 2 与原 DSC 热数据对应的 7 个材料已纳入（含改用有 Tg 的 PET 同号样）。同种聚合物的泡沫、纤维与颗粒不重复计，未转用不同试样的性能值。
