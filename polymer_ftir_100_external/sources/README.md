@@ -73,4 +73,6 @@
 
 - **Ura 等双酚 A 型聚碳酸酯纤维**：[数值数据](https://doi.org/10.5281/zenodo.23808798) CC BY 4.0。PC+ specimen 1 的全谱与 DSC 同编号；结构对应该研究使用的 [链结构图](https://doi.org/10.1021/acsnano.1c01437)。
 
-- **Bikiaris 等：PEAz 与线性 PLLA**：[论文](https://doi.org/10.1039/D5MA00014A)，[FTIR 与 DSC 源工作簿](https://doi.org/10.5281/zenodo.15235199)，CC BY 4.0。用纯 PLLA 的完整配对替换 Staiano 的旧线性对照；原始报告不混合标签。
+- **Ioannidis 等：PEAz 与线性 PLLA**：[论文](https://doi.org/10.1039/D5MA00014A)，[FTIR 与 DSC 源工作簿](https://doi.org/10.5281/zenodo.15235199)，CC BY 4.0。用纯 PLLA 的完整配对替换 Staiano 的旧线性对照；原始报告不混合标签。
+
+- **Lathira 等纯 PBS**：[实测数值红外](https://doi.org/10.5281/zenodo.15181676) CC BY 4.0，配[论文](https://doi.org/10.1002/pen.27203)原文报告的同一纯对照 DSC Tg（约 −35 °C）和 Tm（112.8 °C）。

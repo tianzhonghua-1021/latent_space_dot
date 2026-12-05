@@ -345,5 +345,10 @@
     "names": "Neat poly(L-lactide) (PLLA, as synthesized)",
     "locator": "https://doi.org/10.1039/D5MA00014A | Materials and Methods, Scheme 1 / Fig. 2 and neat rows of Table 2",
     "note": "Linear neat PLLA from ring-opening polymerization of L-lactide, no ethylene azelate, filler or modifying comonomer."
+  },
+  "lathira_pbs_2025:PBS": {
+    "names": "Succinic acid; 1,4-butanediol",
+    "locator": "https://doi.org/10.1002/pen.27203 | Section 2.3, neat PBS synthesis",
+    "note": "Neat linear PBS synthesized by melt polycondensation of succinic acid and 1,4-butanediol (published section 2.3). Not the physical PLA/PBS blend or the blocky PLA-co-PBS compatibilizer."
   }
 }
