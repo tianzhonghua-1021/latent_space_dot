@@ -1,0 +1,76 @@
+[
+  {
+    "key": "TPAE",
+    "name": "PA1012-b-PTMG thermoplastic polyamide elastomer",
+    "ftir_format": "zip_percent_t",
+    "source_sha256": "2479b2d2ad460cb6747ccdda8f1685c4d700ea2cf323ab68eceb0833db645e25",
+    "ftir_locator": "Supplementary material.zip / FTIR / 未浸泡处理的TPAE红外数据.csv; header confirms cm−1 and %T",
+    "pairing": "same untreated chemistry named in archive FTIR and GPC table, aliquot not independently matched",
+    "recipe": "PA1012 hard block with PTMG soft block; no unique repeat unit assigned.",
+    "extra_properties": [
+      {
+        "property": "Mn",
+        "value": 10805.0,
+        "unit": "g/mol",
+        "locator": "Supplementary material.zip / GPC / table-1785423660368.csv; TPAE Original",
+        "method": "gel permeation chromatography, archived table"
+      },
+      {
+        "property": "Mw",
+        "value": 42940.0,
+        "unit": "g/mol",
+        "locator": "Supplementary material.zip / GPC / table-1785423660368.csv; TPAE Original",
+        "method": "gel permeation chromatography, archived table"
+      },
+      {
+        "property": "Mz",
+        "value": 91663.0,
+        "unit": "g/mol",
+        "locator": "Supplementary material.zip / GPC / table-1785423660368.csv; TPAE Original",
+        "method": "gel permeation chromatography, archived table"
+      }
+    ],
+    "chemical_identity": "zeng:PA1012-b-PTMG",
+    "structure_level": "known block copolymer components; no unique periodic chain",
+    "file": "spectra.zip",
+    "archive_member": "TPAE.csv",
+    "spectrum_sha256": "115f76183a4d199371c6802f1a75a662c84aba9ed1d6c906a02a7eb0bf427901"
+  },
+  {
+    "key": "PA1012",
+    "name": "Neat polyamide 1012",
+    "ftir_format": "zip_percent_t",
+    "source_sha256": "2180311c8473538a3b637ecd2dbb8d4daf1e1ca4d1b6260837714bb204ffeabc",
+    "ftir_locator": "Supplementary material.zip / FTIR / 纯粒料红外.CSV; header confirms cm−1 and %T",
+    "pairing": "same untreated chemistry named in archive FTIR and GPC table, aliquot not independently matched",
+    "recipe": "Linear polyamide from 1,10-diaminodecane and dodecanedioic acid; untreated neat pellets.",
+    "extra_properties": [
+      {
+        "property": "Mn",
+        "value": 9822.0,
+        "unit": "g/mol",
+        "locator": "Supplementary material.zip / GPC / table-1785423660368.csv; PA1012 Original",
+        "method": "gel permeation chromatography, archived table"
+      },
+      {
+        "property": "Mw",
+        "value": 38881.0,
+        "unit": "g/mol",
+        "locator": "Supplementary material.zip / GPC / table-1785423660368.csv; PA1012 Original",
+        "method": "gel permeation chromatography, archived table"
+      },
+      {
+        "property": "Mz",
+        "value": 74190.0,
+        "unit": "g/mol",
+        "locator": "Supplementary material.zip / GPC / table-1785423660368.csv; PA1012 Original",
+        "method": "gel permeation chromatography, archived table"
+      }
+    ],
+    "smiles": "*NCCCCCCCCCCNC(=O)CCCCCCCCCCC(=O)*",
+    "file": "spectra.zip",
+    "archive_member": "PA1012.csv",
+    "spectrum_sha256": "93902ad8b9e3082b9527ef230a65327161dd4fa8095cc9af2b69ef082fa0dd26",
+    "exclude_instrument_edge_zeros": true
+  }
+]

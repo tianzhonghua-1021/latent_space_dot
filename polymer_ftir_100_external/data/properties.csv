@@ -45,3 +45,33 @@ schweng_2025:D-HCP-3,BET_surface_area,96,m2/g,https://doi.org/10.5281/zenodo.165
 perret_2021_pet:DR1,Tm,531.05,K,https://doi.org/10.17632/gx9mbxvnf2.2,https://doi.org/10.1016/j.dib.2021.107416,"Article Table 3, DR1, Tm=257.9 °C","DSC under N2, first heating, 10 K/min"
 morozov_2019:SHPPhNB,ionic_conductivity,0.014,mS/cm,https://doi.org/10.17632/wcx58k2rp2.1,https://doi.org/10.1016/j.dib.2019.104626,"Article Table 1, SPPhNB, 100%, 0.014 ± 0.0086 mS/cm","AC impedance, neat 83 µm membrane, 0.1 Hz–0.5 MHz, 5 mV, room temperature per Specifications Table"
 bhuyan_2023:DMAA-AMPSA-10kGy,swelling_equilibrium,26324.9,%,https://doi.org/10.17632/6f2cgkv86x.1,https://doi.org/10.3390/gels9050426,"Article section 2.1, Figs. 1–2, 10 kGy sample","Water equilibrium swelling, neutral pH, room temperature; percentage of dried gel weight, see article methods"
+cheng_2019:PyDPM-PMDA,Tg_DMA,746.15,K,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-PMDA; DMA column","DMA, 5 K/min under N2, 1 Hz; tan delta peak"
+cheng_2019:PyDPM-PMDA,Td5,518,degC,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-PMDA","TGA, 20 K/min under N2"
+cheng_2019:PyDPM-PMDA,Td10,556,degC,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-PMDA","TGA, 20 K/min under N2"
+cheng_2019:PyDPM-PMDA,tensile_modulus,3.8,GPa,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 5, PyDPM-PMDA",tensile test on polymer films
+cheng_2019:PyDPM-PMDA,tensile_strength,93.3,MPa,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 5, PyDPM-PMDA",tensile test on polymer films
+cheng_2019:PyDPM-BPDA,Tg,652.15,K,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-BPDA; DSC column (not DMA column)","DSC, second heating inflection/mid-transition, 5 K/min under N2"
+cheng_2019:PyDPM-BPDA,Tg_DMA,673.15,K,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-BPDA; DMA column","DMA, 5 K/min under N2, 1 Hz; tan delta peak"
+cheng_2019:PyDPM-BPDA,Td5,526,degC,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-BPDA","TGA, 20 K/min under N2"
+cheng_2019:PyDPM-BPDA,Td10,553,degC,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-BPDA","TGA, 20 K/min under N2"
+cheng_2019:PyDPM-BPDA,tensile_modulus,3.4,GPa,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 5, PyDPM-BPDA",tensile test on polymer films
+cheng_2019:PyDPM-BPDA,tensile_strength,85.8,MPa,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 5, PyDPM-BPDA",tensile test on polymer films
+cheng_2019:PyDPM-ODPA,Tg,610.15,K,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-ODPA; DSC column (not DMA column)","DSC, second heating inflection/mid-transition, 5 K/min under N2"
+cheng_2019:PyDPM-ODPA,Tg_DMA,632.15,K,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-ODPA; DMA column","DMA, 5 K/min under N2, 1 Hz; tan delta peak"
+cheng_2019:PyDPM-ODPA,Td5,476,degC,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-ODPA","TGA, 20 K/min under N2"
+cheng_2019:PyDPM-ODPA,Td10,501,degC,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-ODPA","TGA, 20 K/min under N2"
+cheng_2019:PyDPM-ODPA,tensile_modulus,3.3,GPa,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 5, PyDPM-ODPA",tensile test on polymer films
+cheng_2019:PyDPM-ODPA,tensile_strength,85.5,MPa,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 5, PyDPM-ODPA",tensile test on polymer films
+cheng_2019:PyDPM-6FDA,Tg,613.15,K,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-6FDA; DSC column (not DMA column)","DSC, second heating inflection/mid-transition, 5 K/min under N2"
+cheng_2019:PyDPM-6FDA,Tg_DMA,632.15,K,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-6FDA; DMA column","DMA, 5 K/min under N2, 1 Hz; tan delta peak"
+cheng_2019:PyDPM-6FDA,Td5,523,degC,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-6FDA","TGA, 20 K/min under N2"
+cheng_2019:PyDPM-6FDA,Td10,546,degC,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 3, PyDPM-6FDA","TGA, 20 K/min under N2"
+cheng_2019:PyDPM-6FDA,tensile_modulus,3.6,GPa,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 5, PyDPM-6FDA",tensile test on polymer films
+cheng_2019:PyDPM-6FDA,tensile_strength,82.1,MPa,https://doi.org/10.5061/dryad.7q704rn,https://doi.org/10.1098/rsos.190196,"Article Table 5, PyDPM-6FDA",tensile test on polymer films
+zeng_2026:TPAE,Mn,10805.0,g/mol,https://doi.org/10.17632/bh85967jdz.1,,Supplementary material.zip / GPC / table-1785423660368.csv; TPAE Original,"gel permeation chromatography, archived table"
+zeng_2026:TPAE,Mw,42940.0,g/mol,https://doi.org/10.17632/bh85967jdz.1,,Supplementary material.zip / GPC / table-1785423660368.csv; TPAE Original,"gel permeation chromatography, archived table"
+zeng_2026:TPAE,Mz,91663.0,g/mol,https://doi.org/10.17632/bh85967jdz.1,,Supplementary material.zip / GPC / table-1785423660368.csv; TPAE Original,"gel permeation chromatography, archived table"
+zeng_2026:PA1012,Mn,9822.0,g/mol,https://doi.org/10.17632/bh85967jdz.1,,Supplementary material.zip / GPC / table-1785423660368.csv; PA1012 Original,"gel permeation chromatography, archived table"
+zeng_2026:PA1012,Mw,38881.0,g/mol,https://doi.org/10.17632/bh85967jdz.1,,Supplementary material.zip / GPC / table-1785423660368.csv; PA1012 Original,"gel permeation chromatography, archived table"
+zeng_2026:PA1012,Mz,74190.0,g/mol,https://doi.org/10.17632/bh85967jdz.1,,Supplementary material.zip / GPC / table-1785423660368.csv; PA1012 Original,"gel permeation chromatography, archived table"
+anisko_2025:LDPE-SBC-818-0,oxidation_induction_time,5.2,min,https://doi.org/10.5281/zenodo.18946029,https://doi.org/10.1021/acsomega.5c00636,"Article Table 3, LDPE SBC 818, OIT 190 °C, 5.2 ± 0.1 min","DSC isothermal 190 °C, change from nitrogen to oxygen; sample not aged prior to measurement"

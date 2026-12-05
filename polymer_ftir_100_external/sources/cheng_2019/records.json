@@ -1,0 +1,214 @@
+[
+  {
+    "key": "PyDPM-PMDA",
+    "name": "Pyridine-containing polyimide PyDPM-PMDA",
+    "chemical_identity": "cheng:PyDPM+PMDA",
+    "structure_level": "known diamine and dianhydride, repeat-unit SMILES not encoded",
+    "ftir_format": "zip_numeric_ir",
+    "ftir_locator": "data.rar / data/ATR FTIR-PIs.xlsx / Sheet1 columns A:B, heading PyDPM-PMDA; article Figure 3",
+    "source_sha256": "d65f926bed1863c60600df49af018570e81a8f447bf53946659bd0aac6400f63",
+    "pairing": "same named one-step polyimide chemistry and film, spectrum and thermal/film property tables; not same physical specimen",
+    "recipe": "Same PyDPM diamine and different dianhydride PMDA; single original series; PMDA made by two-step route not counted again.",
+    "tg_C": null,
+    "tg_locator": "Article Table 3, PyDPM-PMDA; DSC column (not DMA column)",
+    "extra_properties": [
+      {
+        "property": "Tg_DMA",
+        "value": 746.15,
+        "unit": "K",
+        "locator": "Article Table 3, PyDPM-PMDA; DMA column",
+        "method": "DMA, 5 K/min under N2, 1 Hz; tan delta peak"
+      },
+      {
+        "property": "Td5",
+        "value": 518,
+        "unit": "degC",
+        "locator": "Article Table 3, PyDPM-PMDA",
+        "method": "TGA, 20 K/min under N2"
+      },
+      {
+        "property": "Td10",
+        "value": 556,
+        "unit": "degC",
+        "locator": "Article Table 3, PyDPM-PMDA",
+        "method": "TGA, 20 K/min under N2"
+      },
+      {
+        "property": "tensile_modulus",
+        "value": 3.8,
+        "unit": "GPa",
+        "locator": "Article Table 5, PyDPM-PMDA",
+        "method": "tensile test on polymer films"
+      },
+      {
+        "property": "tensile_strength",
+        "value": 93.3,
+        "unit": "MPa",
+        "locator": "Article Table 5, PyDPM-PMDA",
+        "method": "tensile test on polymer films"
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "PyDPM-PMDA.csv",
+    "spectrum_sha256": "ce474bd54180bab338443cf42817fa1fcd6fa63a6fbc476c502aa2f43656c3b7"
+  },
+  {
+    "key": "PyDPM-BPDA",
+    "name": "Pyridine-containing polyimide PyDPM-BPDA",
+    "chemical_identity": "cheng:PyDPM+BPDA",
+    "structure_level": "known diamine and dianhydride, repeat-unit SMILES not encoded",
+    "ftir_format": "zip_numeric_ir",
+    "ftir_locator": "data.rar / data/ATR FTIR-PIs.xlsx / Sheet1 columns D:E, heading PyDPM-BPDA; article Figure 3",
+    "source_sha256": "d65f926bed1863c60600df49af018570e81a8f447bf53946659bd0aac6400f63",
+    "pairing": "same named one-step polyimide chemistry and film, spectrum and thermal/film property tables; not same physical specimen",
+    "recipe": "Same PyDPM diamine and different dianhydride BPDA; single original series; PMDA made by two-step route not counted again.",
+    "tg_C": 379,
+    "tg_locator": "Article Table 3, PyDPM-BPDA; DSC column (not DMA column)",
+    "extra_properties": [
+      {
+        "property": "Tg_DMA",
+        "value": 673.15,
+        "unit": "K",
+        "locator": "Article Table 3, PyDPM-BPDA; DMA column",
+        "method": "DMA, 5 K/min under N2, 1 Hz; tan delta peak"
+      },
+      {
+        "property": "Td5",
+        "value": 526,
+        "unit": "degC",
+        "locator": "Article Table 3, PyDPM-BPDA",
+        "method": "TGA, 20 K/min under N2"
+      },
+      {
+        "property": "Td10",
+        "value": 553,
+        "unit": "degC",
+        "locator": "Article Table 3, PyDPM-BPDA",
+        "method": "TGA, 20 K/min under N2"
+      },
+      {
+        "property": "tensile_modulus",
+        "value": 3.4,
+        "unit": "GPa",
+        "locator": "Article Table 5, PyDPM-BPDA",
+        "method": "tensile test on polymer films"
+      },
+      {
+        "property": "tensile_strength",
+        "value": 85.8,
+        "unit": "MPa",
+        "locator": "Article Table 5, PyDPM-BPDA",
+        "method": "tensile test on polymer films"
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "PyDPM-BPDA.csv",
+    "spectrum_sha256": "9f911beadf526c7aa86aed3e4681d22365f29df3b31086e334cae75420b35deb"
+  },
+  {
+    "key": "PyDPM-ODPA",
+    "name": "Pyridine-containing polyimide PyDPM-ODPA",
+    "chemical_identity": "cheng:PyDPM+ODPA",
+    "structure_level": "known diamine and dianhydride, repeat-unit SMILES not encoded",
+    "ftir_format": "zip_numeric_ir",
+    "ftir_locator": "data.rar / data/ATR FTIR-PIs.xlsx / Sheet1 columns G:H, heading PyDPM-ODPA; article Figure 3",
+    "source_sha256": "d65f926bed1863c60600df49af018570e81a8f447bf53946659bd0aac6400f63",
+    "pairing": "same named one-step polyimide chemistry and film, spectrum and thermal/film property tables; not same physical specimen",
+    "recipe": "Same PyDPM diamine and different dianhydride ODPA; single original series; PMDA made by two-step route not counted again.",
+    "tg_C": 337,
+    "tg_locator": "Article Table 3, PyDPM-ODPA; DSC column (not DMA column)",
+    "extra_properties": [
+      {
+        "property": "Tg_DMA",
+        "value": 632.15,
+        "unit": "K",
+        "locator": "Article Table 3, PyDPM-ODPA; DMA column",
+        "method": "DMA, 5 K/min under N2, 1 Hz; tan delta peak"
+      },
+      {
+        "property": "Td5",
+        "value": 476,
+        "unit": "degC",
+        "locator": "Article Table 3, PyDPM-ODPA",
+        "method": "TGA, 20 K/min under N2"
+      },
+      {
+        "property": "Td10",
+        "value": 501,
+        "unit": "degC",
+        "locator": "Article Table 3, PyDPM-ODPA",
+        "method": "TGA, 20 K/min under N2"
+      },
+      {
+        "property": "tensile_modulus",
+        "value": 3.3,
+        "unit": "GPa",
+        "locator": "Article Table 5, PyDPM-ODPA",
+        "method": "tensile test on polymer films"
+      },
+      {
+        "property": "tensile_strength",
+        "value": 85.5,
+        "unit": "MPa",
+        "locator": "Article Table 5, PyDPM-ODPA",
+        "method": "tensile test on polymer films"
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "PyDPM-ODPA.csv",
+    "spectrum_sha256": "896c85b56b712b6c450c093b3731b786a1e900b7f7a6c0acec5d34605c16f70b"
+  },
+  {
+    "key": "PyDPM-6FDA",
+    "name": "Pyridine-containing polyimide PyDPM-6FDA",
+    "chemical_identity": "cheng:PyDPM+6FDA",
+    "structure_level": "known diamine and dianhydride, repeat-unit SMILES not encoded",
+    "ftir_format": "zip_numeric_ir",
+    "ftir_locator": "data.rar / data/ATR FTIR-PIs.xlsx / Sheet1 columns J:K, heading PyDPM-6FDA; article Figure 3",
+    "source_sha256": "d65f926bed1863c60600df49af018570e81a8f447bf53946659bd0aac6400f63",
+    "pairing": "same named one-step polyimide chemistry and film, spectrum and thermal/film property tables; not same physical specimen",
+    "recipe": "Same PyDPM diamine and different dianhydride 6FDA; single original series; PMDA made by two-step route not counted again.",
+    "tg_C": 340,
+    "tg_locator": "Article Table 3, PyDPM-6FDA; DSC column (not DMA column)",
+    "extra_properties": [
+      {
+        "property": "Tg_DMA",
+        "value": 632.15,
+        "unit": "K",
+        "locator": "Article Table 3, PyDPM-6FDA; DMA column",
+        "method": "DMA, 5 K/min under N2, 1 Hz; tan delta peak"
+      },
+      {
+        "property": "Td5",
+        "value": 523,
+        "unit": "degC",
+        "locator": "Article Table 3, PyDPM-6FDA",
+        "method": "TGA, 20 K/min under N2"
+      },
+      {
+        "property": "Td10",
+        "value": 546,
+        "unit": "degC",
+        "locator": "Article Table 3, PyDPM-6FDA",
+        "method": "TGA, 20 K/min under N2"
+      },
+      {
+        "property": "tensile_modulus",
+        "value": 3.6,
+        "unit": "GPa",
+        "locator": "Article Table 5, PyDPM-6FDA",
+        "method": "tensile test on polymer films"
+      },
+      {
+        "property": "tensile_strength",
+        "value": 82.1,
+        "unit": "MPa",
+        "locator": "Article Table 5, PyDPM-6FDA",
+        "method": "tensile test on polymer films"
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "PyDPM-6FDA.csv",
+    "spectrum_sha256": "3d0a7f8dfd3fe493287d4770f4f2b43bd9fe3fdd212404aa5fd428be1e3e4d8c"
+  }
+]

@@ -1,6 +1,6 @@
 # Polymer FTIR 100 External｜仅外部聚合物
 
-**进度：36/100，Bath = 0。** 这是正在收集的数据，不是已经达到 100，也不构成外部预测性能验证。
+**进度：43/100，Bath = 0。** 这是正在收集的数据，不是已经达到 100，也不构成外部预测性能验证。
 
 | 外部研究 | 已入库 | 核对了什么 |
 |---|---:|---|
@@ -14,19 +14,21 @@
 | [Kulyabin 等](https://doi.org/10.1002/anie.202521838) | 1 | 线性 PHMB；归档的红外图明确把 PHMB 连接到 PK411-1 数值谱，和论文表 5 的 Tg、Tm、Td5 配对 |
 | [Saini 等](https://doi.org/10.1021/acssuschemeng.5c00886) | 1 | 乙二醇聚酯醚 G80，数值 ATR 光谱与同编号的实测 DSC Tg |
 | [Lozano Perez 等](https://doi.org/10.1002/anie.202525705) | 3 | 丁腈橡胶原料，以及分别引入伯胺和羟基的两种共价改性产物。实测 FTIR 和论文 TGA 起始分解温度一一配对。不把不同反应条件或同种橡胶制品另算 |
-
 | [Schweng 等](https://doi.org/10.1039/D5GC03906A) | 2 | 两种芳香单体分别形成的超交联网络；原始 FTIR 和论文表 1 的氮吸附 BET 比表面积按编号配对。同一种网络只留一个样品 |
 | [Perret 等](https://doi.org/10.1016/j.dib.2021.107416) | 1 | PET 的同编号 DR1 有原始 ATR-FTIR 和 DSC 熔点；这是独立测量，不使用 Bath 光谱 |
 | [Morozov 等](https://doi.org/10.1016/j.dib.2019.104626) | 1 | 磺化氢化聚(5-苯基降冰片烯)的实测红外，配纯聚合物膜离子电导率；换反离子不当成新骨架 |
 | [Bhuyan 等](https://doi.org/10.3390/gels9050426) | 1 | DMAA–AMPSA 共价交联凝胶；数值谱与论文的凝胶峰位吻合，配同配方代表样的平衡吸水率。不是同一块试件逐片核验 |
+| [Cheng 等](https://doi.org/10.1098/rsos.190196) | 4 | 保持同一种含吡啶二胺，分别换四种二酸酐；原始数值 ATR 与论文分解温度、拉伸数据按编号配对。其中 3 种有 DSC Tg，4 种有 DMA Tg |
+| [Zeng 和 Luo](https://doi.org/10.17632/bh85967jdz.1) | 2 | 未处理的聚酰胺 PA1012 和含 PA1012、PTMG 两种链段的嵌段聚合物；两条数值谱各自配实测分子量。不计酸浸前后差异 |
+| [Aniśko-Michalak 等](https://doi.org/10.1021/acsomega.5c00636) | 1 | 一种未老化低密度聚乙烯；原始实测光谱和同牌号氧化诱导时间配对。不把不同牌号和老化条件算成新材料 |
 
 ## 纳入与使用
 
 - 必须有可读取的**实测数值谱**、可核对的聚合物身份、至少一项独立测得的物性，且文件和性质能回到具体样品或材料。原图截取、模拟谱、未知塑料类名、干扰物与重复扫描都不计数。
 - 线性聚合物去立体、规范化重复单元去重；交联网络按有文献结构依据的单体／交联组分组合去重。改变用量、牌号或处理条件，不自动成为新的聚合物。配对等级说明能对到哪里，不暗示逐片试样配对。
 - [材料表](data/materials.csv) · [谱目录与哈希](data/spectra.csv) · [物性及原表定位](data/properties.csv) · [数据验收](data/audit.json) · [出处和许可](sources/README.md)。
-- 21 种有实测 DSC Tg，另有按 TGA 数据单独保存的分解温度。**不同性质不混成一个预测目标。** 17 种有明确的重复单元；目前只有 PEF、PBF 已用原流程生成 RDKit、预训练 Polymer 和 N1/N3/N5 Chain。新入库的线性聚酯可以再生成这三类描述，不把尚未计算和无法定义混为一谈。也不为天然异质木质素或交联网络编造一条代表链。
-- 不把不同论文的测量设置默认当成一致。建模时按研究和化学体系分组，先做训练侧归一化、选轴、补缺，再看留出研究的结果；也不在 36 条上报告泛化 R²。
+- 24 种有实测 DSC Tg，另有 4 种有用机械振动测得的 Tg（其中 3 种同时测了 DSC Tg），两种测试方法分列；分解温度也单独保存。**不同性质不混成一个预测目标。** 18 种有明确的重复单元；目前只有 PEF、PBF 已用原流程生成 RDKit、预训练 Polymer 和 N1/N3/N5 Chain。新入库的线性聚酯可以再生成这三类描述，不把尚未计算和无法定义混为一谈。也不为天然异质木质素或交联网络编造一条代表链。
+- 不把不同论文的测量设置默认当成一致。建模时按研究和化学体系分组，先做训练侧归一化、选轴、补缺，再看留出研究的结果；也不在 43 条上报告泛化 R²。
 
 ## 生成分析数组
 
@@ -35,7 +37,7 @@ python -m pip install -r polymer_ftir_100_external/requirements.txt
 python polymer_ftir_100_external/build_dataset.py
 ```
 
-`data/features.npz` 是一个简单的 NumPy 数据包（`polymer_id` 对齐各表）：全谱是在原始测量范围内插值的 641 维公共波数网格，细谱是 10 段 × 9 个局部描述量。原文件已提供波数轴，因此读取已有波数/强度，不重复做傅里叶变换。Pellis、Kulyabin、Saini、Lozano Perez 和 Bhuyan 的原谱为透过率百分比，特征生成时用 −log₁₀(%T/100) 转成吸光度，归档的原始谱保持不变。`rdkit`、`polymer` 和 `chain` 无法定义的行保留 NaN。原始 SPA 读取使用 [SpectroChemPy OMNIC Reader](https://github.com/spectrochempy/spectrochempy-omnic)。
+`data/features.npz` 是一个简单的 NumPy 数据包（`polymer_id` 对齐各表）：全谱是在原始测量范围内插值的 641 维公共波数网格，细谱是 10 段 × 9 个局部描述量。原文件已提供波数轴，因此读取已有波数/强度，不重复做傅里叶变换。Pellis、Kulyabin、Saini、Lozano Perez、Bhuyan 和 Zeng 的原谱为透过率百分比，特征生成时用 −log₁₀(%T/100) 转成吸光度，保留源波数和强度数值。Cheng 的工作簿列头与曲线方向不一致，保留源强度，不擅自做透过率换算。`rdkit`、`polymer` 和 `chain` 无法定义的行保留 NaN。原始 SPA 读取使用 [SpectroChemPy OMNIC Reader](https://github.com/spectrochempy/spectrochempy-omnic)。
 
 ## 下一批先查什么
 

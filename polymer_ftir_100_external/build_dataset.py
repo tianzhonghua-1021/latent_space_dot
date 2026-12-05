@@ -22,7 +22,10 @@ C=[
  ('schweng_2025','https://doi.org/10.5281/zenodo.16572485','https://doi.org/10.1039/D5GC03906A','DSC'),
  ('perret_2021_pet','https://doi.org/10.17632/gx9mbxvnf2.2','https://doi.org/10.1016/j.dib.2021.107416','DSC under N2, first heating, 10 K/min'),
  ('morozov_2019','https://doi.org/10.17632/wcx58k2rp2.1','https://doi.org/10.1016/j.dib.2019.104626','DSC'),
- ('bhuyan_2023','https://doi.org/10.17632/6f2cgkv86x.1','https://doi.org/10.3390/gels9050426','DSC')
+ ('bhuyan_2023','https://doi.org/10.17632/6f2cgkv86x.1','https://doi.org/10.3390/gels9050426','DSC'),
+ ('cheng_2019','https://doi.org/10.5061/dryad.7q704rn','https://doi.org/10.1098/rsos.190196','DSC, second heating inflection/mid-transition, 5 K/min under N2'),
+ ('zeng_2026','https://doi.org/10.17632/bh85967jdz.1','','not applicable'),
+ ('anisko_2025','https://doi.org/10.5281/zenodo.18946029','https://doi.org/10.1021/acsomega.5c00636','DSC')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
@@ -41,6 +44,23 @@ def spectrum(path, record):
             raise ValueError('Nonpositive transmittance cannot convert to absorbance')
         a[:,1]=-np.log10(a[:,1]/100.)
         unit='absorbance (dimensionless), converted from archived %T'
+    elif record.get('ftir_format') in ('zip_numeric_ir','zip_abs_csv','zip_percent_t'):
+        with zipfile.ZipFile(path) as z:
+            b=z.read(record['archive_member'])
+        if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:
+            raise ValueError('Numeric spectrum export changed')
+        a=np.loadtxt(b.decode('ascii').splitlines(),delimiter=',')
+        unit='absorbance (dimensionless)'
+        if record['ftir_format']=='zip_percent_t':
+            invalid=a[:,1]<=0
+            if invalid.any():
+                if not record.get('exclude_instrument_edge_zeros') or not (a[invalid,1]==0).all() or np.any((a[invalid,0]>=GRID[0]) & (a[invalid,0]<=GRID[-1])):
+                    raise ValueError('Nonpositive percent transmittance')
+                a=a[~invalid]
+            a[:,1]=-np.log10(a[:,1]/100.)
+            unit='absorbance (dimensionless), converted from archived %T'
+        elif record['ftir_format']=='zip_numeric_ir':
+            unit='intensity, as archived; workbook units ambiguous'
     elif record.get('ftir_format')=='shimadzu_txt_t':
         b=path.read_bytes()
         if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:

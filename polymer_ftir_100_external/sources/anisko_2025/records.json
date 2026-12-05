@@ -1,0 +1,25 @@
+[
+  {
+    "key": "LDPE-SBC-818-0",
+    "name": "Unaged bio-based low-density polyethylene, LDPE-SBC-818",
+    "chemical_identity": "anisko:branched-low-density-polyethylene",
+    "structure_level": "branched polyethylene, no unique chain topology",
+    "ftir_format": "zip_abs_csv",
+    "source_sha256": "c91dadf46fd5bf0a02ae1375b1a62e3e69cc37ac867378e60ce5182bfea9d00d",
+    "ftir_locator": "FTIR_spectra.zip / FTIR_spectra_LDPE-SBC-818_0_2.txt (unaltered numeric series exported; repeat 2), sample time code 0",
+    "pairing": "same unaged grade in numerical spectrum and article Table 3; separate specimens/replicates",
+    "recipe": "Representative unaged low-density polyethylene; neither alternative grade nor thermally aged repeats are counted.",
+    "extra_properties": [
+      {
+        "property": "oxidation_induction_time",
+        "value": 5.2,
+        "unit": "min",
+        "locator": "Article Table 3, LDPE SBC 818, OIT 190 °C, 5.2 ± 0.1 min",
+        "method": "DSC isothermal 190 °C, change from nitrogen to oxygen; sample not aged prior to measurement"
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "LDPE-SBC-818-0.csv",
+    "spectrum_sha256": "07e5d22063b529e0053f7740b106b442c0156dc88efb4d41b8fd812fd8109795"
+  }
+]
