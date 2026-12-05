@@ -46,3 +46,9 @@
 - [Karnaukh 和 Xie 的光致嵌段共聚物](https://doi.org/10.5061/dryad.1vhhmgr4r)、[点击化学聚合物网络](https://doi.org/10.5061/dryad.5x69p8d1v)：已查官方文件清单，尚未成功取得可读原谱，未计。
 - [NIST 动态键聚乙烯](https://data.nist.gov/od/id/mds2-3501)，论文 [Centellas 等](https://doi.org/10.1021/jacs.5c13586)：归档有 ATR-FTIR、DSC、结构与多项属性，优先审样品和连接键。只改相同连接元件间距或聚乙烯链长不自动算新聚合物。
 - [Hanulikova 橡胶纳米复合物](https://doi.org/10.5281/zenodo.13912495)：下载成功。论文原料为天然橡胶与 NBR 混合硫化，并另加加工助剂/填料；不当作独立纯聚合物计数。
+
+### 面向 31 条严格三项交集继续查
+
+- 已取得 [Lozano Perez 橡胶支持件](https://pmc-oa-opendata.s3.amazonaws.com/PMC13110760.1/ANIE-65-e25705-s001.docx) 和 [Pellis 聚酯补表](https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx)，六条已有聚合物补入 Tg 子集。Pellis 数字文件的 R31B/R32A 归属冲突还存在：对照论文 Figure S10 的整条形状最吻合的原始文件是编号 R32A，然而热分析表把 2,6-BHMP adipate 编为 R31A/B；不能证明哪一个批次，未纳入。
+- 已取得 [Kulyabin 含二硫键聚酰胺](https://doi.org/10.17630/b07996e5-71c7-4c7d-a9c2-f39fc07172ca) 的 PA‑2/PS‑2 数值谱与 Tg。商业二聚二胺组分不确定，不计严格交集。
+- [CHIPS-AWACKSM 官方档案](https://pages.nist.gov/CHIPS-AWACKSM-data/) 可优先查已知 DGEBA/DGEBF 和 DETDA 等固化物有无同状态的全谱与 DSC Tg。商业未公开配方、原料未反应时的谱、只有固化动力学的记录均不计。其他候选：Mendeley `d2k394wjfb` 环氧原始数据与 `wybdsgd59r` 改性聚酮。本轮未拿到归档原文件，尚未计数。

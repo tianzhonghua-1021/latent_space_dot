@@ -18,7 +18,10 @@
     "file": "NBR- Starting Material.txt",
     "ftir_locator": "Raw Data NBR/FT-IR/NBR- Starting Material.txt",
     "ftir_format": "shimadzu_txt_t",
-    "spectrum_sha256": "36578f95dd613f1a73db87812b5ce3c5e68014c844d5630c82041918c041b271"
+    "spectrum_sha256": "36578f95dd613f1a73db87812b5ce3c5e68014c844d5630c82041918c041b271",
+    "tg_C": -16.5,
+    "tg_locator": "Supplementary Information Figure S7, commercial starting material, FTIR Fig. S4; https://pmc-oa-opendata.s3.amazonaws.com/PMC13110760.1/ANIE-65-e25705-s001.docx",
+    "tg_source_sha256": "dc62c4ca931cbde3abc1cdce8f9d7adb904d5e5b87e8c39c52f63ef5f7b50d81"
   },
   {
     "key": "NBR-NH2",
@@ -39,7 +42,10 @@
     "file": "Table 1- Entry 2.txt",
     "ftir_locator": "Raw Data NBR/FT-IR/Table 1- Entry 2.txt",
     "ftir_format": "shimadzu_txt_t",
-    "spectrum_sha256": "29868503e59c3dce74e8a6b2e31383fbeb52f3ab7bffbd7c0c37a74150c19338"
+    "spectrum_sha256": "29868503e59c3dce74e8a6b2e31383fbeb52f3ab7bffbd7c0c37a74150c19338",
+    "tg_C": -4.2,
+    "tg_locator": "Supplementary Information Figure S21, polyamine Table S2 entry 2, FTIR Fig. S19; https://pmc-oa-opendata.s3.amazonaws.com/PMC13110760.1/ANIE-65-e25705-s001.docx",
+    "tg_source_sha256": "dc62c4ca931cbde3abc1cdce8f9d7adb904d5e5b87e8c39c52f63ef5f7b50d81"
   },
   {
     "key": "NBR-OH",
@@ -60,6 +66,9 @@
     "file": "Table 2- Entry 3.txt",
     "ftir_locator": "Raw Data NBR/FT-IR/Table 2- Entry 3.txt",
     "ftir_format": "shimadzu_txt_t",
-    "spectrum_sha256": "4663a2cffdc533a724bbcefcf2f484859bfdfca9d8242f6dabefb1d416b5720b"
+    "spectrum_sha256": "4663a2cffdc533a724bbcefcf2f484859bfdfca9d8242f6dabefb1d416b5720b",
+    "tg_C": -12.9,
+    "tg_locator": "Supplementary Information Figure S69, polyol Table S4 entry 3, FTIR Fig. S66; https://pmc-oa-opendata.s3.amazonaws.com/PMC13110760.1/ANIE-65-e25705-s001.docx",
+    "tg_source_sha256": "dc62c4ca931cbde3abc1cdce8f9d7adb904d5e5b87e8c39c52f63ef5f7b50d81"
   }
 ]

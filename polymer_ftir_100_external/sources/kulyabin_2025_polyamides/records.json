@@ -1,0 +1,32 @@
+[
+  {
+    "key": "PA-2",
+    "name": "Semirenewable sebacate polyamide (PA-2)",
+    "chemical_identity": "kulyabin:priamine-1075:sebacate",
+    "structure_level": "known named reactants including commercial C36 dimer diamine mixture; no single repeat-unit SMILES",
+    "recipe": "Representative of this diacid chemistry using Priamine 1075; alternative Priamine 1074 grade not counted.",
+    "file": "PA-2.txt",
+    "ftir_format": "shimadzu_txt_t",
+    "spectrum_sha256": "215ab6af7b1f68bad02fe084baaf28154eb3fb18cc0b74a17561db240d377abb",
+    "ftir_locator": "Data for SS Polyamide Paper/IR/PA-2.txt",
+    "pairing": "same archive sample ID and article Table 1; Figure 1 also explicitly pairs PA-2 and PS-2 spectra and DSC",
+    "tg_C": -9,
+    "tg_locator": "Article Table 1, PA-2",
+    "extra_properties": []
+  },
+  {
+    "key": "PS-2",
+    "name": "Semirenewable dithiodibutyrate polyamide (PS-2)",
+    "chemical_identity": "kulyabin:priamine-1075:dithiodibutyrate",
+    "structure_level": "known named reactants including commercial C36 dimer diamine mixture; no single repeat-unit SMILES",
+    "recipe": "Representative of this diacid chemistry using Priamine 1075; alternative Priamine 1074 grade not counted.",
+    "file": "PS-2.txt",
+    "ftir_format": "shimadzu_txt_t",
+    "spectrum_sha256": "e0ab240bfb73d2827c7a18e9a178f30156b5d50f1c6e08c687f3afc143b3896d",
+    "ftir_locator": "Data for SS Polyamide Paper/IR/PS-2.txt",
+    "pairing": "same archive sample ID and article Table 1; Figure 1 also explicitly pairs PA-2 and PS-2 spectra and DSC",
+    "tg_C": -12,
+    "tg_locator": "Article Table 1, PS-2",
+    "extra_properties": []
+  }
+]

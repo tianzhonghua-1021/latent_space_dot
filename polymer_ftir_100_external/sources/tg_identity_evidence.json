@@ -79,5 +79,32 @@
     "names": "1,4-butanediol; adipic acid; terephthalic acid; thiophene-2,5-dicarboxylic acid",
     "locator": "Materials description and archive index 10; https://doi.org/10.17632/bgsfv5w7sr.1",
     "note": "The 50% refers to aromatic-acid feed, not repeat-unit sequence or a measured incorporation fraction."
+  },
+  "lozano_2026:NBR": {
+    "names": "acrylonitrile; 1,3-butadiene",
+    "locator": "Article and supporting Figures S4/S7; https://doi.org/10.1002/anie.202525705",
+    "note": "original nitrile-butadiene copolymer"
+  },
+  "lozano_2026:NBR-NH2": {
+    "names": "acrylonitrile; 1,3-butadiene",
+    "locator": "Article and supporting Figures S19/S21; https://doi.org/10.1002/anie.202525705",
+    "note": "defined post-polymer covalent modification: nitrile converted to a primary amine, partial microstructure not represented as a unique sequence"
+  },
+  "lozano_2026:NBR-OH": {
+    "names": "acrylonitrile; 1,3-butadiene",
+    "locator": "Article and supporting Figures S66/S69; https://doi.org/10.1002/anie.202525705",
+    "note": "defined post-polymer covalent modification: nitrile-derived groups converted to primary alcohols, residual functionalities as characterized by authors"
+  },
+  "kulyabin_2025_polyamides:PA-2": {
+    "names": "sebacic acid; Priamine 1075 (C36 dimer diamine mixture)",
+    "locator": "Article Table 1, Figure 1; https://doi.org/10.1021/acs.macromol.5c02730",
+    "note": "Commercial dimer diamine mixture, no one exact monomer SMILES; counts toward named feedstocks only.",
+    "named_polymeric_precursor_only": true
+  },
+  "kulyabin_2025_polyamides:PS-2": {
+    "names": "4,4′-dithiodibutyric acid; Priamine 1075 (C36 dimer diamine mixture)",
+    "locator": "Article Table 1, Figure 1; https://doi.org/10.1021/acs.macromol.5c02730",
+    "note": "Commercial dimer diamine mixture, no one exact monomer SMILES; counts toward named feedstocks only.",
+    "named_polymeric_precursor_only": true
   }
 }

@@ -10,8 +10,8 @@
     "spectrum_sha256": "2a68250f88a6271065c3fec3887132ab986b3e02e3c4c7594d1d9bf117e61d9d",
     "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
     "recipe": "Aromatic diol 1,3-BHMB; succinate linkage; DMS feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": -4,
-    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "tg_C": -3,
+    "tg_locator": "Supplementary Table 2, exact batch BD1B; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
     "extra_properties": [
       {
         "property": "Td50",
@@ -37,7 +37,9 @@
           ]
         ]
       }
-    ]
+    ],
+    "tg_audit_note": "Existing study-level Tg -4 °C; exact-batch Supplementary Table 2 reports -3 °C. Use explicit batch reading. Audit the discrepancy before comparing with pooled article values.",
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   },
   {
     "key": "BD2B",
@@ -50,8 +52,8 @@
     "spectrum_sha256": "6964baa2c2b570988cbda4d41d132fd8d17e95919f875a228af635826d97e5c8",
     "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
     "recipe": "Aromatic diol 1,3-BHMB; adipate linkage; DMA feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": null,
-    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "tg_C": -31,
+    "tg_locator": "Supplementary Table 2, exact batch BD2B; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
     "extra_properties": [
       {
         "property": "Td50",
@@ -77,7 +79,8 @@
           ]
         ]
       }
-    ]
+    ],
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   },
   {
     "key": "BD3A",
@@ -90,8 +93,8 @@
     "spectrum_sha256": "2c7c00627505e1e8fe8f8ed86726a94f77a31ced57301e1cb3fed3502374f3b5",
     "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
     "recipe": "Aromatic diol 1,3-BHMB; sebacate linkage; DMSe feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": -52,
-    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "tg_C": -51,
+    "tg_locator": "Supplementary Table 2, exact batch BD3A; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
     "extra_properties": [
       {
         "property": "Td50",
@@ -117,7 +120,9 @@
           ]
         ]
       }
-    ]
+    ],
+    "tg_audit_note": "Existing study-level Tg -52 °C; exact-batch Supplementary Table 2 reports -51 °C. Use explicit batch reading. Audit the discrepancy before comparing with pooled article values.",
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   },
   {
     "key": "BE1B",
@@ -250,8 +255,8 @@
     "spectrum_sha256": "b35a01e8a3c09f0a72343842cb0a57a433be2ab30ac5f3f4d92f3de94ea57836",
     "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
     "recipe": "Aromatic diol 1,4-BHMB; succinate linkage; DMS feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": null,
-    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "tg_C": 2,
+    "tg_locator": "Supplementary Table 2, exact batch BM1B; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
     "extra_properties": [
       {
         "property": "Td50",
@@ -277,7 +282,8 @@
           ]
         ]
       }
-    ]
+    ],
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   },
   {
     "key": "BM2A",
@@ -290,8 +296,8 @@
     "spectrum_sha256": "54f97931fa5ddd8b71e1069894efa44501bbd0924441c49fd549a3a58db4d597",
     "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
     "recipe": "Aromatic diol 1,4-BHMB; adipate linkage; DMA feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": null,
-    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
+    "tg_C": -20,
+    "tg_locator": "Supplementary Table 2, exact batch BM2A; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
     "extra_properties": [
       {
         "property": "Td50",
@@ -317,7 +323,8 @@
           ]
         ]
       }
-    ]
+    ],
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   },
   {
     "key": "BF1B",
@@ -330,8 +337,8 @@
     "spectrum_sha256": "c5d5ac04b637d251575704eaf88166061a47b02dfe06478c8be48440600791db",
     "pairing": "same archived batch identifier for FTIR and TGA; reported Tg where available is at material level",
     "recipe": "Aromatic diol 2,5-BHMF; succinate linkage; DMS feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": 10,
-    "tg_locator": "Paper Table 1, t.w. row (study material-level Tg, separate batch letter not given)",
+    "tg_C": 11,
+    "tg_locator": "Supplementary Table 2, exact batch BF1B; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
     "extra_properties": [
       {
         "property": "Td50",
@@ -357,7 +364,9 @@
           ]
         ]
       }
-    ]
+    ],
+    "tg_audit_note": "Existing study-level Tg 10 °C; exact-batch Supplementary Table 2 reports 11 °C. Use explicit batch reading. Audit the discrepancy before comparing with pooled article values.",
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   },
   {
     "key": "BF2B",
@@ -370,9 +379,11 @@
     "spectrum_sha256": "8ff57d3b60a3f37c67e0c0e56f236f8c2c154c5bae16cd19aab8d820d4f10e3a",
     "pairing": "same named polymer in the study, measured DSC Tg at the material level; TGA threshold ambiguous and not enrolled",
     "recipe": "Aromatic diol 2,5-BHMF; adipate linkage; DMA feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": -15,
-    "tg_locator": "Paper Table 1, t.w. row (study material-level Tg, separate batch letter not given)",
-    "extra_properties": []
+    "tg_C": -14,
+    "tg_locator": "Supplementary Table 2, exact batch BF2B; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
+    "extra_properties": [],
+    "tg_audit_note": "Existing study-level Tg -15 °C; exact-batch Supplementary Table 2 reports -14 °C. Use explicit batch reading. Audit the discrepancy before comparing with pooled article values.",
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   },
   {
     "key": "BF3B",
@@ -385,9 +396,11 @@
     "spectrum_sha256": "02cd3f59f0c4e71979533f6d5a8ca5307ec1bb3ebc64c188304f0123908cece9",
     "pairing": "same named polymer in the study, measured DSC Tg at the material level; TGA threshold ambiguous and not enrolled",
     "recipe": "Aromatic diol 2,5-BHMF; sebacate linkage; DMSe feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": -22,
-    "tg_locator": "Paper Table 1, t.w. row (study material-level Tg, separate batch letter not given)",
-    "extra_properties": []
+    "tg_C": 8,
+    "tg_locator": "Supplementary Table 2, exact batch BF3B; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
+    "extra_properties": [],
+    "tg_audit_note": "Existing study-level Tg -22 °C; exact-batch Supplementary Table 2 reports 8 °C. Use explicit batch reading. Audit the discrepancy before comparing with pooled article values.",
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   },
   {
     "key": "D1A",
@@ -440,8 +453,10 @@
     "spectrum_sha256": "91a9025314ff45a06e58676a40175a9bd44b8b9637cf150e17695b13c5a47825",
     "pairing": "same named polymer in the study, measured DSC Tg at the material level; TGA threshold ambiguous and not enrolled",
     "recipe": "Aromatic diol 2,6-BHMP; sebacate linkage; DMSe feed. Linear polyester, relatively low molecular weight; study range DP 6–18 outside the excluded 3,4-BHMF oligomer series.",
-    "tg_C": -26,
-    "tg_locator": "Paper section 2.2 and Fig. 4A, C4/C10 endpoint (material-level Tg)",
-    "extra_properties": []
+    "tg_C": -9,
+    "tg_locator": "Supplementary Table 2, exact batch D2A; https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx",
+    "extra_properties": [],
+    "tg_audit_note": "Existing study-level Tg -26 °C; exact-batch Supplementary Table 2 reports -9 °C. Use explicit batch reading. Audit the discrepancy before comparing with pooled article values.",
+    "tg_source_sha256": "3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8"
   }
 ]

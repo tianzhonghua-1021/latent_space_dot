@@ -15,10 +15,10 @@ C=[
  ('bella_2021','https://doi.org/10.5281/zenodo.14748633','https://doi.org/10.1021/acssuschemeng.1c01882','DSC, Tg values as reported in article thermograms'),
  ('hubina_2024','https://doi.org/10.5281/zenodo.13384465','https://doi.org/10.1039/D4RA06443G','DSC, second heating, 10 K/min, in N2'),
  ('glosz_2022','https://doi.org/10.17632/2yrw73rwpn.1','https://doi.org/10.1016/j.eurpolymj.2021.110878','DSC, instrument-reported ISO midpoint'),
- ('pellis_2020','https://doi.org/10.15124/73d14ed1-52b1-4a0f-bf32-0b4766e81bf8','https://doi.org/10.1016/j.eurpolymj.2020.109680','DSC; journal-reported at the named polymer level'),
+ ('pellis_2020','https://doi.org/10.15124/73d14ed1-52b1-4a0f-bf32-0b4766e81bf8','https://doi.org/10.1016/j.eurpolymj.2020.109680','DSC; 5 K/min under N2, article and supplementary Table 2'),
  ('kulyabin_2026','https://doi.org/10.17630/32a82d0d-e1f0-4f02-9758-799e8b1ec826','https://doi.org/10.1002/anie.202521838','DSC, heating after heat/cool cycle to erase thermal history, 10 K/min under N2'),
  ('saini_2025','https://doi.org/10.17630/15c7c187-a8d6-42db-abea-c5df539e14e6','https://doi.org/10.1021/acssuschemeng.5c00886','NETZSCH DSC glass transition midpoint, 10 K/min under N2'),
- ('lozano_2026','https://doi.org/10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1','https://doi.org/10.1002/anie.202525705','DSC'),
+ ('lozano_2026','https://doi.org/10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1','https://doi.org/10.1002/anie.202525705','DSC 204 Phoenix, heat/cool/heat, 10 K/min under N2 (Supporting Information)'),
  ('schweng_2025','https://doi.org/10.5281/zenodo.16572485','https://doi.org/10.1039/D5GC03906A','DSC'),
  ('perret_2021_pet','https://doi.org/10.17632/gx9mbxvnf2.2','https://doi.org/10.1016/j.dib.2021.107416','DSC under N2, first heating, 10 K/min'),
  ('morozov_2019','https://doi.org/10.17632/wcx58k2rp2.1','https://doi.org/10.1016/j.dib.2019.104626','DSC'),
@@ -29,7 +29,8 @@ C=[
  ('staiano_2026','https://doi.org/10.5281/zenodo.21451752','','DSC'),
  ('bai_2018','https://doi.org/10.17632/fhrypr7rdv.1','','DSC'),
  ('florekova_2026','https://doi.org/10.5281/zenodo.18196625','https://doi.org/10.1016/j.seppur.2025.135107','DSC, second heating, 15 K/min'),
- ('lu_2026','https://doi.org/10.17632/bgsfv5w7sr.1','','DSC, instrument ISO midpoint (Tg) or second-heating peak (Tm), 10 K/min')
+ ('lu_2026','https://doi.org/10.17632/bgsfv5w7sr.1','','DSC, instrument ISO midpoint (Tg) or second-heating peak (Tm), 10 K/min'),
+ ('kulyabin_2025_polyamides','https://doi.org/10.17630/b07996e5-71c7-4c7d-a9c2-f39fc07172ca','https://doi.org/10.1021/acs.macromol.5c02730','DSC, 10 K/min under N2 after initial heat/cool cycle')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
