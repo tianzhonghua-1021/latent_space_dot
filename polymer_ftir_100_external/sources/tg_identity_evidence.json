@@ -315,5 +315,10 @@
     "names": "RM82 (1,4-bis[4-(6-acryloyloxyhexyloxy)benzoyloxy]-2-methylbenzene); LC756 (the isosorbide-derived chiral diacrylate defined by full chemical name and structure in Materials/Fig. 2a); 1,8-octanedithiol (ODT); 3,6-dioxa-1,8-octanedithiol (EDDET).",
     "locator": "https://doi.org/10.1038/s41467-025-67905-z | Materials and Methods; Fig. 2a; Supplementary Fig. S2",
     "note": "Defined discrete starting monomers; no fabricated repeat unit. Exact sample-level DSC and FTIR pairing, not necessarily the same physical specimen."
+  },
+  "he_phb_2025:PHB-powder": {
+    "names": "poly[(R)-3-hydroxybutyrate]",
+    "locator": "https://doi.org/10.1002/adsu.202500294 | Materials, Fig. 1 and neat reference in Fig. 9",
+    "note": "Biosynthesized neat PHB powder, chemical repeat unit has 2 attachment points; no PVA, cotton, or anhydride graft."
   }
 }

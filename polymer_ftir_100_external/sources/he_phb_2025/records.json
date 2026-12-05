@@ -1,0 +1,16 @@
+[
+  {
+    "key": "PHB-powder",
+    "name": "Neat poly(3-hydroxybutyrate) (PHB powder)",
+    "smiles": "*O[C@@H](C)CC(*)=O",
+    "file": "PHB-powder-transmittance.csv",
+    "ftir_format": "archived_csv_percent_t",
+    "spectrum_sha256": "b855e5d9966d7670e0ca20500f221635642b3b46d8bb2a553f910c036e278160",
+    "pairing": "Same publication, EcoPha Biotech neat PHB powder reference; not MA-grafted polymer or solvent-treated control. A common physical aliquot is not established.",
+    "recipe": "Biosourced poly[(R)-3-hydroxybutyrate]; neat powder without cotton, PVA or maleic anhydride.",
+    "ftir_locator": "UNSW data file.zip / data file/tga,dsc,nmr,ftir.xlsx / Figure 8c A:B (archive numbering); published Fig. 9c/d, blue Pure PHB. Original 3351 points 650–4000 cm⁻¹, %T. No interpolation in the export.",
+    "tg_C": -3.06,
+    "tg_locator": "Article section 2.4, Tg of pure ungrafted PHB −3.06 °C; published Fig. 8c blue Powder PHB second-heating curve, archive Figure 7c E:F (offset removed in source file).",
+    "license": "CC BY 4.0 (UNSW dataset); spectrum columns exported losslessly and replotted."
+  }
+]
