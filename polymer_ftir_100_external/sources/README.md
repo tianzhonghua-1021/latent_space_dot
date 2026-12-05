@@ -24,3 +24,9 @@
 - `lozano_2026` 的 Tg 补证：出版方 [支持文件](https://pmc-oa-opendata.s3.amazonaws.com/PMC13110760.1/ANIE-65-e25705-s001.docx)（NIH PMC 开放归档，SHA-256 `dc62c4ca931cbde3abc1cdce8f9d7adb904d5e5b87e8c39c52f63ef5f7b50d81`）Figures S7、S21、S69 明确给出原丁腈橡胶、Table S2 entry 2 聚胺、Table S4 entry 3 聚醇的 DSC Tg；对应光谱位于 S4、S19、S66，归档文件与此前入库的完全一致。把三种材料补进 Tg 子集，但不重复增加总体材料数。其基础单体和共价后修饰明确，不假定唯一无规链序列。
 - `pellis_2020` 的 Tg 补证：[出版方 Supplementary Table 2](https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx)，SHA-256 `3026f6bd87e34fcdc5f3fc1b7594ac52bfe7bf486aab3a8a17ae33aa080ac4c8`，按同一批次补记 BD2B、BM1B、BM2A 的实测 DSC Tg。有同批次补充表标注的已有数据，优先使用批次值而不是论文主文的材料层级摘要；差异在源记录的审计注释中保留。1,4-BHEB 系列在同一补表明确未报 Tg，不把熔点或冷结晶温度当 Tg。
 - `kulyabin_2025_polyamides`：Kulyabin、Lozano Perez、Xu、More、Sampathkumar、Pancholi、Rennie、Hämmerling、Zysman-Colman、Kumar 与 Tan；[St Andrews](https://doi.org/10.17630/b07996e5-71c7-4c7d-a9c2-f39fc07172ca)，CC BY；[论文](https://doi.org/10.1021/acs.macromol.5c02730) Table 1 和 Figure 1。原 ZIP SHA-256 `b0dafbcaa62466e153498038f03236a1d1f1a4f2afa8ee3b2746e0495cac953a`。只取 PA‑2（癸二酸）和 PS‑2（4,4′-二硫代二丁酸），使用相同商业二聚脂肪族二胺 Priamine 1075，不将 Priamine 1074/1075 的商业原料差别当成第二套精确单体结构。PA‑3 没有可读原始数值谱也没有 Tg，未计。两条谱原文件保留，Tg 补入宽口径，不计精确单体结构。
+
+## 2026-12-05：新增三项同时满足的四种结构
+
+- **Gamberini 等（1）**：[AMSActa 原始档案](https://doi.org/10.6092/unibo/amsacta/8384)，CC BY 4.0。只提取固化表标明的 DOM-MVL 两列，不使用未固化的光谱。转为数字 CSV 时把十进制逗号转成点；原强度为约 0–1 的透过率分数。论文表 3 第二次 DSC 加热、淬冷后 Tg 32 ± 1 °C。
+- **Konieczkowska 等（1）**：[RepOD 原始档案](https://doi.org/10.18150/3B7ZZS)，CC BY 4.0。以仓库文件 MD5 核对原始 FTIR，仅抽取数值两列，不重构光谱。与论文表 1 的同名偶氮吡啶修饰样品配对，不使用未修饰的对照 Tg。
+- **Du 等（2）**：[Borealis 原始档案](https://doi.org/10.5683/SP3/YFANDE)，CC BY-NC-ND 4.0。ZIP 内是官网下载的、未修改的两份数据文件。实测 Tg 来自[论文图 7 的明确数字标签](https://pmc.ncbi.nlm.nih.gov/articles/PMC12694544/#polymers-17-03125-f007)，不是截图拟合。公开版不包含这两种的派生特征，只能按顶层 README 在本地非商业生成。

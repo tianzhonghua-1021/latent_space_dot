@@ -1,0 +1,18 @@
+[
+  {
+    "key": "DOM-MVL-CAN",
+    "name": "Cured DOM-MVL imine covalent adaptable network",
+    "chemical_identity": "gamberini:neat-cured-DOM-MVL",
+    "file": "spectra.zip",
+    "archive_member": "DOM-MVL-CAN.csv",
+    "ftir_format": "zip_fraction_t",
+    "license": "CC BY 4.0",
+    "spectrum_sha256": "2fdcef1982c31d237c5e8eecb46c544f367871b96370a39de257a4f964098f19",
+    "source_sha256": "0da9415dd4d165ddb2cb9e873364b59710bdbe292b3ef713059e686d0d4fffcd",
+    "ftir_locator": "AMSActa 8384 / IR_data/UV_cured_and_thermal_cured_samples.csv / DOM-MVL columns A:B",
+    "tg_C": 32,
+    "tg_locator": "Article Table 3, DOM-MVL CAN, second heating after quench 32 ± 1 °C (first heating also listed separately at 31 ± 1 °C); DSC_data/DSC_DATA_Samples_cured_with_UV_and_thermal_treatment/DOM-MVL_CAN_UV_THERMAL_TREATMENT.csv",
+    "pairing": "same study, neat UV- and thermally cured DOM-MVL network; distinct IR/DSC test specimens",
+    "recipe": "Neat cured network only, no PLLA content. The uncured monomer and physical blends are not counted."
+  }
+]

@@ -106,5 +106,25 @@
     "locator": "Article Table 1, Figure 1; https://doi.org/10.1021/acs.macromol.5c02730",
     "note": "Commercial dimer diamine mixture, no one exact monomer SMILES; counts toward named feedstocks only.",
     "named_polymeric_precursor_only": true
+  },
+  "gamberini_2026:DOM-MVL-CAN": {
+    "names": "Methacrylated vanillin; 2,2′-(ethylenedioxy)bis(ethylamine)",
+    "locator": "https://doi.org/10.1021/acs.macromol.6c00678 / Materials and Methods, Synthesis of DOM-MVL",
+    "note": "Covalent network from defined low molecular weight building blocks; no unique linear repeating unit."
+  },
+  "konieczkowska_2024:azo-HEMA-MMA": {
+    "names": "2-Hydroxyethyl methacrylate; methyl methacrylate; 4-(4-hydroxyphenylazo)pyridine",
+    "locator": "https://doi.org/10.1038/s41598-024-59704-1 / Fig. 1 and Results and discussion",
+    "note": "Named monomers and covalent modifier; no unique fixed sequence."
+  },
+  "du_2025:PAM": {
+    "names": "N-Acryloylmorpholine",
+    "locator": "https://doi.org/10.3390/polym17233125 / §2.2, Table 1, and Figure 7",
+    "note": "Two-ended homopolymer unit confirmed from the authors’ monomer identity."
+  },
+  "du_2025:AM-LA10": {
+    "names": "N-Acryloylmorpholine; α-lipoic acid",
+    "locator": "https://doi.org/10.3390/polym17233125 / §2.2, Table 1, and Figure 7",
+    "note": "Unambiguous monomer identities; the copolymer has no unique fixed sequence."
   }
 }

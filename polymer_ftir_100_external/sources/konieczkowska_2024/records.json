@@ -1,0 +1,17 @@
+[
+  {
+    "key": "azo-HEMA-MMA",
+    "name": "Azopyridine-functionalized poly(HEMA-co-MMA)",
+    "chemical_identity": "konieczkowska:hema-mma:azopyridine-covalent",
+    "file": "azo-HEMA-MMA.csv",
+    "ftir_format": "archived_csv_percent_t",
+    "license": "CC BY 4.0",
+    "spectrum_sha256": "e97cdd66df205ee47eb888a5ade72ccf46fd53537de6aa25cc9dbe1e3a75c1fe",
+    "source_sha256": "abb5f1ff25efd353c6b05a048e172f37d4987d32189d6d36cdec3c251179f1a7",
+    "ftir_locator": "RepOD 3B7ZZS / FTIR_azo(HEMA-co-MMA).txt (datafile 49113; archived numeric KBr spectrum)",
+    "tg_C": 113,
+    "tg_locator": "Scientific Reports Table 1, azo(HEMA-co-MMA); RepOD DSC_azo(HEMA-co-MMA).jpg (datafile 50725)",
+    "pairing": "same named covalently functionalized material and study, not the precursor DSC",
+    "recipe": "HEMA/MMA copolymer with covalent azopyridine modification of the HEMA-derived hydroxyls; unmodified precursor not counted because it has no archived raw numeric FTIR."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "key": "PAM",
+    "name": "Poly(N-acryloylmorpholine)",
+    "smiles": "*CC(*)C(=O)N1CCOCC1",
+    "chemical_identity": "du:poly-n-acryloylmorpholine",
+    "file": "original_FTIR.zip",
+    "archive_member": "PAM FTIR.tab",
+    "ftir_format": "zip_percent_t",
+    "exclude_instrument_edge_zeros": true,
+    "local_derivatives_only": true,
+    "license": "CC BY-NC-ND 4.0; original spectra unmodified; transformed features for local noncommercial analysis only",
+    "spectrum_sha256": "445c483fc21099f59b272c57fa5ed46c372bc15179237409fe9d45854213fb39",
+    "ftir_locator": "Borealis YFANDE / FTIR/PAM FTIR.tab (datafile 995766); figure made with offset spectra, archive contains unshifted values",
+    "tg_C": 155,
+    "tg_locator": "Article Figure 7 right panel, untreated PAM: labeled 155 °C; matching DSC archive file",
+    "pairing": "same study, same as-synthesized untreated polymer designation and archive; neither desalted nor degraded",
+    "recipe": "PAM means poly(N-acryloylmorpholine) in this study, not polyacrylamide. Only one untreated LA feed composition is counted."
+  },
+  {
+    "key": "AM-LA10",
+    "name": "Poly(N-acryloylmorpholine-co-alpha-lipoic acid)",
+    "smiles": null,
+    "chemical_identity": "du:acryloylmorpholine-alpha-lipoic-acid",
+    "file": "original_FTIR.zip",
+    "archive_member": "AM-co-LA10 FTIR.tab",
+    "ftir_format": "zip_percent_t",
+    "exclude_instrument_edge_zeros": true,
+    "local_derivatives_only": true,
+    "license": "CC BY-NC-ND 4.0; original spectra unmodified; transformed features for local noncommercial analysis only",
+    "spectrum_sha256": "270a9f88eb570dab887f960cd00b1dcf87a4aa68bd686a3b078ac7942bb75d06",
+    "ftir_locator": "Borealis YFANDE / FTIR/AM-co-LA10 FTIR.tab (datafile 995767); figure made with offset spectra, archive contains unshifted values",
+    "tg_C": 107,
+    "tg_locator": "Article Figure 7 right panel, untreated AM-LA10: labeled 107 °C; matching DSC archive file",
+    "pairing": "same study, same as-synthesized untreated polymer designation and archive; neither desalted nor degraded",
+    "recipe": "PAM means poly(N-acryloylmorpholine) in this study, not polyacrylamide. Only one untreated LA feed composition is counted."
+  }
+]

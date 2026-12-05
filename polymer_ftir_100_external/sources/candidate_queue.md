@@ -52,3 +52,9 @@
 - 已取得 [Lozano Perez 橡胶支持件](https://pmc-oa-opendata.s3.amazonaws.com/PMC13110760.1/ANIE-65-e25705-s001.docx) 和 [Pellis 聚酯补表](https://ars.els-cdn.com/content/image/1-s2.0-S0014305720304900-mmc1.docx)，六条已有聚合物补入 Tg 子集。Pellis 数字文件的 R31B/R32A 归属冲突还存在：对照论文 Figure S10 的整条形状最吻合的原始文件是编号 R32A，然而热分析表把 2,6-BHMP adipate 编为 R31A/B；不能证明哪一个批次，未纳入。
 - 已取得 [Kulyabin 含二硫键聚酰胺](https://doi.org/10.17630/b07996e5-71c7-4c7d-a9c2-f39fc07172ca) 的 PA‑2/PS‑2 数值谱与 Tg。商业二聚二胺组分不确定，不计严格交集。
 - [CHIPS-AWACKSM 官方档案](https://pages.nist.gov/CHIPS-AWACKSM-data/) 可优先查已知 DGEBA/DGEBF 和 DETDA 等固化物有无同状态的全谱与 DSC Tg。商业未公开配方、原料未反应时的谱、只有固化动力学的记录均不计。其他候选：Mendeley `d2k394wjfb` 环氧原始数据与 `wybdsgd59r` 改性聚酮。本轮未拿到归档原文件，尚未计数。
+
+### 已核实并入库的三项交集（本节不是候选）
+
+- [固化 DOM-MVL](https://doi.org/10.6092/unibo/amsacta/8384)、[azo(HEMA-co-MMA)](https://doi.org/10.18150/3B7ZZS) 和 [PAM / AM-LA10](https://doi.org/10.5683/SP3/YFANDE) 已核对全谱、DSC 和单体。不计未固化物、PLLA 配比、NaOH 处理样或降解样。
+- [含硼酸酯的丙烯酸共聚物/网络](https://doi.org/10.5683/SP3/3L8ZKJ) 已读取 FTIR.tab（实际是 Excel）。P1-S-GM、P2-S-VP、P3-B-VP 和 N-S/N-X 有具名列、DSC 表可查。下轮核实 C13MA 是否单一明确分子、N-B1 R0 与 P3-B-VP 复制曲线冲突，并单独处理 CC BY-NC-ND 许可。
+- [T 型偶氮聚酰亚胺](https://doi.org/10.18150/IGOVBK) 有两条数值谱和同名 DSC 文件，但作者指出分子量低、呈低聚性质，暂未纳入。独立 [PI-2](https://doi.org/10.18150/ULOCAM) 的 Mw 约 6500，分散度 6.1，不能把它与同化学结构的高分子量 PI-1 算成两个。

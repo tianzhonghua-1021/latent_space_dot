@@ -30,7 +30,10 @@ C=[
  ('bai_2018','https://doi.org/10.17632/fhrypr7rdv.1','','DSC'),
  ('florekova_2026','https://doi.org/10.5281/zenodo.18196625','https://doi.org/10.1016/j.seppur.2025.135107','DSC, second heating, 15 K/min'),
  ('lu_2026','https://doi.org/10.17632/bgsfv5w7sr.1','','DSC, instrument ISO midpoint (Tg) or second-heating peak (Tm), 10 K/min'),
- ('kulyabin_2025_polyamides','https://doi.org/10.17630/b07996e5-71c7-4c7d-a9c2-f39fc07172ca','https://doi.org/10.1021/acs.macromol.5c02730','DSC, 10 K/min under N2 after initial heat/cool cycle')
+ ('kulyabin_2025_polyamides','https://doi.org/10.17630/b07996e5-71c7-4c7d-a9c2-f39fc07172ca','https://doi.org/10.1021/acs.macromol.5c02730','DSC, 10 K/min under N2 after initial heat/cool cycle'),
+ ('gamberini_2026','https://doi.org/10.6092/unibo/amsacta/8384','https://doi.org/10.1021/acs.macromol.6c00678','DSC, second heating after quench, 20 K/min under N2'),
+ ('konieczkowska_2024','https://doi.org/10.18150/3B7ZZS','https://doi.org/10.1038/s41598-024-59704-1','DSC under nitrogen; article Table 1'),
+ ('du_2025','https://doi.org/10.5683/SP3/YFANDE','https://doi.org/10.3390/polym17233125','DSC, second heating half-height at 10 K/min under N2')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
@@ -147,9 +150,9 @@ def manual_key(smiles, alternative):
     assert alternative
     return alternative
 
-def build(out):
+def build(out, include_local_only=False):
     out.mkdir(exist_ok=True,parents=True)
-    materials=[];spectra=[];properties=[];full=[];fine=[];rdkit=[];polymer=[];chain=[]
+    materials=[];spectra=[];properties=[];full=[];fine=[];rdkit=[];polymer=[];chain=[];local_only=[]
     for group,url,paper,method in C:
         path=HERE/'sources'/group
         R=json.loads((path/'records.json').read_text())
@@ -181,9 +184,16 @@ def build(out):
                     assert lo[2]>50>=hi[2] and hi[1]>lo[1] and hi[0]==lo[0]+1
                     assert q['value']==round(lo[1]+(50-lo[2])*(hi[1]-lo[1])/(hi[2]-lo[2]),2)
                 add(q['property'],q['value'],q['unit'],q['locator'],q['method'])
-            full.append(np.interp(GRID,a[:,0],a[:,1],left=np.nan,right=np.nan))
-            v=np.array([extract(a[:,0],a[:,1],lo,hi,'endpoint')[0] for lo,hi in BANDS])
-            fine.append(v[:,[FEATURES.index(n) for n in FULL]].ravel())
+            assert np.sum((GRID>=a[0,0])&(GRID<=a[-1,0]))>300
+            if r.get('local_derivatives_only'):
+                local_only.append(uid)
+            if r.get('local_derivatives_only') and not include_local_only:
+                full.append(np.full(GRID.size,np.nan))
+                fine.append(np.full(len(BANDS)*len(FULL),np.nan))
+            else:
+                full.append(np.interp(GRID,a[:,0],a[:,1],left=np.nan,right=np.nan))
+                v=np.array([extract(a[:,0],a[:,1],lo,hi,'endpoint')[0] for lo,hi in BANDS])
+                fine.append(v[:,[FEATURES.index(n) for n in FULL]].ravel())
             rdkit.append(X[k]['rdkit'] if k in X else [np.nan]*10)
             polymer.append(X[k]['polymer'] if k in X else [np.nan]*128)
             chain.append(X[k]['chain'] if k in X else [np.nan]*291)
@@ -192,7 +202,8 @@ def build(out):
     assert len(ids)==len(set(s['sha256'] for s in spectra))
     assert all(any(p['polymer_id']==u for p in properties) for u in ids)
     V={k:np.asarray(v,float) for k,v in dict(full_ftir=full,fine_ftir=fine,rdkit=rdkit,polymer=polymer,chain=chain).items()}
-    assert all(np.isfinite(V['full_ftir']).sum(1)>300)
+    covered=np.isfinite(V['full_ftir']).sum(1)
+    assert all(n>300 or (n==0 and uid in local_only and not include_local_only) for uid,n in zip(ids,covered))
     for name,rows in [('materials.csv',materials),('spectra.csv',spectra),('properties.csv',properties)]:write(out/name,rows)
     # Keep each Tg measurement method distinct; count unique polymers, not property rows.
     evidence=json.loads((HERE/'sources'/'tg_identity_evidence.json').read_text())
@@ -236,6 +247,9 @@ def build(out):
        'repeat_unit_smiles':sum(bool(r['repeat_smiles']) for r in materials),
        'by_property':dict(Counter(r['property'] for r in properties)),
        'ftir_tg_structure_cohort':tg_identity_counts,
+       'raw_spectra_available_for_all_rows':True,
+       'ftir_feature_rows_local_noncommercial_only':local_only,
+       'includes_local_only_derivatives':bool(include_local_only),
        'with_some_columns':{k:int(np.isfinite(x).any(1).sum()) for k,x in V.items()},
        'warning':'Do not score a five-view benchmark until many more independent, structure-resolved materials are available.'}
     (out/'audit.json').write_text(json.dumps(a,indent=2)+'\n',encoding='utf8')
@@ -243,4 +257,8 @@ def build(out):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--out',type=Path,default=HERE/'data')
-    z=p.parse_args();build(z.out)
+    p.add_argument('--include-local-only',action='store_true',help='For local noncommercial analysis only; do not share generated output.')
+    z=p.parse_args()
+    if z.include_local_only and z.out.resolve()==(HERE/'data').resolve():
+        p.error('--include-local-only requires --out pointing to a separate local output directory')
+    build(z.out,z.include_local_only)
