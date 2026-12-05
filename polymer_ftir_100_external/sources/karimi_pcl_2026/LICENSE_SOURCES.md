@@ -1,0 +1,5 @@
+Elham Karimi, Abdellah Ajji, Marie Claude Heuzey, and Frej Mighri, [Mendeley archive](https://doi.org/10.17632/777jmn49br.1) [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Original FTIR workbook](https://data.mendeley.com/public-files/datasets/777jmn49br/files/22436a3d-27db-4874-ade3-72860e9d1c66/file_downloaded), SHA-256 `11af66af60c5a96a739cfdbef4ddf87f4407c27eff3a10ba308cc334ce5e6551`. [Published paper](https://doi.org/10.1021/acsomega.6c05235).
+
+Mendeley 777jmn49br.1 / FTIR_data.xlsx / FTIR A,F (PCL-BME), 3401 archived absorbance values 600–4000 cm⁻¹. Figure 5A labels the neat PCL-BME and neat PCL-AME curves separately. This export just sorts archived coordinates in ascending order.
+
+ACS Omega article Table 1 neat PCL, first-heating DSC Tg −51.4 ± 0.7 °C, under nitrogen (§2.6). Before-spinning neat reference identified by §2.1–2.2 and Fig. S4A (neat PCL/PEO/PEG references; PEO and PEG not measured as AME). The archive First heating cycle.xlsx / BME E:F is the separately labeled unblended PCL control. Author mean Tg, not a new estimate from the archived trace.

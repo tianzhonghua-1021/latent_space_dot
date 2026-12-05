@@ -1,0 +1,17 @@
+[
+  {
+    "key": "PCL-BME",
+    "name": "Neat poly(ε-caprolactone), before melt electrospinning (PCL-BME)",
+    "file": "spectra.zip",
+    "archive_member": "PCL-BME-absorbance.csv",
+    "ftir_format": "zip_abs_csv",
+    "spectrum_sha256": "2490d376f0e50c5f3b605c841ec33439923b8536af89a8871f5702c2cf22c461",
+    "smiles": "*OCCCCCC(*)=O",
+    "pairing": "Same named unblended control and pre-electrospinning state across numeric FTIR and DSC references. Table 1 reports a material-level average, not the individual FTIR aliquot.",
+    "recipe": "Unblended Capa 6500 poly(ε-caprolactone), melt mixed before electrospinning, article §2.1–2.2. Repeat chain from ε-caprolactone. PCL after electrospinning is the same backbone and not duplicated. The archive contains no neat PEG or PEO FTIR, so their Tg labels cannot be attached to blend spectra.",
+    "ftir_locator": "Mendeley 777jmn49br.1 / FTIR_data.xlsx / FTIR A,F (PCL-BME), 3401 archived absorbance values 600–4000 cm⁻¹. Figure 5A labels the neat PCL-BME and neat PCL-AME curves separately. This export just sorts archived coordinates in ascending order.",
+    "tg_C": -51.4,
+    "tg_locator": "ACS Omega article Table 1 neat PCL, first-heating DSC Tg −51.4 ± 0.7 °C, under nitrogen (§2.6). Before-spinning neat reference identified by §2.1–2.2 and Fig. S4A (neat PCL/PEO/PEG references; PEO and PEG not measured as AME). The archive First heating cycle.xlsx / BME E:F is the separately labeled unblended PCL control. Author mean Tg, not a new estimate from the archived trace.",
+    "license": "CC BY 4.0; archived absorbance values exported and replotted."
+  }
+]

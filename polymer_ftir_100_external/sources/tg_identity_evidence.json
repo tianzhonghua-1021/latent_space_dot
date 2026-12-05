@@ -364,5 +364,13 @@
       "O=CNc1ccc(NC=O)cc1",
       "NCCCOCCOCCOCCCN"
     ]
+  },
+  "karimi_pcl_2026:PCL-BME": {
+    "names": "ε-Caprolactone",
+    "locator": "https://doi.org/10.1021/acsomega.6c05235 | §§2.1–2.2 and separate PCL-BME in Figure 5A",
+    "note": "Unblended Capa 6500 poly(ε-caprolactone), melt mixed before electrospinning, article §2.1–2.2. Repeat chain from ε-caprolactone. PCL after electrospinning is the same backbone and not duplicated. The archive contains no neat PEG or PEO FTIR, so their Tg labels cannot be attached to blend spectra.",
+    "monomer_smiles": [
+      "O=C1CCCCCO1"
+    ]
   }
 }
