@@ -68,3 +68,5 @@
 - **He 等纯 PHB**：[论文](https://doi.org/10.1002/adsu.202500294)、[UNSW 原始数据](https://doi.org/10.26190/unsworks/30908) CC BY 4.0。按纯粉末参考样配对数值 FTIR 和 DSC Tg −3.06 °C；接枝样品不进入严格数。
 
 - **Liguori 等无填料 DOM–MVL/MEu 交联膜**：[论文](https://doi.org/10.1016/j.jiec.2026.04.045)、[AMS Acta 原始数据](https://doi.org/10.6092/unibo/amsacta/8895) CC BY 4.0。原始 Films.csv 的 Pristine 数值列与 DSC 首次升温 Tg（约 51 °C）按配方对齐。
+
+- **Gilhooly-Finn 等线性端羟基 PDMS**：[论文](https://doi.org/10.1039/d4lp00163j)、[UCL 原始数据](https://doi.org/10.5522/04/26371144.v1)，CC BY-NC-SA 4.0。只收未交联未共混的 LPDMS-OH；FTIR、DSC 同名，Tg −124 °C 取自补表 S6。

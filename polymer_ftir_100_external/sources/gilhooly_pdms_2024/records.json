@@ -1,0 +1,19 @@
+[
+  {
+    "key": "LPDMS-OH",
+    "name": "Neat linear hydroxy-terminated poly(dimethylsiloxane) (LPDMS-OH)",
+    "smiles": "*O[Si](C)(C)*",
+    "file": "spectra.zip",
+    "archive_member": "LPDMS-OH-ATR-absorbance.csv",
+    "ftir_format": "zip_abs_csv",
+    "spectrum_sha256": "2ae6063e39ef703099e30b30d81fc87472811ea71359c52517d94682a3b749c2",
+    "ftir_locator": "UCL Data Files.zip / Data Files/FTIR/FTIR LPDMS-OH.csv; matching light blue ATR-FTIR in supplementary Fig. S5; 1765 original absorbance points in 399.77626–3997.76263 cm⁻¹.",
+    "tg_C": -124.0,
+    "tg_locator": "Supplementary Table S6, p. 9, LPDMS-OH row Tg = −124 °C; second cycle in supplementary methods. Matching named source Data Files/DSC/DSC LPDMS-OH.csv. Not the first-cooling −126 °C described separately in article text.",
+    "tm_C": -49.0,
+    "tm_locator": "Supplementary Table S6, p. 9, LPDMS-OH row Tm = −49 °C; authors average the two melting peaks. Not a separate Tg.",
+    "pairing": "Same named unblended, uncrosslinked Alfa Aesar LPDMS-OH in UCL ATR-FTIR and DSC. Common physical aliquot not established.",
+    "recipe": "Linear α,ω-dihydroxy-poly(dimethylsiloxane) measured as received; number-average molar mass 4.6 kg/mol by SEC; backbone repeat PSMILES does not encode end groups. Do not count HPDMS-OH as a separate backbone, or mixed P3HT materials.",
+    "license": "CC BY-NC-SA 4.0 (UCL external dataset; extracted spectrum, plotted PNG and corresponding spectral-derived feature row)."
+  }
+]

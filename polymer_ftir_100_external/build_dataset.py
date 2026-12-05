@@ -52,6 +52,7 @@ C=[
  ('ren_ssclce_2026', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC12855833.1/41467_2025_67905_MOESM8_ESM.xlsx', 'https://doi.org/10.1038/s41467-025-67905-z', 'NETZSCH DSC 3500 Sirius, heating/cooling 10 °C/min under N2; Fig. 2d'),
  ('he_phb_2025','https://doi.org/10.26190/unsworks/30908','https://doi.org/10.1002/adsu.202500294','TA Instruments Q20 DSC, second heating, 5 °C/min under N2 (Fig. 8c and section 2.4)'),
  ('liguori_2026','https://doi.org/10.6092/unibo/amsacta/8895','https://doi.org/10.1016/j.jiec.2026.04.045','TA Instruments Q2000 DSC, first heat, 20 °C/min under N2; author-reported approximate half-height Tg (Fig. 3c and text)'),
+ ('gilhooly_pdms_2024','https://doi.org/10.5522/04/26371144.v1','https://doi.org/10.1039/d4lp00163j','TA DSC2500 in helium, 10 °C/min; paper Supplementary Table S6, second cooling/heating cycle'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
