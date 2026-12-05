@@ -16,7 +16,9 @@ C=[
  ('hubina_2024','https://doi.org/10.5281/zenodo.13384465','https://doi.org/10.1039/D4RA06443G','DSC, second heating, 10 K/min, in N2'),
  ('glosz_2022','https://doi.org/10.17632/2yrw73rwpn.1','https://doi.org/10.1016/j.eurpolymj.2021.110878','DSC, instrument-reported ISO midpoint'),
  ('pellis_2020','https://doi.org/10.15124/73d14ed1-52b1-4a0f-bf32-0b4766e81bf8','https://doi.org/10.1016/j.eurpolymj.2020.109680','DSC; journal-reported at the named polymer level'),
- ('kulyabin_2026','https://doi.org/10.17630/32a82d0d-e1f0-4f02-9758-799e8b1ec826','https://doi.org/10.1002/anie.202521838','DSC, heating after heat/cool cycle to erase thermal history, 10 K/min under N2')
+ ('kulyabin_2026','https://doi.org/10.17630/32a82d0d-e1f0-4f02-9758-799e8b1ec826','https://doi.org/10.1002/anie.202521838','DSC, heating after heat/cool cycle to erase thermal history, 10 K/min under N2'),
+ ('saini_2025','https://doi.org/10.17630/15c7c187-a8d6-42db-abea-c5df539e14e6','https://doi.org/10.1021/acssuschemeng.5c00886','NETZSCH DSC glass transition midpoint, 10 K/min under N2'),
+ ('lozano_2026','https://doi.org/10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1','https://doi.org/10.1002/anie.202525705','DSC')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
@@ -40,7 +42,7 @@ def spectrum(path, record):
         if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:
             raise ValueError('Source TXT changed')
         lines=b.decode('ascii').splitlines()
-        if '##XUNITS=1/CM' not in lines[:4] or '##YUNITS=%T' not in lines[:4]:
+        if '##XUNITS=1/CM' not in [z.strip() for z in lines[:4]] or '##YUNITS=%T' not in [z.strip() for z in lines[:4]]:
             raise ValueError('Wrong Shimadzu spectrum units')
         a=np.loadtxt(lines[4:])
         if not (a[:,1]>0).all():

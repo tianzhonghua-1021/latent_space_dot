@@ -1,0 +1,16 @@
+[
+  {
+    "key": "G80",
+    "name": "Ethylene-glycol-derived polyesterether",
+    "chemical_identity": "ethylene-glycol:self-coupled:polyesterether",
+    "structure_level": "mixed ester/ether sequence, no unique repeat",
+    "recipe": "Polyesterether from ethylene glycol; other synthesis conditions and ester-to-ether ratios not counted. No exact molar mass assigned to G80.",
+    "pairing": "matched archive sample identifier G80 in IR and DSC",
+    "tg_C": -51.2,
+    "tg_locator": "EG Paper data/DSC/g80.pdf, sample g80, segment 3/3, glass transition Mid; same midpoint in g80 wc.pdf and g80-3.pdf",
+    "file": "g80.txt",
+    "ftir_locator": "EG Paper data/IR DATA/g80.txt",
+    "ftir_format": "shimadzu_txt_t",
+    "spectrum_sha256": "0df32761c2815fa94bd5a2c0d82bb71f5683d843e2f2323e08f090049f6b4a6f"
+  }
+]
