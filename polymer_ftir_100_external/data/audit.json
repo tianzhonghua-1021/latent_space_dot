@@ -1,8 +1,8 @@
 {
-  "verified": 26,
+  "verified": 27,
   "goal": 100,
-  "verified_sources": 7,
-  "remaining": 74,
+  "verified_sources": 8,
+  "remaining": 73,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 2,
@@ -11,19 +11,21 @@
     "bella_2021": 2,
     "hubina_2024": 3,
     "glosz_2022": 1,
-    "pellis_2020": 13
+    "pellis_2020": 13,
+    "kulyabin_2026": 1
   },
-  "repeat_unit_smiles": 15,
+  "repeat_unit_smiles": 16,
   "by_property": {
-    "Tg": 19,
-    "Tm": 1,
+    "Tg": 20,
+    "Tm": 2,
     "swelling_4h": 1,
     "Td10": 3,
-    "Td50": 10
+    "Td50": 10,
+    "Td5": 1
   },
   "with_some_columns": {
-    "full_ftir": 26,
-    "fine_ftir": 26,
+    "full_ftir": 27,
+    "fine_ftir": 27,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

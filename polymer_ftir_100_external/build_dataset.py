@@ -15,7 +15,8 @@ C=[
  ('bella_2021','https://doi.org/10.5281/zenodo.14748633','https://doi.org/10.1021/acssuschemeng.1c01882','DSC, Tg values as reported in article thermograms'),
  ('hubina_2024','https://doi.org/10.5281/zenodo.13384465','https://doi.org/10.1039/D4RA06443G','DSC, second heating, 10 K/min, in N2'),
  ('glosz_2022','https://doi.org/10.17632/2yrw73rwpn.1','https://doi.org/10.1016/j.eurpolymj.2021.110878','DSC, instrument-reported ISO midpoint'),
- ('pellis_2020','https://doi.org/10.15124/73d14ed1-52b1-4a0f-bf32-0b4766e81bf8','https://doi.org/10.1016/j.eurpolymj.2020.109680','DSC; journal-reported at the named polymer level')
+ ('pellis_2020','https://doi.org/10.15124/73d14ed1-52b1-4a0f-bf32-0b4766e81bf8','https://doi.org/10.1016/j.eurpolymj.2020.109680','DSC; journal-reported at the named polymer level'),
+ ('kulyabin_2026','https://doi.org/10.17630/32a82d0d-e1f0-4f02-9758-799e8b1ec826','https://doi.org/10.1002/anie.202521838','DSC, heating after heat/cool cycle to erase thermal history, 10 K/min under N2')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
@@ -30,6 +31,18 @@ def spectrum(path, record):
         if 'CM-1' not in header or '%T' not in header:
             raise ValueError('Wrong PerkinElmer spectrum units')
         a=np.loadtxt(values.splitlines())
+        if not (a[:,1]>0).all():
+            raise ValueError('Nonpositive transmittance cannot convert to absorbance')
+        a[:,1]=-np.log10(a[:,1]/100.)
+        unit='absorbance (dimensionless), converted from archived %T'
+    elif record.get('ftir_format')=='shimadzu_txt_t':
+        b=path.read_bytes()
+        if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:
+            raise ValueError('Source TXT changed')
+        lines=b.decode('ascii').splitlines()
+        if '##XUNITS=1/CM' not in lines[:4] or '##YUNITS=%T' not in lines[:4]:
+            raise ValueError('Wrong Shimadzu spectrum units')
+        a=np.loadtxt(lines[4:])
         if not (a[:,1]>0).all():
             raise ValueError('Nonpositive transmittance cannot convert to absorbance')
         a[:,1]=-np.log10(a[:,1]/100.)
@@ -107,7 +120,7 @@ def build(out):
             tab='Table 2' if group=='benes_2026' else 'Table 3'
             if r.get('tg_C') is not None:
                 add('Tg',round(r['tg_C']+273.15,2),'K',r.get('tg_locator',f'{tab}; {k}; Tg={r["tg_C"]} °C'),method)
-            if r.get('tm_C') is not None:add('Tm',round(r['tm_C']+273.15,2),'K',f'{tab}; {k}; Tm={r["tm_C"]} °C',method)
+            if r.get('tm_C') is not None:add('Tm',round(r['tm_C']+273.15,2),'K',r.get('tm_locator',f'{tab}; {k}; Tm={r["tm_C"]} °C'),method)
             add('swelling_4h',r.get('swelling_4h_g_g'),'g/g',r.get('swelling_locator'),'4 h Q_avg')
             for q in r.get('extra_properties',[]):
                 if 'bracketing_rows' in q:

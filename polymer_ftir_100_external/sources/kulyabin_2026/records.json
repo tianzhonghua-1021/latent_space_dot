@@ -1,0 +1,26 @@
+[
+  {
+    "key": "PHMB",
+    "name": "Poly(4-(hydroxymethyl)benzoate)",
+    "smiles": "*OCc1ccc(C(=O)*)cc1",
+    "ftir_format": "shimadzu_txt_t",
+    "file": "PK411-1.txt",
+    "ftir_locator": "IR.zip / IR/PK411-1.txt; workbook IR/IR PET.xlsx chart3 title PHMB links to sheet PK411-1",
+    "spectrum_sha256": "5e6e05e76ce127701dde69e0b3c99d04390b967d956dfde89b57759073d76e76",
+    "pairing": "same study and named polyester; IR workbook chart maps PHMB to code PK411-1; thermal properties in Table 5 entry 1",
+    "recipe": "Scheme 3 direct polyester of 4-(hydroxymethyl)benzoic acid; estimated DP 14 by end-group NMR; polymer, not reclaimed PET control.",
+    "tg_C": 49,
+    "tg_locator": "Article Table 5, entry 1, PHMB",
+    "tm_C": 245,
+    "tm_locator": "Article Table 5, entry 1, PHMB",
+    "extra_properties": [
+      {
+        "property": "Td5",
+        "value": 370,
+        "unit": "degC",
+        "locator": "Article Table 5, entry 1, PHMB",
+        "method": "TGA, 5% mass loss, 10 K/min under N2"
+      }
+    ]
+  }
+]
