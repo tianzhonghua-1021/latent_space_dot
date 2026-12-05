@@ -194,5 +194,20 @@
     "names": "Bis(4-hydroxyphenyl) disulfide; aniline; paraformaldehyde (formaldehyde equivalents); cured benzoxazine monomer DHPDS-a",
     "locator": "https://doi.org/10.26434/chemrxiv-2023-c4dgb / §2.1 and Scheme 1; https://doi.org/10.6084/m9.figshare.26196461.v3 paired workbook identifiers",
     "note": "Polymerized benzoxazine, not any uncured precursor. No periodic chain asserted."
+  },
+  "donor_2026:Th2-NDI": {
+    "names": "Th2(SH)2 (precision bithiophene-bis(3-mercaptopropionate); exact structure in Fig. 1a); NDI(ene)2 (bis-enamine-functionalized naphthalenediimide; exact structure in Fig. 2a)",
+    "locator": "https://doi.org/10.1038/s41467-026-69788-0, Figs. 1a, 2a, 3a–b; https://pmc-oa-opendata.s3.amazonaws.com/PMC13315617.1/41467_2026_69788_MOESM1_ESM.pdf, precise structures, preparations and mass spectrometry",
+    "note": "Both reagents are intentionally isolated and structurally defined, not commercial polymeric precursors. NDI(ene)2 is identical across rows and the thiophene topology is distinct."
+  },
+  "donor_2026:Th3-NDI": {
+    "names": "Th3(SH)3 (precision terthiophene-tris(3-mercaptopropionate); exact structure in Fig. 1a); NDI(ene)2 (bis-enamine-functionalized naphthalenediimide; exact structure in Fig. 2a)",
+    "locator": "https://doi.org/10.1038/s41467-026-69788-0, Figs. 1a, 2a, 3a–b; https://pmc-oa-opendata.s3.amazonaws.com/PMC13315617.1/41467_2026_69788_MOESM1_ESM.pdf, precise structures, preparations and mass spectrometry",
+    "note": "Both reagents are intentionally isolated and structurally defined, not commercial polymeric precursors. NDI(ene)2 is identical across rows and the thiophene topology is distinct."
+  },
+  "donor_2026:Th4-NDI": {
+    "names": "Th4(SH)4 (precision quaterthiophene-tetrakis(3-mercaptopropionate); exact structure in Fig. 1a); NDI(ene)2 (bis-enamine-functionalized naphthalenediimide; exact structure in Fig. 2a)",
+    "locator": "https://doi.org/10.1038/s41467-026-69788-0, Figs. 1a, 2a, 3a–b; https://pmc-oa-opendata.s3.amazonaws.com/PMC13315617.1/41467_2026_69788_MOESM1_ESM.pdf, precise structures, preparations and mass spectrometry",
+    "note": "Both reagents are intentionally isolated and structurally defined, not commercial polymeric precursors. NDI(ene)2 is identical across rows and the thiophene topology is distinct."
   }
 }

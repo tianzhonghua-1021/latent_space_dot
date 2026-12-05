@@ -1,0 +1,77 @@
+[
+  {
+    "key": "Th2-NDI",
+    "name": "Donor–acceptor polymer P(Th2-NDI)",
+    "chemical_identity": "2026-donor-acceptor-cans:Th2-NDI",
+    "file": "spectra.zip",
+    "archive_member": "Th2-NDI.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "8168408fe385d21ba8dc7210be27289372fee7c71b3d0aeb2ff89ed783f2a5e8",
+    "ftir_locator": "7_Source Data.xlsx / Supplementary Fig. 39 / A and D (named product P(Th2-NDI), not monomer columns)",
+    "tg_C": 51,
+    "tg_locator": "Article Fig. 3(d) and Supplementary Table 5, P(Th2-NDI), DSC Tg 51 °C",
+    "license": "CC BY 4.0; Figshare source data",
+    "pairing": "Same author-named synthesized product; IR and DSC measured on separate specimens",
+    "structure_level": "Defined thiophene donor and NDI acceptor; linear product",
+    "recipe": "Synthesized polymer P(Th2-NDI); donor has exactly 2 thiol groups and 2 thiophene rings, acceptor fixed. Distinct covalent structure, not mixture ratio.",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 264,
+        "unit": "°C",
+        "method": "Thermogravimetric analysis, 10% weight loss",
+        "locator": "Supplementary Table 5, P(Th2-NDI); Supplementary Fig. 88"
+      }
+    ]
+  },
+  {
+    "key": "Th3-NDI",
+    "name": "Donor–acceptor polymer P(Th3-NDI)",
+    "chemical_identity": "2026-donor-acceptor-cans:Th3-NDI",
+    "file": "spectra.zip",
+    "archive_member": "Th3-NDI.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "b9120127742bcd78771b962082774797870141eb4d538e15e8010b4df5253cc9",
+    "ftir_locator": "7_Source Data.xlsx / Supplementary Fig. 40 / A and D (named product P(Th3-NDI), not monomer columns)",
+    "tg_C": 75,
+    "tg_locator": "Article Fig. 3(d) and Supplementary Table 5, P(Th3-NDI), DSC Tg 75 °C",
+    "license": "CC BY 4.0; Figshare source data",
+    "pairing": "Same author-named synthesized product; IR and DSC measured on separate specimens",
+    "structure_level": "Defined thiophene donor and NDI acceptor; crosslinked network; no periodic PSMILES",
+    "recipe": "Synthesized polymer P(Th3-NDI); donor has exactly 3 thiol groups and 3 thiophene rings, acceptor fixed. Distinct covalent structure, not mixture ratio.",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 313,
+        "unit": "°C",
+        "method": "Thermogravimetric analysis, 10% weight loss",
+        "locator": "Supplementary Table 5, P(Th3-NDI); Supplementary Fig. 88"
+      }
+    ]
+  },
+  {
+    "key": "Th4-NDI",
+    "name": "Donor–acceptor polymer P(Th4-NDI)",
+    "chemical_identity": "2026-donor-acceptor-cans:Th4-NDI",
+    "file": "spectra.zip",
+    "archive_member": "Th4-NDI.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "74d74743dcbffa0abf2fff22b5c651e96da95a7000c5bfaea731075e8c47e956",
+    "ftir_locator": "7_Source Data.xlsx / Fig. 3c / A and D (named product P(Th4-NDI), not monomer columns)",
+    "tg_C": 82,
+    "tg_locator": "Article Fig. 3(d) and Supplementary Table 5, P(Th4-NDI), DSC Tg 82 °C",
+    "license": "CC BY 4.0; Figshare source data",
+    "pairing": "Same author-named synthesized product; IR and DSC measured on separate specimens",
+    "structure_level": "Defined thiophene donor and NDI acceptor; crosslinked network; no periodic PSMILES",
+    "recipe": "Synthesized polymer P(Th4-NDI); donor has exactly 4 thiol groups and 4 thiophene rings, acceptor fixed. Distinct covalent structure, not mixture ratio.",
+    "extra_properties": [
+      {
+        "property": "Td10",
+        "value": 347,
+        "unit": "°C",
+        "method": "Thermogravimetric analysis, 10% weight loss",
+        "locator": "Supplementary Table 5, P(Th4-NDI); Supplementary Fig. 88"
+      }
+    ]
+  }
+]

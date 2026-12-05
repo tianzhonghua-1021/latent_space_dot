@@ -39,6 +39,7 @@ C=[
  ('goeschl_lcm_2024','https://doi.org/10.48436/9d7a0-wqh32','https://doi.org/10.26434/chemrxiv-2024-h62w7','DSC second heating, 10 K/min; recomputed half-height of step in measured raw curve'),
  ('anagwu_2025','https://doi.org/10.6084/m9.figshare.26196461.v3','https://doi.org/10.1016/j.reactfunctpolym.2025.106186','Dynamic DSC of cured polymer, 10 K/min; author Fig. 2'),
  ('kohlan_2024','https://doi.org/10.5281/zenodo.10996743','https://doi.org/10.1016/j.carbpol.2024.122173','Oscillatory rheology'),
+ ('donor_2026','https://doi.org/10.6084/m9.figshare.31288396.v1','https://doi.org/10.1038/s41467-026-69788-0','DSC; author Fig. 3(d) and Supplementary Table 5'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}

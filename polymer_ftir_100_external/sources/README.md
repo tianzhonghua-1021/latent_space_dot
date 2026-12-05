@@ -45,3 +45,5 @@
 - **Anagwu 等**：[Figshare v3](https://doi.org/10.6084/m9.figshare.26196461.v3)；[DataCite 许可登记](https://api.datacite.org/dois/10.6084/m9.figshare.26196461.v3)明确为 CC BY 4.0。核对 `polyBHDS-a` 固化列与 `10°C per min postcure` 原始 DSC 列；[作者预印本图 2](https://doi.org/10.26434/chemrxiv-2023-c4dgb)给出固化材料 Tg 155 °C。论文 §2.1 和 Scheme 1 给出明确小分子组分。
 
 - **Behroozi Kohlan 等**：[数值归档](https://doi.org/10.5281/zenodo.10996743)，CC BY 4.0，[论文](https://doi.org/10.1016/j.carbpol.2024.122173)。原始 ASC 对应两种不同共价键网络，取同名未自愈参考样的 Discovery HR-2 平行板初始时间扫描，37 °C、10 Hz 的 G′；以 OpenReadout 0.4.0 换算并取这 20 个点的中位数。红外和流变按配方对齐，未声称同一试件，无 DSC Tg。
+
+- **供体–受体系列**：[源工作簿](https://doi.org/10.6084/m9.figshare.31288396.v1)，CC BY 4.0；[论文](https://doi.org/10.1038/s41467-026-69788-0)与[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC13315617.1/41467_2026_69788_MOESM1_ESM.pdf)。三种不同的巯基供体均是结构精确并单独表征的分子，不是商业聚合物型混合原料。用补图 39、40 和正文图 3c 各自产物列的实测数值谱，与图 3d 和补表 5 的 DSC Tg 及 TGA 值按材料名对应。
