@@ -50,6 +50,26 @@
     "Tm_PEO_segment": 1,
     "Tm_PA_segment": 1
   },
+  "ftir_tg_structure_cohort": {
+    "dsc": {
+      "all_tg": 26,
+      "repeat_unit_psmiles": 10,
+      "named_monomers_or_precursors": 14,
+      "not_resolved": 2,
+      "has_structure": 24,
+      "named_polymeric_precursor_only": 3,
+      "has_psmiles_or_defined_monomers": 21
+    },
+    "dsc_or_dma": {
+      "all_tg": 27,
+      "repeat_unit_psmiles": 10,
+      "named_monomers_or_precursors": 15,
+      "not_resolved": 2,
+      "has_structure": 25,
+      "named_polymeric_precursor_only": 3,
+      "has_psmiles_or_defined_monomers": 22
+    }
+  },
   "with_some_columns": {
     "full_ftir": 51,
     "fine_ftir": 51,

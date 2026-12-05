@@ -38,3 +38,11 @@
 - [Lu 等噻吩共聚酯](https://doi.org/10.17632/bgsfv5w7sr.1)：两条已入库；PBAD 参考材料的 FTIR/DSC 数字编号尚未明确，其他 TDCA 比例与编号 10 的共聚单体相同，不计。
 - [PBT 固相缩聚](https://doi.org/10.5281/zenodo.18609652)：有 DSC 原曲线和 MALDI-TOF，但未确认成品 FTIR；数据扩展名本身不能证实是红外。
 - [Hanulikova 等橡胶](https://doi.org/10.5281/zenodo.13912495)：有外部原始数据归档，需确认其中是否包含可定位的数值光谱、纯/交联聚合物配方及对应的力学数据。
+
+### 针对实测 Tg 与结构交集的补查
+
+- [Lozano Perez 等 NBR 的论文](https://doi.org/10.1002/anie.202525705)：已核对支持文件真实名称 `ANIE-65-e25705-s001.docx`（PMC13110760），但本轮只取得文章 XML，没有取到可读的支持文件。尚不能把原始 DSC 文件名和 3 条已入库谱逐一对上，Tg 不添。
+- [Arias Ponce 水凝胶](https://doi.org/10.5061/dryad.ht76hdrr2)：有可定位的功能化与对照 FTIR、NaCl 物性；归档数字文件下载地址本轮未成功，尚未确认波数覆盖和是否能逐样配对。
+- [Karnaukh 和 Xie 的光致嵌段共聚物](https://doi.org/10.5061/dryad.1vhhmgr4r)、[点击化学聚合物网络](https://doi.org/10.5061/dryad.5x69p8d1v)：已查官方文件清单，尚未成功取得可读原谱，未计。
+- [NIST 动态键聚乙烯](https://data.nist.gov/od/id/mds2-3501)，论文 [Centellas 等](https://doi.org/10.1021/jacs.5c13586)：归档有 ATR-FTIR、DSC、结构与多项属性，优先审样品和连接键。只改相同连接元件间距或聚乙烯链长不自动算新聚合物。
+- [Hanulikova 橡胶纳米复合物](https://doi.org/10.5281/zenodo.13912495)：下载成功。论文原料为天然橡胶与 NBR 混合硫化，并另加加工助剂/填料；不当作独立纯聚合物计数。

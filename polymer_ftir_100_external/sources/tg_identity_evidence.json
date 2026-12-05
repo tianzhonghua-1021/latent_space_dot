@@ -1,0 +1,83 @@
+{
+  "diepenbroek_2025:EDi-8b": {
+    "names": "3-sulfopropyl methacrylate (SPMA); 2-hydroxyethyl methacrylate (HEMA)",
+    "locator": "Study composition tables and archived EDi-8b; https://doi.org/10.1016/j.polymer.2024.127934",
+    "note": "Named network-forming monomers, not a single fixed sequence."
+  },
+  "benes_2026:P1T": {
+    "names": "D-isosorbide bis(acetoacetate); propane-2,2-di(2-furylmethylamine) (PDFA); tris(2-aminoethyl)amine (TREN)",
+    "locator": "Figure 1 and Table 1; https://doi.org/10.1021/acspolymersau.6c00063",
+    "note": "Crosslinked network; no unique linear PSMILES."
+  },
+  "benes_2026:X1T": {
+    "names": "D-isosorbide bis(acetoacetate); m-xylylenediamine (XYDI); tris(2-aminoethyl)amine (TREN)",
+    "locator": "Figure 1 and Table 1; https://doi.org/10.1021/acspolymersau.6c00063",
+    "note": "Crosslinked network; no unique linear PSMILES."
+  },
+  "benes_2026:P1J": {
+    "names": "D-isosorbide bis(acetoacetate); propane-2,2-di(2-furylmethylamine) (PDFA); Jeffamine T-403",
+    "locator": "Figure 1 and Table 1; https://doi.org/10.1021/acspolymersau.6c00063",
+    "note": "Known named feedstocks, including commercial polyether triamine; no unique polymer or macromonomer chain length.",
+    "named_polymeric_precursor_only": true
+  },
+  "benes_2026:X1J": {
+    "names": "D-isosorbide bis(acetoacetate); m-xylylenediamine (XYDI); Jeffamine T-403",
+    "locator": "Figure 1 and Table 1; https://doi.org/10.1021/acspolymersau.6c00063",
+    "note": "Known named feedstocks, including commercial polyether triamine; no unique polymer or macromonomer chain length.",
+    "named_polymeric_precursor_only": true
+  },
+  "bella_2021:PL": {
+    "locator": "Experimental section; https://doi.org/10.1021/acssuschemeng.1c01882",
+    "note": "Heterogeneous kraft lignin; a fixed complete monomer list is not established for this sample."
+  },
+  "bella_2021:LM2": {
+    "locator": "Experimental section and Fig. 5a; https://doi.org/10.1021/acssuschemeng.1c01882",
+    "note": "Crosslinker PEG diglycidyl ether is identified, but the oxidized kraft lignin feedstock remains structurally heterogeneous."
+  },
+  "hubina_2024:DAP-0": {
+    "names": "4,4′-oxydiphthalic anhydride (ODPA); 4,4′-(1,4-phenylenediisopropylidene)bisaniline (BIS P)",
+    "locator": "Abstract, Scheme 1, Table 3; https://doi.org/10.1039/D4RA06443G"
+  },
+  "hubina_2024:DAP-0.5": {
+    "names": "4,4′-oxydiphthalic anhydride (ODPA); 4,4′-(1,4-phenylenediisopropylidene)bisaniline (BIS P); 2,6-diaminopyridine",
+    "locator": "Abstract, Scheme 1, Table 3; https://doi.org/10.1039/D4RA06443G",
+    "note": "Known random copolyimide constituents, not a fixed sequence."
+  },
+  "glosz_2022:PMS-g-PDI0.5-PEG0.5": {
+    "names": "hydrosilylation-active polymethylsiloxane backbone; allyl-functionalized perylene diimide (PDI-allyl); polyethylene glycol graft",
+    "locator": "Article synthesis and dataset labels; https://doi.org/10.1016/j.eurpolymj.2021.110878",
+    "note": "Named polymeric graft components, not a set of exact low-molecular-weight monomer SMILES.",
+    "named_polymeric_precursor_only": true
+  },
+  "saini_2025:G80": {
+    "names": "ethylene glycol",
+    "locator": "Article description and Fig. 1; https://doi.org/10.1021/acssuschemeng.5c00886",
+    "note": "Monomer known; mixed ester/ether sequence not encoded."
+  },
+  "cheng_2019:PyDPM-PMDA": {
+    "names": "triarylmethane diamine PyDPM (article Scheme 1); pyromellitic dianhydride (PMDA)",
+    "locator": "Schemes 1–2 and Table 3; https://doi.org/10.1098/rsos.190196"
+  },
+  "cheng_2019:PyDPM-BPDA": {
+    "names": "triarylmethane diamine PyDPM (article Scheme 1); 3,3′,4,4′-biphenyltetracarboxylic dianhydride (BPDA)",
+    "locator": "Schemes 1–2 and Table 3; https://doi.org/10.1098/rsos.190196"
+  },
+  "cheng_2019:PyDPM-ODPA": {
+    "names": "triarylmethane diamine PyDPM (article Scheme 1); 4,4′-oxydiphthalic anhydride (ODPA)",
+    "locator": "Schemes 1–2 and Table 3; https://doi.org/10.1098/rsos.190196"
+  },
+  "cheng_2019:PyDPM-6FDA": {
+    "names": "triarylmethane diamine PyDPM (article Scheme 1); 4,4′-(hexafluoroisopropylidene)diphthalic anhydride (6FDA)",
+    "locator": "Schemes 1–2 and Table 3; https://doi.org/10.1098/rsos.190196"
+  },
+  "lu_2026:PBAT": {
+    "names": "1,4-butanediol; adipic acid; terephthalic acid",
+    "locator": "Materials description and archive index 1; https://doi.org/10.17632/bgsfv5w7sr.1",
+    "note": "Named copolyester constituents, not a fixed sequence."
+  },
+  "lu_2026:PBAT-TDCA50": {
+    "names": "1,4-butanediol; adipic acid; terephthalic acid; thiophene-2,5-dicarboxylic acid",
+    "locator": "Materials description and archive index 10; https://doi.org/10.17632/bgsfv5w7sr.1",
+    "note": "The 50% refers to aromatic-acid feed, not repeat-unit sequence or a measured incorporation fraction."
+  }
+}

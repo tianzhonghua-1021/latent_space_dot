@@ -193,6 +193,40 @@ def build(out):
     V={k:np.asarray(v,float) for k,v in dict(full_ftir=full,fine_ftir=fine,rdkit=rdkit,polymer=polymer,chain=chain).items()}
     assert all(np.isfinite(V['full_ftir']).sum(1)>300)
     for name,rows in [('materials.csv',materials),('spectra.csv',spectra),('properties.csv',properties)]:write(out/name,rows)
+    # Keep each Tg measurement method distinct; count unique polymers, not property rows.
+    evidence=json.loads((HERE/'sources'/'tg_identity_evidence.json').read_text())
+    assert set(evidence)<=set(ids)
+    p_by={(r['polymer_id'],r['property']):r for r in properties}
+    assert len(p_by)==len(properties)
+    spec_by={r['polymer_id']:r for r in spectra}
+    cohort=[]
+    for m in materials:
+        uid=m['polymer_id']
+        dsc=p_by.get((uid,'Tg'),{})
+        dma=p_by.get((uid,'Tg_DMA'),{})
+        if not (dsc or dma):
+            continue
+        e=evidence.get(uid,{})
+        spec=spec_by[uid]
+        tier=('repeat_unit_psmiles' if m['repeat_smiles'] else
+              'named_monomers_or_precursors' if e.get('names') else 'not_resolved')
+        cohort.append(dict(polymer_id=uid,name=m['name'],identity_tier=tier,
+            tg_dsc_K=dsc.get('value',''),tg_dma_K=dma.get('value',''),
+            repeat_psmiles=m['repeat_smiles'],monomer_or_precursor_names=e.get('names',''),
+            named_polymeric_precursor_only=e.get('named_polymeric_precursor_only',False),
+            identity_source=e.get('locator',dsc.get('paper') or dsc.get('archive') or spec['archive']),
+            identity_note=e.get('note','Two-ended repeat unit; not a claim of experimental chain conformers.' if m['repeat_smiles'] else ''),
+            spectrum_archive=spec['archive'],spectrum_locator=spec['locator'],
+            dsc_locator=dsc.get('locator',''),dma_locator=dma.get('locator','')))
+    write(out/'tg_structure_cohort.csv',cohort)
+    def count_tg(rows):
+        return {'all_tg':len(rows),**{tier:sum(r['identity_tier']==tier for r in rows) for tier in
+            ('repeat_unit_psmiles','named_monomers_or_precursors','not_resolved')},
+            'has_structure':sum(r['identity_tier']!='not_resolved' for r in rows),
+            'named_polymeric_precursor_only':sum(r['named_polymeric_precursor_only'] for r in rows),
+            'has_psmiles_or_defined_monomers':sum(r['identity_tier']!='not_resolved' and not r['named_polymeric_precursor_only'] for r in rows)}
+    tg_identity_counts={'dsc':count_tg([r for r in cohort if r['tg_dsc_K']!='']),
+                        'dsc_or_dma':count_tg(cohort)}
     # Each matrix uses identical row IDs; exclude all-NaN molecular blocks when training.
     np.savez_compressed(out/'features.npz',polymer_id=ids,grid_cm1=GRID,
         fine_names=[f'{lo}-{hi} {f}' for lo,hi in BANDS for f in FULL],**V)
@@ -200,6 +234,7 @@ def build(out):
        'source_counts':dict(Counter(r['study'] for r in materials)),
        'repeat_unit_smiles':sum(bool(r['repeat_smiles']) for r in materials),
        'by_property':dict(Counter(r['property'] for r in properties)),
+       'ftir_tg_structure_cohort':tg_identity_counts,
        'with_some_columns':{k:int(np.isfinite(x).any(1).sum()) for k,x in V.items()},
        'warning':'Do not score a five-view benchmark until many more independent, structure-resolved materials are available.'}
     (out/'audit.json').write_text(json.dumps(a,indent=2)+'\n',encoding='utf8')
