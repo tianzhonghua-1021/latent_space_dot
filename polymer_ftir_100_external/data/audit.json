@@ -1,8 +1,8 @@
 {
-  "verified": 43,
+  "verified": 51,
   "goal": 100,
-  "verified_sources": 17,
-  "remaining": 57,
+  "verified_sources": 21,
+  "remaining": 49,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 2,
@@ -21,15 +21,19 @@
     "bhuyan_2023": 1,
     "cheng_2019": 4,
     "zeng_2026": 2,
-    "anisko_2025": 1
+    "anisko_2025": 1,
+    "staiano_2026": 2,
+    "bai_2018": 3,
+    "florekova_2026": 1,
+    "lu_2026": 2
   },
-  "repeat_unit_smiles": 18,
+  "repeat_unit_smiles": 19,
   "by_property": {
-    "Tg": 24,
-    "Tm": 3,
+    "Tg": 26,
+    "Tm": 5,
     "swelling_4h": 1,
     "Td10": 7,
-    "Td50": 10,
+    "Td50": 13,
     "Td5": 5,
     "Td_onset": 3,
     "BET_surface_area": 2,
@@ -41,11 +45,14 @@
     "Mn": 2,
     "Mw": 2,
     "Mz": 2,
-    "oxidation_induction_time": 1
+    "oxidation_induction_time": 1,
+    "Tc_peak_cooling_5Kmin": 2,
+    "Tm_PEO_segment": 1,
+    "Tm_PA_segment": 1
   },
   "with_some_columns": {
-    "full_ftir": 43,
-    "fine_ftir": 43,
+    "full_ftir": 51,
+    "fine_ftir": 51,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

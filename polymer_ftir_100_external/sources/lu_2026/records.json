@@ -1,0 +1,40 @@
+[
+  {
+    "key": "PBAT",
+    "name": "Poly(butylene adipate-co-terephthalate)",
+    "chemical_identity": "lu:pbat-unsubstituted",
+    "structure_level": "copolyester constituents confirmed; no unique periodic sequence",
+    "source_sha256": "3583649431b94bc35d3bd6c5d5d4908e530aa7e7e7640abbc1d03200cb2c7f32",
+    "ftir_format": "zip_abs_csv",
+    "ftir_locator": "Original archive / FTIR/1.txt; absorbance and cm−1 header",
+    "pairing": "cross-check of archive index 1 in FTIR/1.txt, internal DSC numeric ID, and tensile folder 力学性能/PBAT/1.1.txt",
+    "recipe": "PBAT control and one separately copolymerized aromatic comonomer set. Other percentages of the same comonomers are not counted.",
+    "tg_C": -27.98,
+    "tg_locator": "DSC / !&]5[2604070395-1.jpg, numbered instrument report, ISO glass-transition midpoint, not onset or end",
+    "tm_C": 137.39,
+    "tm_locator": "DSC / !&2604070395-1.txt; scan from −50 to 200 °C after cooling; unique exo-up local minimum inside the endotherm marked by the instrument JPEG (114.74 to 149.79 °C), instrument index 4005 Ts=137.392 °C. Archive JPG corroborates endotherm.",
+    "dsc_source_sha256": "c3f8a0d738956bc01ab6025cca1417443508699bdd0f69cb0a66edfb2d65bb76",
+    "file": "spectra.zip",
+    "archive_member": "PBAT.csv",
+    "spectrum_sha256": "07eafe08ade43ce83a3612fda401b36423c818eb3fd50101873d8c13a7bc9c23"
+  },
+  {
+    "key": "PBAT-TDCA50",
+    "name": "PBAT-based copolyester with thiophene-2,5-dicarboxylate, nominal 50% in aromatic acid feed",
+    "chemical_identity": "lu:butylene-adipate-terephthalate-thiophene-2-5-dicarboxylate",
+    "structure_level": "copolyester constituents confirmed; no unique periodic sequence",
+    "source_sha256": "8ddfd557ef2d01a2e18bccf50498c5f92e16044146411f10946bf7ee107fd32c",
+    "ftir_format": "zip_abs_csv",
+    "ftir_locator": "Original archive / FTIR/10.txt; absorbance and cm−1 header",
+    "pairing": "cross-check of archive index 10 in FTIR/10.txt, internal DSC numeric ID, and tensile folder 力学性能/50%/10.1.txt",
+    "recipe": "PBAT control and one separately copolymerized aromatic comonomer set. Other percentages of the same comonomers are not counted.",
+    "tg_C": -24.38,
+    "tg_locator": "DSC / !&]5[2604070395-10.jpg, numbered instrument report, ISO glass-transition midpoint, not onset or end",
+    "tm_C": 84.93,
+    "tm_locator": "DSC / !&2604070395-10.txt; scan from −50 to 200 °C after cooling; unique exo-up local minimum inside the endotherm marked by the instrument JPEG (63.93 to 99.82 °C), instrument index 3690 Ts=84.931 °C. Archive JPG corroborates endotherm.",
+    "dsc_source_sha256": "9ddf8a8cf827fef69ce9bbb9a2d51d7712458d5103889c5b8306c6988c2b0b08",
+    "file": "spectra.zip",
+    "archive_member": "PBAT-TDCA50.csv",
+    "spectrum_sha256": "46162c7d0b06f2d3c38c6b602b471ca99ac77652ede408c7f8b6b06c79f13027"
+  }
+]

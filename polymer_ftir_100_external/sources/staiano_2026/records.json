@@ -1,0 +1,47 @@
+[
+  {
+    "key": "PLLA",
+    "name": "Poly(L-lactide)",
+    "source_sha256": "6213632f6de9d05349be7b51f7346fe9cc75bbb80251f014134d802754e0c9c6",
+    "ftir_format": "zip_percent_t",
+    "ftir_locator": "PLLA-TAP - FTIR Data (PLLA).txt; numerical region below cm-1 / %T; source repository identifies spectra as normalized at 1748 cm−1",
+    "pairing": "same formulation code in instrument FTIR text and DSC crystallization table from the same Zenodo submission",
+    "recipe": "Unmodified PLLA reference",
+    "extra_properties": [
+      {
+        "property": "Tc_peak_cooling_5Kmin",
+        "value": 105.4,
+        "unit": "degC",
+        "locator": "PLLA-TAP - Non-isothermal crystallization data - Tp.txt, TAP (wt%) 0, 5 °C/min column",
+        "method": "DSC cooling crystallization peak, 5 K/min under dry nitrogen, trip through melt before cooling"
+      }
+    ],
+    "smiles": "*O[C@@H](C)C(=O)*",
+    "file": "spectra.zip",
+    "archive_member": "PLLA.csv",
+    "spectrum_sha256": "54bc3a33fb57885db408389fc1aa5bd2ed51d0b47ed7a8829c21a8965d9ea966"
+  },
+  {
+    "key": "TAP04",
+    "name": "Covalently long-chain-branched poly(L-lactide), TAP04",
+    "source_sha256": "f26feb57c20ea2000a816637931cf94256327684ba5282306843fd222d4b8f40",
+    "ftir_format": "zip_percent_t",
+    "ftir_locator": "PLLA-TAP - FTIR Data (TAP04).txt; numerical region below cm-1 / %T; source repository identifies spectra as normalized at 1748 cm−1",
+    "pairing": "same formulation code in instrument FTIR text and DSC crystallization table from the same Zenodo submission",
+    "recipe": "PLLA covalently long-chain-branched using multifunctional triallyl phosphate; retain only one representative of this branch chemistry.",
+    "extra_properties": [
+      {
+        "property": "Tc_peak_cooling_5Kmin",
+        "value": 136.02,
+        "unit": "degC",
+        "locator": "PLLA-TAP - Non-isothermal crystallization data - Tp.txt, TAP (wt%) 0.4, 5 °C/min column",
+        "method": "DSC cooling crystallization peak, 5 K/min under dry nitrogen, trip through melt before cooling"
+      }
+    ],
+    "chemical_identity": "staiano:plla:triallyl-phosphate-branched",
+    "structure_level": "covalently branched polymer, no unique linear repeat",
+    "file": "spectra.zip",
+    "archive_member": "TAP04.csv",
+    "spectrum_sha256": "937f148cf8abbe41d2203422c5565bc077f94219785bb96d439daeb98880f800"
+  }
+]

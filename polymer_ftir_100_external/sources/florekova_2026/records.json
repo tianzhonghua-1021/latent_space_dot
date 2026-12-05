@@ -1,0 +1,33 @@
+[
+  {
+    "key": "Pebax1657-neat",
+    "name": "Pebax 1657 (unfilled polyether-block-amide)",
+    "chemical_identity": "pebax:1657:pa-peo",
+    "structure_level": "block copolymer with no unique periodic chain",
+    "license": "CC BY-NC 4.0; source-specific noncommercial research reuse only",
+    "source_sha256": "7349fb83fa27449f7e6791d8fd1e6dc01610a0ac6acddc37464ca3167003ff94",
+    "ftir_format": "zip_abs_csv",
+    "ftir_locator": "FTIR archive / GACR-24-11041S_FTIR_20240509_Membranes+nanoparticles_V-raw/GACR-24-11041S_FTIR_20240509_neatPebax_V-raw.CSV",
+    "pairing": "same named neat unfilled polymer, FTIR file neatPebax and DSC workbook 0 wt% filler row; not the supported permeation specimen.",
+    "recipe": "Virgin control with polyether and polyamide domains. Measurements of PSF-supported and filler variants are not imported.",
+    "extra_properties": [
+      {
+        "property": "Tm_PEO_segment",
+        "value": 290.35,
+        "unit": "K",
+        "locator": "DSC archive / workbook, 2nd heating, E4, neat Pebax1657 0 wt% filler",
+        "method": "DSC second heating, 15 K/min, segment-specific melting"
+      },
+      {
+        "property": "Tm_PA_segment",
+        "value": 477.85,
+        "unit": "K",
+        "locator": "DSC archive / workbook, 2nd heating, H4, neat Pebax1657 0 wt% filler",
+        "method": "DSC second heating, 15 K/min, segment-specific melting"
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "Pebax1657-neat.csv",
+    "spectrum_sha256": "10db7ed2063ac1c22371c2f76f4bc0ab44b0f96dc34e8d998dfdbd3c31eac6d8"
+  }
+]

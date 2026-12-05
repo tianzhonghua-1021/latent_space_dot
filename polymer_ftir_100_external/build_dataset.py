@@ -25,7 +25,11 @@ C=[
  ('bhuyan_2023','https://doi.org/10.17632/6f2cgkv86x.1','https://doi.org/10.3390/gels9050426','DSC'),
  ('cheng_2019','https://doi.org/10.5061/dryad.7q704rn','https://doi.org/10.1098/rsos.190196','DSC, second heating inflection/mid-transition, 5 K/min under N2'),
  ('zeng_2026','https://doi.org/10.17632/bh85967jdz.1','','not applicable'),
- ('anisko_2025','https://doi.org/10.5281/zenodo.18946029','https://doi.org/10.1021/acsomega.5c00636','DSC')
+ ('anisko_2025','https://doi.org/10.5281/zenodo.18946029','https://doi.org/10.1021/acsomega.5c00636','DSC'),
+ ('staiano_2026','https://doi.org/10.5281/zenodo.21451752','','DSC'),
+ ('bai_2018','https://doi.org/10.17632/fhrypr7rdv.1','','DSC'),
+ ('florekova_2026','https://doi.org/10.5281/zenodo.18196625','https://doi.org/10.1016/j.seppur.2025.135107','DSC, second heating, 15 K/min'),
+ ('lu_2026','https://doi.org/10.17632/bgsfv5w7sr.1','','DSC, instrument ISO midpoint (Tg) or second-heating peak (Tm), 10 K/min')
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
@@ -44,7 +48,7 @@ def spectrum(path, record):
             raise ValueError('Nonpositive transmittance cannot convert to absorbance')
         a[:,1]=-np.log10(a[:,1]/100.)
         unit='absorbance (dimensionless), converted from archived %T'
-    elif record.get('ftir_format') in ('zip_numeric_ir','zip_abs_csv','zip_percent_t'):
+    elif record.get('ftir_format') in ('zip_numeric_ir','zip_abs_csv','zip_percent_t','zip_fraction_t'):
         with zipfile.ZipFile(path) as z:
             b=z.read(record['archive_member'])
         if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:
@@ -59,6 +63,11 @@ def spectrum(path, record):
                 a=a[~invalid]
             a[:,1]=-np.log10(a[:,1]/100.)
             unit='absorbance (dimensionless), converted from archived %T'
+        elif record['ftir_format']=='zip_fraction_t':
+            if not np.all((a[:,1]>0)&(a[:,1]<1.1)):
+                raise ValueError('Unexpected fractional transmission range')
+            a[:,1]=-np.log10(a[:,1])
+            unit='absorbance (dimensionless), converted from archived fractional transmittance'
         elif record['ftir_format']=='zip_numeric_ir':
             unit='intensity, as archived; workbook units ambiguous'
     elif record.get('ftir_format')=='shimadzu_txt_t':
@@ -149,7 +158,7 @@ def build(out):
             k=r['key']; uid=group+':'+k; smiles=r.get('smiles')
             materials.append(dict(polymer_id=uid,name=r['name'],study=group,source_item=k,repeat_smiles=smiles or '',
                       chemical_key=manual_key(smiles,r.get('chemical_identity')),structure_level='two-endpoint repeat unit' if smiles else r.get('structure_level','documented network constituents, no unique chain'),
-                      pairing=r.get('pairing','same study and named material/sample; exact physical specimen not confirmed'),recipe=r.get('recipe','')))
+                      pairing=r.get('pairing','same study and named material/sample; exact physical specimen not confirmed'),recipe=r.get('recipe',''),reuse_restriction=r.get('license','')))
             file=path/r['file'];a,unit=spectrum(file,r)
             spectra.append(dict(polymer_id=uid,file=str(file.relative_to(HERE))+(('#'+r['archive_member']) if 'archive_member' in r else ''),n_points=len(a),wn_min=a[0,0],wn_max=a[-1,0],
                       intensity_unit=unit,archive=url,locator=r.get('ftir_locator',file.name),sha256=r.get('spectrum_sha256') or hashlib.sha256(file.read_bytes()).hexdigest()))
@@ -166,6 +175,10 @@ def build(out):
                     lo,hi=q['bracketing_rows']
                     assert lo[4]>50>=hi[4] and hi[1]>lo[1]
                     assert q['value']==round(lo[1]+(50-lo[4])*(hi[1]-lo[1])/(hi[4]-lo[4]),2)
+                if 'tga_bracket_index_C_pct' in q:
+                    lo,hi=q['tga_bracket_index_C_pct']
+                    assert lo[2]>50>=hi[2] and hi[1]>lo[1] and hi[0]==lo[0]+1
+                    assert q['value']==round(lo[1]+(50-lo[2])*(hi[1]-lo[1])/(hi[2]-lo[2]),2)
                 add(q['property'],q['value'],q['unit'],q['locator'],q['method'])
             full.append(np.interp(GRID,a[:,0],a[:,1],left=np.nan,right=np.nan))
             v=np.array([extract(a[:,0],a[:,1],lo,hi,'endpoint')[0] for lo,hi in BANDS])

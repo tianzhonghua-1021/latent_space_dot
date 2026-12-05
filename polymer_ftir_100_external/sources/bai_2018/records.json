@@ -1,0 +1,110 @@
+[
+  {
+    "key": "PNB",
+    "name": "Vinyl-addition polynorbornene (PNB)",
+    "chemical_identity": "bai:vinyl-addition-polynorbornene:PNB",
+    "structure_level": "study-defined polymer identity, no full repeat-unit structure encoded",
+    "source_sha256": "b058242627eeb31ba28fe1711f1ecc4ff76ed8682e9e274b00e98b9de8fa37ce",
+    "ftir_format": "zip_fraction_t",
+    "ftir_locator": "FTIR.7z / FTIR/1-PNB.dpt, two numeric columns",
+    "pairing": "author archive code PNB in both spectra and TGA; FTIR prefix 1 cross-checks internal TGA !HJY-1",
+    "recipe": "Deposited in a vinyl-addition series of separately synthesized functional norbornenes; distinct author code, not number of scans.",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 442.1,
+        "unit": "degC",
+        "locator": "TGA.7z / TGA/PNB.txt, internal !HJY-1; sample-weight curve instrument index 2493–2494",
+        "method": "TGA; linear interpolation of first and only crossing at 50% mass; atmosphere not stated in machine-exported table",
+        "tga_source_sha256": "4b3b0835524c7a0fc8ddcd0c6b1c2abb8ee7329961b79f202430ac15bf98a5b0",
+        "tga_bracket_index_C_pct": [
+          [
+            2493.0,
+            441.956,
+            50.2234
+          ],
+          [
+            2494.0,
+            442.121,
+            49.9699
+          ]
+        ]
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "PNB.csv",
+    "spectrum_sha256": "c12eb6b3919b1d0ba95fecb1f1f957a90bb843b9d33bd295966bf1fb91a6e029"
+  },
+  {
+    "key": "PNBCA",
+    "name": "Vinyl-addition polynorbornene (PNBCA)",
+    "chemical_identity": "bai:vinyl-addition-polynorbornene:PNBCA",
+    "structure_level": "study-defined polymer identity, no full repeat-unit structure encoded",
+    "source_sha256": "bb83af35ad984650d217d137d83d7ee9894f7ac392546b210b3090d534fc89db",
+    "ftir_format": "zip_fraction_t",
+    "ftir_locator": "FTIR.7z / FTIR/2-PNBCA.0, two numeric columns",
+    "pairing": "author archive code PNBCA in both spectra and TGA; FTIR prefix 2 cross-checks internal TGA !HJY-2",
+    "recipe": "Deposited in a vinyl-addition series of separately synthesized functional norbornenes; distinct author code, not number of scans.",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 436.59,
+        "unit": "degC",
+        "locator": "TGA.7z / TGA/PNBCA.txt, internal !HJY-2; sample-weight curve instrument index 2458–2459",
+        "method": "TGA; linear interpolation of first and only crossing at 50% mass; atmosphere not stated in machine-exported table",
+        "tga_source_sha256": "84bd734ea6f0602edb82b97cf81e2438322a2de4a5fa985dd8920d57e6934874",
+        "tga_bracket_index_C_pct": [
+          [
+            2458.0,
+            436.477,
+            50.0079
+          ],
+          [
+            2459.0,
+            436.634,
+            49.9965
+          ]
+        ]
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "PNBCA.csv",
+    "spectrum_sha256": "a1a212e11d4bccc0f1a1af120b887158cfdf09b4a30a7b1bc2fb3f124061e50b"
+  },
+  {
+    "key": "PNBTES",
+    "name": "Vinyl-addition polynorbornene (PNBTES)",
+    "chemical_identity": "bai:vinyl-addition-polynorbornene:PNBTES",
+    "structure_level": "study-defined polymer identity, no full repeat-unit structure encoded",
+    "source_sha256": "972315e3192592ebb58769d4c999092e78b8390cbbf628218c3bcacd3964a6e9",
+    "ftir_format": "zip_fraction_t",
+    "ftir_locator": "FTIR.7z / FTIR/6-PNBTES.DPT, two numeric columns",
+    "pairing": "author archive code PNBTES in both spectra and TGA; FTIR prefix 6 cross-checks internal TGA !HJY-6",
+    "recipe": "Deposited in a vinyl-addition series of separately synthesized functional norbornenes; distinct author code, not number of scans.",
+    "extra_properties": [
+      {
+        "property": "Td50",
+        "value": 524.11,
+        "unit": "degC",
+        "locator": "TGA.7z / TGA/PNBTES.txt, internal !HJY-6; sample-weight curve instrument index 2981–2982",
+        "method": "TGA; linear interpolation of first and only crossing at 50% mass; atmosphere not stated in machine-exported table",
+        "tga_source_sha256": "8d7785f3d1e1c132805e354d94ed9bfa7b7798cc4ef5b3bfb930fc9fd3f19fe6",
+        "tga_bracket_index_C_pct": [
+          [
+            2981.0,
+            524.068,
+            50.0067
+          ],
+          [
+            2982.0,
+            524.23,
+            49.9836
+          ]
+        ]
+      }
+    ],
+    "file": "spectra.zip",
+    "archive_member": "PNBTES.csv",
+    "spectrum_sha256": "50254e76bca303b6bf2675d1a0e57bbc402493c00460f46e7685d93ae985d62e"
+  }
+]
