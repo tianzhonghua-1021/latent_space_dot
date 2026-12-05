@@ -1,0 +1,23 @@
+[
+  {
+    "key": "pCOD",
+    "name": "Polycyclooctadiene (poly(1,4-butadiene), pCOD; BHT-stabilized)",
+    "smiles": "*CC=CC*",
+    "recipe": "Cycloocta-1,5-diene homopolymer; no Oxa comonomer. Alkene stereochemistry is not fixed in the repeat-unit representation.",
+    "pairing": "Same named homopolymer, single COD monomer and the same nominal 0.5 wt% BHT stabilization, precipitation and drying. IR used a small-scale preparation (SI procedure A, Fig. S9); DSC used a separate larger-scale preparation of the same formulation (procedure B, Fig. S22). SI notes minor extra unidentified NMR peaks in the thermal specimens. This is a formulation-level pair, not a same-batch claim. The Oxa copolymer entries are not enrolled because actual incorporation differs across A and B.",
+    "file": "pCOD_IR.CSV",
+    "ftir_format": "author_csv_percent_t_nd",
+    "remote_original_url": "https://conservancy.umn.edu/server/api/core/bitstreams/ff87f452-15b0-4d30-9b71-6d9048a9b3c4/content",
+    "local_derivatives_only": true,
+    "license": "CC BY-NC-ND 4.0, original archive only; derivative spectra and features are local noncommercial only",
+    "n_points": 7002,
+    "wn_min": 624.8232,
+    "wn_max": 4000.122,
+    "raw_unit": "transmittance (%), as archived",
+    "spectrum_sha256": "fc51b9d646d0b586643e64255b7e83b824f8622a19be0c63ca09ace40614cdd8",
+    "dsc_source_sha256": "07f4efdc21fb124ee2f5df5f13509ac7d8695031f1d8d0d44769b223a82fb261",
+    "ftir_locator": "Main and supplemental data/Main Text/Figure 2/pCOD_IR.CSV (byte-identical to SI/Figures S9-S12/pCOD_IR.CSV); 7,002 original numeric %T points.",
+    "tg_C": -84.0,
+    "tg_locator": "Main and supplemental data/Main Text/Figure 3/pCOD_DSC.csv (cycle 3 = second heating), author-reported −84 °C in Thermal characterization § and Fig. 3A; SI Fig. S22. No curve digitization."
+  }
+]

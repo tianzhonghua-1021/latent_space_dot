@@ -382,5 +382,13 @@
     ],
     "locator": "Author materials list and complete sample-13 archive crosswalk; https://doi.org/10.17632/bgsfv5w7sr.1",
     "note": "Complete author archive crosswalk: seven declared formulations (PBAT, five PTA/TDCA substitutions, PBAD endpoint) and identical seven FTIR/DSC IDs. Tensile folders explicitly map 1=PBAT, 8=TDCA10%, 9=30%, 10=50%, 11=70%, 12=90%, leaving 13 uniquely for the no-PTA PBAD endpoint. FTIR/13 report independently lacks the ca. 725–731 and 872–876 cm−1 maxima present in all six PTA-bearing samples. Separate SEM numbering is not used: e.g. PBAT is SEM 5, FTIR/DSC 1. Distinct TDCA/adipate feed with no PTA; no periodic PSMILES assumed. RDKit checks discrete monomer graphs and formulas."
+  },
+  "aguilar_romero_pcod_2025:pCOD": {
+    "names": "Cycloocta-1,5-diene",
+    "monomer_smiles": [
+      "C1=CCCC=CCC1"
+    ],
+    "locator": "https://doi.org/10.1039/D5PY00721F | Fig. 1C, Fig. 2B, Fig. 3A and SI procedures A/B",
+    "note": "Same named homopolymer, single COD monomer and the same nominal 0.5 wt% BHT stabilization, precipitation and drying. IR used a small-scale preparation (SI procedure A, Fig. S9); DSC used a separate larger-scale preparation of the same formulation (procedure B, Fig. S22). SI notes minor extra unidentified NMR peaks in the thermal specimens. This is a formulation-level pair, not a same-batch claim. The Oxa copolymer entries are not enrolled because actual incorporation differs across A and B."
   }
 }

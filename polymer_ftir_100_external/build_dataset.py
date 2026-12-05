@@ -59,6 +59,7 @@ C=[
  ('brodie_peie_2024','https://doi.org/10.17630/b31cd4a0-ad35-439d-a14c-e5a9e1ad4d48','https://doi.org/10.1038/s41467-024-50403-z','DSC, authors reported Entry 1 Tg, 10 K/min under nitrogen'),
  ('mcluskie_polyurea_2023','https://doi.org/10.17630/36c115ac-4dbb-4a87-a3e9-c042f8f1a91e','https://doi.org/10.1039/D3CY00284E','DSC Tg reported for Entry 14 in Table S1 footnote d'),
  ('karimi_pcl_2026','https://doi.org/10.17632/777jmn49br.1','https://doi.org/10.1021/acsomega.6c05235','Experimental first-heating DSC Tg, article Table 1 neat PCL; mean reported by authors'),
+ ('aguilar_romero_pcod_2025','https://doi.org/10.13020/7fxw-6g59','https://doi.org/10.1039/D5PY00721F','Mettler Toledo DSC 1; second heating (cycle 3), author-reported Tg'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
@@ -103,6 +104,17 @@ def spectrum(path, record):
             unit='transmittance (fraction), as archived'
         elif record['ftir_format']=='zip_numeric_ir':
             unit='intensity, as archived; workbook units ambiguous'
+    elif record.get('ftir_format')=='author_csv_percent_t_nd':
+        if not path.is_file():
+            raise FileNotFoundError('Extract the original named CSV according to its source LICENSE_SOURCES.md before requesting local-only derivatives')
+        b=path.read_bytes()
+        if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:
+            raise ValueError('Original spectrum changed')
+        a=np.loadtxt(b.decode('ascii').splitlines(),delimiter=',')
+        if a.shape!=(record['n_points'],2) or not np.all(a[:,1]>0):
+            raise ValueError('Unexpected archived transmittance CSV')
+        a[:,1]=-np.log10(a[:,1]/100.)
+        unit='absorbance (dimensionless), locally converted from archived %T'
     elif record.get('ftir_format')=='shimadzu_txt_t':
         b=path.read_bytes()
         if hashlib.sha256(b).hexdigest()!=record['spectrum_sha256']:

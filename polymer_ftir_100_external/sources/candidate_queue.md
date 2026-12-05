@@ -109,3 +109,6 @@
 - [Ura 等](https://doi.org/10.5281/zenodo.23808798)：PC+ specimen 1 的 7469 个实测红外点和同编号二次 DSC 中点 142.9 °C；按作者使用的链结构图编码。不按极性或试样重复计数。
 - [Bologna 阻燃树脂](https://doi.org/10.6092/unibo/amsacta/9078)：无添加对照是已收录的 DOM–MVL，同一配方加不同比例添加剂不算新聚合物。
 - [PVA／MAA–EA 研究](https://doi.org/10.6084/m9.figshare.6832169.v1) 与[紫外照射聚碳酸酯研究](https://doi.org/10.6084/m9.figshare.7676630.v1)：公开文件是 JPG 和简要结果表，没有红外数值全谱；未计。
+
+- [Aguilar-Romero 等 pCOD/Oxa](https://doi.org/10.13020/7fxw-6g59)：已收录 pCOD 均聚物。补充材料确认红外、DSC 使用相同均聚配方但不同批次；Oxa 共聚物的两批实测掺入量不同（例如 5% 配方分别约 5.21%、5.37%），不纳入。
+- [Warwick 聚醚胺引发聚合](https://doi.org/10.82444/warw.33806947)：开源压缩包 DSC 有 PNIPAM/PDMA，但 IR 目录只有四个聚醚胺及引发剂文件；没有配对的聚合产物数值谱，不能把引发剂谱配上聚合物的 Tg。

@@ -133,7 +133,8 @@ def index(emit_readme=False, private_root=None):
             assert len(xy) == int(s["n_points"])
             save_png(out/fn, xy, unit, uid, m["name"], s["archive"], uid in restricted)
         if uid in restricted:
-            cell = (f'[原始工作簿]({r["remote_original_url"]}) · 不发派生图' if r.get("remote_original_url")
+            remote_label = '原始数据压缩包' if r.get('ftir_format')=='author_csv_percent_t_nd' else '原始工作簿'
+            cell = (f'[{remote_label}]({r["remote_original_url"]}) · 不发派生图' if r.get("remote_original_url")
                     else f'[原始谱文件]({s["file"].split("#",1)[0]})<br>[原始档案]({s["archive"]}) · 不发派生图')
         else:
             cell = f'<a href="{relative}"><img src="{relative}" width="205" alt="{plain(uid)} FTIR"></a><br>[数值来源]({s["archive"]})'
