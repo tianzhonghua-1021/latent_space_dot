@@ -1,0 +1,17 @@
+[
+  {
+    "key": "polyBHDS-a",
+    "name": "Disulfide-bearing polybenzoxazine vitrimer (polyDHPDS-a / polyBHDS-a)",
+    "chemical_identity": "anagwu:phenolic-disulfide-aniline-formaldehyde-benzoxazine",
+    "file": "spectra.zip",
+    "archive_member": "polyBHDS-a.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "a42e47c954148d4906c6501201dd68ce9f44ac1d3a90213515f2855ce5552bba",
+    "ftir_locator": "FTIR_spectroscopy.xlsx (Figshare file 47468903) / polyBHDS-a / A:B; cured polymer",
+    "tg_C": 155,
+    "tg_locator": "Author preprint Figure 2 and §3.2, labeled cured-polymer Tg 155 °C; original DSC_cure_Tg.xlsx (Figshare 47468900), sheet 10°C per min postcure. Not the uncured monomer at 25 °C.",
+    "license": "CC BY 4.0, DataCite rights for Figshare v3",
+    "pairing": "Same cured, named vitrimer in author-specific FTIR and postcure DSC workbooks; separate specimens",
+    "structure_level": "Defined small-molecule precursors and monomer; crosslinked network, no unique linear PSMILES"
+  }
+]

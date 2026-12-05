@@ -41,3 +41,5 @@
 
 - **Morozov 等补实测 Tg**：原文 [Figure 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC6806451.1/gr3.jpg) 数字标签把未磺化的 HPPhNB 和酸型 SHPPhNB Tg 分别标为 43.78 与 70.93 °C；只读作者标注，不由图片描点。二者分别配 Figure 2a,b 的原始数值红外。换反离子不计。
 - **Göschl 等的 LCM 系列**：[原工作簿](https://doi.org/10.48436/9d7a0-wqh32) CC BY 4.0，[论文预印本](https://doi.org/10.26434/chemrxiv-2024-h62w7)。五种网络使用明确不同的共价交联组分，同一网络只换比例不另计。FTIR 至 515–4000 cm⁻¹，配同名配方实测储能模量。TEMPIC、TMPMP 和 ETTMP 网络的 Tg 从第二次升温的公开数字热流曲线重算中点；三条在基线区间平移 ±3 °C 时的差异均低于 1 °C。将 DSC 派生值与 DMA 区分。ETTMP 组成不完全明确，只计总量和放宽口径。CHTT 和 CHTT+ETTMP 的 DSC 台阶不足，未填 Tg。
+
+- **Anagwu 等**：[Figshare v3](https://doi.org/10.6084/m9.figshare.26196461.v3)；[DataCite 许可登记](https://api.datacite.org/dois/10.6084/m9.figshare.26196461.v3)明确为 CC BY 4.0。核对 `polyBHDS-a` 固化列与 `10°C per min postcure` 原始 DSC 列；[作者预印本图 2](https://doi.org/10.26434/chemrxiv-2023-c4dgb)给出固化材料 Tg 155 °C。论文 §2.1 和 Scheme 1 给出明确小分子组分。

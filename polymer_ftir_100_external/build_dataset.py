@@ -37,6 +37,7 @@ C=[
  ('cowger_2024', 'https://doi.org/10.5281/zenodo.7772572', 'https://doi.org/10.1007/s00216-024-05127-w', 'HPU Polymer Kit 1.0 DSC (TRIOS); run parameters unavailable in public sample metadata'),
  ('goeschl_2025','https://doi.org/10.48436/hpa43-sqq64','https://doi.org/10.1038/s41467-025-64092-9','DSC, first heating; Supplementary Note 4 and Table 3'),
  ('goeschl_lcm_2024','https://doi.org/10.48436/9d7a0-wqh32','https://doi.org/10.26434/chemrxiv-2024-h62w7','DSC second heating, 10 K/min; recomputed half-height of step in measured raw curve'),
+ ('anagwu_2025','https://doi.org/10.6084/m9.figshare.26196461.v3','https://doi.org/10.1016/j.reactfunctpolym.2025.106186','Dynamic DSC of cured polymer, 10 K/min; author Fig. 2'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
