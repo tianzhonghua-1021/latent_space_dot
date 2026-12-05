@@ -1,8 +1,8 @@
 {
-  "verified": 67,
+  "verified": 73,
   "goal": 100,
-  "verified_sources": 27,
-  "remaining": 33,
+  "verified_sources": 28,
+  "remaining": 27,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 3,
@@ -16,7 +16,7 @@
     "saini_2025": 1,
     "lozano_2026": 3,
     "schweng_2025": 2,
-    "morozov_2019": 1,
+    "morozov_2019": 2,
     "bhuyan_2023": 1,
     "cheng_2019": 4,
     "zeng_2026": 2,
@@ -31,11 +31,12 @@
     "du_2025": 2,
     "du_myrcene_2025": 2,
     "cowger_2024": 7,
-    "goeschl_2025": 1
+    "goeschl_2025": 1,
+    "goeschl_lcm_2024": 5
   },
   "repeat_unit_smiles": 24,
   "by_property": {
-    "Tg": 45,
+    "Tg": 50,
     "Tm": 10,
     "swelling_4h": 1,
     "Td10": 7,
@@ -55,26 +56,27 @@
     "Tc_peak_cooling_5Kmin": 2,
     "Tm_PEO_segment": 1,
     "Tm_PA_segment": 1,
-    "Tg_hard_domain": 1
+    "Tg_hard_domain": 1,
+    "storage_modulus_near_25C": 5
   },
   "ftir_tg_structure_cohort": {
     "dsc": {
-      "all_tg": 45,
+      "all_tg": 50,
       "repeat_unit_psmiles": 16,
-      "named_monomers_or_precursors": 27,
+      "named_monomers_or_precursors": 32,
       "not_resolved": 2,
-      "has_structure": 43,
-      "named_polymeric_precursor_only": 5,
-      "has_psmiles_or_defined_monomers": 38
+      "has_structure": 48,
+      "named_polymeric_precursor_only": 6,
+      "has_psmiles_or_defined_monomers": 42
     },
     "dsc_or_dma": {
-      "all_tg": 46,
+      "all_tg": 51,
       "repeat_unit_psmiles": 16,
-      "named_monomers_or_precursors": 28,
+      "named_monomers_or_precursors": 33,
       "not_resolved": 2,
-      "has_structure": 44,
-      "named_polymeric_precursor_only": 5,
-      "has_psmiles_or_defined_monomers": 39
+      "has_structure": 49,
+      "named_polymeric_precursor_only": 6,
+      "has_psmiles_or_defined_monomers": 43
     }
   },
   "raw_spectra_available_for_all_rows": true,
@@ -86,8 +88,8 @@
   ],
   "includes_local_only_derivatives": false,
   "with_some_columns": {
-    "full_ftir": 63,
-    "fine_ftir": 63,
+    "full_ftir": 69,
+    "fine_ftir": 69,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

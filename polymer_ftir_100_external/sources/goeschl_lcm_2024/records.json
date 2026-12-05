@@ -1,0 +1,123 @@
+[
+  {
+    "key": "ETTMP",
+    "name": "LCM–ETTMP thiol–ene network",
+    "chemical_identity": "goeschl-lcm:ETTMP",
+    "file": "spectra.zip",
+    "archive_member": "ETTMP.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "b5c898b71b3bc69c3d3eade5b87b854f96f1d8f86719dd8adbb9f379048b91ea",
+    "ftir_locator": "Raw Data.xlsx / Sup.Fig. 16-IR Spectroscopy / L:M / LCM + ETTMP Bulk Cured Polymer / measured transmission",
+    "license": "CC BY 4.0",
+    "pairing": "Same explicitly named bulk-cured formulation across ATR, DMA and DSC; separate specimens",
+    "structure_level": "Three-dimensional network; no periodic linear PSMILES",
+    "recipe": "LCM + ETTMP bulk cured polymer; Ethoxylated trimethylolpropane tri(3-mercaptopropionate) (ETTMP); same formulation with a changed ratio or processing is not counted again.",
+    "extra_properties": [
+      {
+        "property": "storage_modulus_near_25C",
+        "value": 8.5767,
+        "unit": "MPa",
+        "method": "DMA torsion 1 Hz, 2 °C/min, 0.1% strain; nearest recorded point to 25 °C (not extrapolated)",
+        "locator": "Figure 3C,D-DMA / B:C, measured point 24.960 °C, 8.5767 MPa"
+      }
+    ],
+    "tg_C": -36.4,
+    "tg_locator": "Figure 3A,B-DSC, LCM + ETTMP bulk cured polymer, Heating 2 (10 °C/min); recalculated half-height crossing between extrapolated baselines (-68, -51) and (-18, -5) °C, ±3 °C baseline-window shifts yield -36.63 to -36.17 °C; supporting_dsc.zip / ETTMP_heat2.csv"
+  },
+  {
+    "key": "TEMPIC",
+    "name": "LCM–TEMPIC thiol–ene network",
+    "chemical_identity": "goeschl-lcm:TEMPIC",
+    "file": "spectra.zip",
+    "archive_member": "TEMPIC.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "5dde4d1d8791793b6d88651f6dd3c042b6582a9cb0fbc3fe90853c17115ed80e",
+    "ftir_locator": "Raw Data.xlsx / Sup.Fig. 16-IR Spectroscopy / R:S / LCM + TEMPIC Bulk Cured Polymer / measured transmission",
+    "license": "CC BY 4.0",
+    "pairing": "Same explicitly named bulk-cured formulation across ATR, DMA and DSC; separate specimens",
+    "structure_level": "Three-dimensional network; no periodic linear PSMILES",
+    "recipe": "LCM + TEMPIC bulk cured polymer; tris[(3-mercaptopropionyloxy)ethyl] isocyanurate (TEMPIC); same formulation with a changed ratio or processing is not counted again.",
+    "extra_properties": [
+      {
+        "property": "storage_modulus_near_25C",
+        "value": 368.91,
+        "unit": "MPa",
+        "method": "DMA torsion 1 Hz, 2 °C/min, 0.1% strain; nearest recorded point to 25 °C (not extrapolated)",
+        "locator": "Figure 3C,D-DMA / F:G, measured point 24.750 °C, 368.91 MPa"
+      }
+    ],
+    "tg_C": 27.2,
+    "tg_locator": "Figure 3A,B-DSC, LCM + TEMPIC bulk cured polymer, Heating 2 (10 °C/min); recalculated half-height crossing between extrapolated baselines (-15, 4) and (42, 57) °C, ±3 °C baseline-window shifts yield 26.88 to 27.23 °C; supporting_dsc.zip / TEMPIC_heat2.csv"
+  },
+  {
+    "key": "TMPMP",
+    "name": "LCM–TMPMP thiol–ene network",
+    "chemical_identity": "goeschl-lcm:TMPMP",
+    "file": "spectra.zip",
+    "archive_member": "TMPMP.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "812c9f596c4b4d1d2ae71ed62c158877b13abaeef898c521ae0d1300fc917ec5",
+    "ftir_locator": "Raw Data.xlsx / Sup.Fig. 16-IR Spectroscopy / X:Y / LCM + TMPMP Bulk Cured Polymer / measured transmission",
+    "license": "CC BY 4.0",
+    "pairing": "Same explicitly named bulk-cured formulation across ATR, DMA and DSC; separate specimens",
+    "structure_level": "Three-dimensional network; no periodic linear PSMILES",
+    "recipe": "LCM + TMPMP bulk cured polymer; trimethylolpropane tris(3-mercaptopropionate) (TMPMP); same formulation with a changed ratio or processing is not counted again.",
+    "extra_properties": [
+      {
+        "property": "storage_modulus_near_25C",
+        "value": 90.458,
+        "unit": "MPa",
+        "method": "DMA torsion 1 Hz, 2 °C/min, 0.1% strain; nearest recorded point to 25 °C (not extrapolated)",
+        "locator": "Figure 3C,D-DMA / J:K, measured point 25.100 °C, 90.458 MPa"
+      }
+    ],
+    "tg_C": 7.3,
+    "tg_locator": "Figure 3A,B-DSC, LCM + TMPMP bulk cured polymer, Heating 2 (10 °C/min); recalculated half-height crossing between extrapolated baselines (-32, -16) and (29, 45) °C, ±3 °C baseline-window shifts yield 7.03 to 7.74 °C; supporting_dsc.zip / TMPMP_heat2.csv"
+  },
+  {
+    "key": "CHTT",
+    "name": "LCM–CHTT thiol–ene network",
+    "chemical_identity": "goeschl-lcm:CHTT",
+    "file": "spectra.zip",
+    "archive_member": "CHTT.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "ac002f623d23943f342748401666b9649e7bc889ae03f9a98172c5e6c3238a9a",
+    "ftir_locator": "Raw Data.xlsx / Sup.Fig. 16-IR Spectroscopy / AD:AE / LCM + CHTT Bulk Cured Polymer / measured transmission",
+    "license": "CC BY 4.0",
+    "pairing": "Same explicitly named bulk-cured formulation across ATR, DMA and DSC; separate specimens",
+    "structure_level": "Three-dimensional network; no periodic linear PSMILES",
+    "recipe": "LCM + CHTT bulk cured polymer; 1,2,4-cyclohexanetriethanethiol (CHTT); same formulation with a changed ratio or processing is not counted again.",
+    "extra_properties": [
+      {
+        "property": "storage_modulus_near_25C",
+        "value": 457.77,
+        "unit": "MPa",
+        "method": "DMA torsion 1 Hz, 2 °C/min, 0.1% strain; nearest recorded point to 25 °C (not extrapolated)",
+        "locator": "Figure 3C,D-DMA / N:O, measured point 24.880 °C, 457.77 MPa"
+      }
+    ]
+  },
+  {
+    "key": "CHTT_ETTMP",
+    "name": "LCM–CHTT–ETTMP thiol–ene network",
+    "chemical_identity": "goeschl-lcm:CHTT_ETTMP",
+    "file": "spectra.zip",
+    "archive_member": "CHTT_ETTMP.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "7b8b48e13a817f11a02e60387082461d32942c2e2e476a227487be28520a4219",
+    "ftir_locator": "Raw Data.xlsx / Sup.Fig. 16-IR Spectroscopy / AP:AQ / LCM + 90 end group% CHTT + 10 end group% ETTMP bulk cured polymer / measured transmission",
+    "license": "CC BY 4.0",
+    "pairing": "Same explicitly named bulk-cured formulation across ATR, DMA and DSC; separate specimens",
+    "structure_level": "Three-dimensional network; no periodic linear PSMILES",
+    "recipe": "LCM + 90 end group% CHTT + 10 end group% ETTMP bulk cured polymer; 1,2,4-cyclohexanetriethanethiol (CHTT); Ethoxylated trimethylolpropane tri(3-mercaptopropionate) (ETTMP); same formulation with a changed ratio or processing is not counted again.",
+    "extra_properties": [
+      {
+        "property": "storage_modulus_near_25C",
+        "value": 279.14,
+        "unit": "MPa",
+        "method": "DMA torsion 1 Hz, 2 °C/min, 0.1% strain; nearest recorded point to 25 °C (not extrapolated)",
+        "locator": "Figure 3C,D-DMA / R:S, measured point 25.010 °C, 279.14 MPa"
+      }
+    ]
+  }
+]

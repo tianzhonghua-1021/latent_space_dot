@@ -60,3 +60,6 @@
 - [T 型偶氮聚酰亚胺](https://doi.org/10.18150/IGOVBK) 有两条数值谱和同名 DSC 文件，但作者指出分子量低、呈低聚性质，暂未纳入。独立 [PI-2](https://doi.org/10.18150/ULOCAM) 的 Mw 约 6500，分散度 6.1，不能把它与同化学结构的高分子量 PI-1 算成两个。
 
 - [Cowger/HPU](https://doi.org/10.5281/zenodo.7772572)：数值 ATR plate 2 与原 DSC 热数据对应的 7 个材料已纳入（含改用有 Tg 的 PET 同号样）。同种聚合物的泡沫、纤维与颗粒不重复计，未转用不同试样的性能值。
+
+- [Morozov 图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC6806451.1/gr3.jpg) 两条 Tg 已按原数字标签核实；酸型补测值、未磺化前体新增，不计反离子变化。
+- [Trapping crystallinity 工作簿](https://doi.org/10.48436/9d7a0-wqh32) 已核五种精确 ATR–DMA 配方对应；三种可从第二次 DSC 热流可靠重算 Tg，其中两种交联组分完全明确，可进入严格数。

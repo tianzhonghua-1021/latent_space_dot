@@ -1,0 +1,62 @@
+[
+  {
+    "key": "ETTMP",
+    "baselines": [
+      [
+        -68,
+        -51
+      ],
+      [
+        -18,
+        -5
+      ]
+    ],
+    "tg_C": -36.4,
+    "sensitivity_C": [
+      -36.628,
+      -36.175
+    ],
+    "source_sha256": "4fde2719f1cf98168a90d6f0d666e6aaf597ee462052297646ab1d078510a941",
+    "step_mW_mg": 0.07722
+  },
+  {
+    "key": "TEMPIC",
+    "baselines": [
+      [
+        -15,
+        4
+      ],
+      [
+        42,
+        57
+      ]
+    ],
+    "tg_C": 27.2,
+    "sensitivity_C": [
+      26.879,
+      27.234
+    ],
+    "source_sha256": "2fdadddf14311c7747ec608b626ebf67e0b7d9ad0b82bf7ae08882000929a6f2",
+    "step_mW_mg": 0.045
+  },
+  {
+    "key": "TMPMP",
+    "baselines": [
+      [
+        -32,
+        -16
+      ],
+      [
+        29,
+        45
+      ]
+    ],
+    "tg_C": 7.3,
+    "sensitivity_C": [
+      7.033,
+      7.739
+    ],
+    "source_sha256": "2d1ce56f5316b7c4b21094d04c99f59502769c78b3370eafe5a7f2407f1a08e3",
+    "step_mW_mg": 0.01856
+  }
+]

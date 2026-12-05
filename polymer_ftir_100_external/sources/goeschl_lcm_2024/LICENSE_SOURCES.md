@@ -1,0 +1,1 @@
+Göschl et al. [TU Wien research archive](https://doi.org/10.48436/9d7a0-wqh32), CC BY 4.0; workbook SHA-256 6620b4d54870910e5bf75a64644d177e0e12ab83569b612014c45f08efb79e52. [Author paper](https://doi.org/10.26434/chemrxiv-2024-h62w7). Numeric FTIR and DSC columns exported without smoothing; calculated midpoint is separately labeled.

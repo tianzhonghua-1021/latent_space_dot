@@ -20,6 +20,25 @@
         "method": "AC impedance, neat 83 µm membrane, 0.1 Hz–0.5 MHz, 5 mV, room temperature per Specifications Table"
       }
     ],
-    "spectrum_sha256": "392a5f6b9cdb6708a3ae7ebed73d7f69e1bb3ec0120dc882a03dadc79a81cfed"
+    "spectrum_sha256": "392a5f6b9cdb6708a3ae7ebed73d7f69e1bb3ec0120dc882a03dadc79a81cfed",
+    "tg_C": 70.93,
+    "tg_locator": "Fig. 3(b) explicitly annotated inflection 70.93 °C (I); https://pmc-oa-opendata.s3.amazonaws.com/PMC6806451.1/gr3.jpg"
+  },
+  {
+    "key": "HPPhNB",
+    "name": "Hydrogenated ring-opened poly(5-phenylnorbornene) (not sulfonated)",
+    "file": "HPPhNB.csv",
+    "ftir_format": "abs_csv",
+    "ftir_locator": "Figure 2(a) HPPhNB.0, Bruker a block; raw wavenumber and absorbance, no smoothing",
+    "pairing": "Same polymer code in Figures 2(a) and 3(a); independently measured specimens in the same study",
+    "recipe": "Ring-opened poly(5-phenylnorbornene) hydrogenated before sulfonation; the unmodified acid-free precursor. Do not conflate with vinyl-addition PNB.",
+    "structure_level": "Defined 5-phenylnorbornene monomer and documented backbone hydrogenation",
+    "numeric_export_from": "Figure 2a HPPhNB.0",
+    "source_sha256": "81eb255586fec06530e28d4f841fff182b51dc0a61c95f6eee69a9d2ebb4958b",
+    "chemical_identity": "morozov:hydrogenated-ROMP-poly-5-phenyl-norbornene",
+    "spectrum_sha256": "5524c6ad95bf0f73b91ed958fccf41e8f2b5fc88f342288b24871e13e61a8cd4",
+    "tg_C": 43.78,
+    "tg_locator": "Fig. 3(a) explicitly annotated inflection 43.78 °C (I); https://pmc-oa-opendata.s3.amazonaws.com/PMC6806451.1/gr3.jpg",
+    "license": "CC BY 4.0"
   }
 ]

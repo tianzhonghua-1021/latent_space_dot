@@ -161,5 +161,33 @@
     "names": "1,1′-[1,1′-biphenyl]-4,4′-diyl di-10-undecenoate (BPLC); 1,2,4-cyclohexanetriethanethiol (CHTT)",
     "locator": "https://doi.org/10.48436/hpa43-sqq64 recipe and https://doi.org/10.1038/s41467-025-64092-9, Figure 1 and Methods",
     "note": "Same two network-forming monomers across print states; temperature or post-curing do not add new entries."
+  },
+  "morozov_2019:SHPPhNB": {
+    "names": "5-Phenylnorbornene",
+    "locator": "https://doi.org/10.1016/j.dib.2019.104626 / Scheme 1 and §2.1",
+    "note": "Known parent monomer, explicitly ring-opened, hydrogenated and sulfonated; no unique position/degree encoded. Acid form."
+  },
+  "morozov_2019:HPPhNB": {
+    "names": "5-Phenylnorbornene",
+    "locator": "https://doi.org/10.1016/j.dib.2019.104626 / Scheme 1 and §2.1",
+    "note": "Known monomer, with ring-opening and hydrogenation explicitly documented."
+  },
+  "goeschl_lcm_2024:ETTMP": {
+    "names": "p-[p-(5-hexenyl)benzoyloxy]phenyl p-(5-hexenyl)benzoate (LCM); Ethoxylated trimethylolpropane tri(3-mercaptopropionate) (ETTMP)",
+    "named_polymeric_precursor_only": true,
+    "locator": "https://doi.org/10.48436/9d7a0-wqh32 / Technical details; https://doi.org/10.26434/chemrxiv-2024-h62w7 / Fig. 2 and Comonomer selection",
+    "note": "ETTMP’s distribution is not specified; wider cohort only."
+  },
+  "goeschl_lcm_2024:TEMPIC": {
+    "names": "p-[p-(5-hexenyl)benzoyloxy]phenyl p-(5-hexenyl)benzoate (LCM); tris[(3-mercaptopropionyloxy)ethyl] isocyanurate (TEMPIC)",
+    "named_polymeric_precursor_only": false,
+    "locator": "https://doi.org/10.48436/9d7a0-wqh32 / Technical details; https://doi.org/10.26434/chemrxiv-2024-h62w7 / Fig. 2 and Comonomer selection",
+    "note": "Two defined reactive monomers; covalently distinct network."
+  },
+  "goeschl_lcm_2024:TMPMP": {
+    "names": "p-[p-(5-hexenyl)benzoyloxy]phenyl p-(5-hexenyl)benzoate (LCM); trimethylolpropane tris(3-mercaptopropionate) (TMPMP)",
+    "named_polymeric_precursor_only": false,
+    "locator": "https://doi.org/10.48436/9d7a0-wqh32 / Technical details; https://doi.org/10.26434/chemrxiv-2024-h62w7 / Fig. 2 and Comonomer selection",
+    "note": "Two defined reactive monomers; covalently distinct network."
   }
 }

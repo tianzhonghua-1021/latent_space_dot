@@ -38,3 +38,6 @@
 - **Paszkiewicz 等新增 epNR 原料**：[CC BY 4.0 仪器数据](https://doi.org/10.5281/zenodo.18923448)原封保存 eK.dpt。对照论文图 5(c) 和 §2.2/§3.3，谱中的 837、876、1377、1448、2856、2920、2962 cm⁻¹ 特征和环氧化天然橡胶一致；第二次升温的 DSC 文件指向同一原料，论文报告约 −23 °C。只计一个独立原料，不计未能确定共价身份的混配材料。原始全谱保留约 2361 cm⁻¹ 处对背景敏感的峰，实际建模时可比较遮挡该段的结果。
 
 - **Göschl 等：BPLC–CHTT 网络**：[TU Wien v2 数据](https://doi.org/10.48436/hpa43-sqq64) CC BY 4.0，[论文](https://doi.org/10.1038/s41467-025-64092-9) 和 [补表 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC12528444.1/41467_2025_64092_MOESM1_ESM.pdf)。用 v2 工作簿原始 ATR-IR 工作表 J:K（80 °C 晶态、未额外后固化、重复测量 2），对同配方和加工状态的首次 DSC 升温。Tg 17 °C，Tm 143 °C。不同温度和不同后固化条件不另计。
+
+- **Morozov 等补实测 Tg**：原文 [Figure 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC6806451.1/gr3.jpg) 数字标签把未磺化的 HPPhNB 和酸型 SHPPhNB Tg 分别标为 43.78 与 70.93 °C；只读作者标注，不由图片描点。二者分别配 Figure 2a,b 的原始数值红外。换反离子不计。
+- **Göschl 等的 LCM 系列**：[原工作簿](https://doi.org/10.48436/9d7a0-wqh32) CC BY 4.0，[论文预印本](https://doi.org/10.26434/chemrxiv-2024-h62w7)。五种网络使用明确不同的共价交联组分，同一网络只换比例不另计。FTIR 至 515–4000 cm⁻¹，配同名配方实测储能模量。TEMPIC、TMPMP 和 ETTMP 网络的 Tg 从第二次升温的公开数字热流曲线重算中点；三条在基线区间平移 ±3 °C 时的差异均低于 1 °C。将 DSC 派生值与 DMA 区分。ETTMP 组成不完全明确，只计总量和放宽口径。CHTT 和 CHTT+ETTMP 的 DSC 台阶不足，未填 Tg。
