@@ -1,0 +1,286 @@
+{
+  "n": 37,
+  "n_studies": 20,
+  "repeat_unit_rows": 27,
+  "named_monomer_proxy_rows": 10,
+  "materials": [
+    {
+      "key": "pasz_2025:PEF",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pasz_2025:PBF",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "diepenbroek_2025:EDi-8b",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "hubina_2024:DAP-0",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "hubina_2024:DAP-0.5",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "pellis_2020:BD1B",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:BD2B",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:BD3A",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:BM1B",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:BM2A",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:BF1B",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:BF2B",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:BF3B",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:D1A",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "pellis_2020:D2A",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "kulyabin_2026:PHMB",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "saini_2025:G80",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "lozano_2026:NBR",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "cheng_2019:PyDPM-BPDA",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "cheng_2019:PyDPM-ODPA",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "cheng_2019:PyDPM-6FDA",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "lu_2026:PBAT",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "lu_2026:PBAT-TDCA50",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "cowger_2024:PET1_HPU",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "cowger_2024:ABS_HPU",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "cowger_2024:PS_HPU",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "anagwu_2025:polyBHDS-a",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "zeng_co2_2026:VTFP-MA-20",
+      "representation": "simple_mean_of_monomers"
+    },
+    {
+      "key": "crosslink_pei_2026:PEI",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "zhu_ppz_2023:PPZ",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "he_phb_2025:PHB-powder",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "gilhooly_pdms_2024:LPDMS-OH",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "ura_pc_2026:PC-plus-specimen1",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "bikiaris_peaz_2025:PEAz",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "bikiaris_peaz_2025:PLLA",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "lathira_pbs_2025:PBS",
+      "representation": "exact_repeat"
+    },
+    {
+      "key": "brodie_peie_2024:Entry1",
+      "representation": "simple_mean_of_monomers"
+    }
+  ],
+  "encoder_audit": {
+    "checkpoint_sha256": "ef43577f2c26c47ea7a795319696b402e3430ff882a65c5fd3415f316e4b3b05",
+    "model_config": {
+      "vocab_size": 96,
+      "n_targets": 6,
+      "d_model": 128,
+      "heads": 4,
+      "layers": 2,
+      "ffn": 256,
+      "dropout": 0.15,
+      "max_len": 256
+    },
+    "sequence_mode": "wpsmiles",
+    "embedding_dim": 128,
+    "n_polymers": 24,
+    "proxy_encoding": "Bath SMILES lexical tokens used as proxy for pretrained WPSMILES sequences",
+    "attachment_mode": "indexed",
+    "raw_oov_tokens_before_attachment_conversion": 1,
+    "n_wildcards_converted": 0,
+    "n_missing_or_failed": 0,
+    "failed_polymer_ids": {},
+    "n_oov_polymers": 1,
+    "oov_tokens_total": 1,
+    "n_truncated_polymers": 0,
+    "truncated_polymer_ids": {},
+    "device": "cpu"
+  },
+  "metrics": {
+    "train_mean": {
+      "R2": -0.20444559570074006,
+      "MAE_K": 109.44187081274825,
+      "CI95_R2": [
+        -1.0100488027914876,
+        -0.07175978955752911
+      ],
+      "seed_R2": [
+        -0.21998517956965524,
+        -0.1670423911351422,
+        -0.19406308688959517,
+        -0.19568060786563102,
+        -0.2454567130436769
+      ],
+      "delta_R2_vs_fold_mean": 0.0,
+      "CI95_delta_R2_vs_fold_mean": [
+        0.0,
+        0.0
+      ]
+    },
+    "FTIR": {
+      "R2": -0.1495117156344603,
+      "MAE_K": 105.09206737397322,
+      "CI95_R2": [
+        -1.2845258015070566,
+        0.1192529484599528
+      ],
+      "seed_R2": [
+        -0.11735249029145245,
+        0.04240590654821219,
+        -0.1665036165577365,
+        -0.24307467639882363,
+        -0.2630337014725006
+      ],
+      "delta_R2_vs_fold_mean": 0.054933880066280014,
+      "CI95_delta_R2_vs_fold_mean": [
+        -0.5812887140093319,
+        0.34122818824053475
+      ]
+    },
+    "FTIR+Fine": {
+      "R2": -0.18328035270327092,
+      "MAE_K": 105.65031775432645,
+      "CI95_R2": [
+        -1.5814752508739258,
+        0.011857108426343367
+      ],
+      "seed_R2": [
+        0.13315157246180065,
+        -0.07596778049912989,
+        -0.7863814172881012,
+        -0.4278375710007081,
+        0.2406334328097831
+      ],
+      "delta_R2_vs_fold_mean": 0.021165242997469032,
+      "CI95_delta_R2_vs_fold_mean": [
+        -0.9926377567451103,
+        0.31513609083912364
+      ]
+    },
+    "structure_proxy": {
+      "R2": 0.6049919500225729,
+      "MAE_K": 61.35486167281417,
+      "CI95_R2": [
+        -0.14936675735133942,
+        0.7462328564429347
+      ],
+      "seed_R2": [
+        0.6844912078530736,
+        0.6602205650597341,
+        0.49077840670849937,
+        0.539918108523813,
+        0.6495514619677443
+      ],
+      "delta_R2_vs_fold_mean": 0.809437545723313,
+      "CI95_delta_R2_vs_fold_mean": [
+        0.2922903154816946,
+        1.272579622012475
+      ]
+    },
+    "FTIR+Fine+structure_proxy": {
+      "R2": 0.6057992869886075,
+      "MAE_K": 65.10945971765238,
+      "CI95_R2": [
+        -0.11391390274845575,
+        0.7324478426683517
+      ],
+      "seed_R2": [
+        0.6416977206465525,
+        0.6285205459317047,
+        0.6597703453969695,
+        0.5927380135962548,
+        0.5062698093715567
+      ],
+      "delta_R2_vs_fold_mean": 0.8102448826893478,
+      "CI95_delta_R2_vs_fold_mean": [
+        0.3370988333059031,
+        1.2627541005930847
+      ]
+    }
+  },
+  "caution": "Only sensitivity. Equal monomer means do not encode measured composition, reaction, branches or topology. No Chain included. Grouped by source; all comparisons on same rows."
+}

@@ -1,0 +1,62 @@
+{
+  "hubina_2024:DAP-0": {
+    "repeat_psmiles": "*c1ccc(C(C)(C)c2ccc(C(C)(C)c3ccc(N4C(=O)c5ccc(Oc6ccc7c(c6)C(=O)N(*)C7=O)cc5C4=O)cc3)cc2)cc1",
+    "monomer_smiles": [
+      "O=C1OC(=O)c2cc(Oc3ccc4c(c3)C(=O)OC4=O)ccc21",
+      "CC(C)(c1ccc(N)cc1)c1ccc(C(C)(C)c2ccc(N)cc2)cc1"
+    ],
+    "architecture": "linear_two_ended",
+    "verification": "RDKit valence, connected two single-bond endpoints, 4 imide carbonyls, molecular formula = dianhydride + diamine − 2 H2O; structure and positions checked against article.",
+    "evidence": "https://doi.org/10.1039/D4RA06443G | Methods and Scheme 1, ODPA:BIS P:DAP=1:1:0, thermally imidized; ODPA PubChem CID 74574"
+  },
+  "hyperpi_2026:PI-L": {
+    "repeat_psmiles": "*c1ccc(Oc2ccc(N3C(=O)c4ccc(Oc5ccc(C(C)(C)c6ccc(Oc7ccc8c(c7)C(=O)N(*)C8=O)cc6)cc5)cc4C3=O)cc2)cc1",
+    "monomer_smiles": [
+      "CC(C)(c1ccc(Oc2ccc3c(c2)C(=O)OC3=O)cc1)c1ccc(Oc2ccc3c(c2)C(=O)OC3=O)cc1",
+      "Nc1ccc(Oc2ccc(N)cc2)cc1"
+    ],
+    "architecture": "linear_two_ended",
+    "verification": "RDKit valence, connected two single-bond endpoints, 4 imide carbonyls, molecular formula = dianhydride + diamine − 2 H2O; structure and positions checked against article.",
+    "evidence": "https://doi.org/10.1038/s41467-026-74830-2 | linear PI-L, BPADA and 4,4′-oxydianiline (ODA); branch-containing PI-LB4 excluded"
+  },
+  "crosslink_pei_2026:PEI": {
+    "repeat_psmiles": "*c1cccc(N2C(=O)c3ccc(Oc4ccc(C(C)(C)c5ccc(Oc6ccc7c(c6)C(=O)N(*)C7=O)cc5)cc4)cc3C2=O)c1",
+    "monomer_smiles": [
+      "CC(C)(c1ccc(Oc2ccc3c(c2)C(=O)OC3=O)cc1)c1ccc(Oc2ccc3c(c2)C(=O)OC3=O)cc1",
+      "Nc1cccc(N)c1"
+    ],
+    "architecture": "linear_two_ended",
+    "verification": "RDKit valence, connected two single-bond endpoints, 4 imide carbonyls, molecular formula = dianhydride + diamine − 2 H2O; structure and positions checked against article.",
+    "evidence": "https://doi.org/10.1038/s41467-026-78724-1 | pristine Ultem 1000; BPADA and meta-phenylenediamine identified in https://patents.google.com/patent/EP4444786B1/en Table 1. Not crosslinked xPEI."
+  },
+  "cheng_2019:PyDPM-BPDA": {
+    "repeat_psmiles": "*c1c(C)cc(C(c2ccncc2)c2cc(C)c(N3C(=O)c4ccc(-c5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)c(C)c2)cc1C",
+    "monomer_smiles": [
+      "O=C1OC(=O)c2cc(-c3ccc4c(c3)C(=O)OC4=O)ccc21",
+      "Cc1cc(C(c2ccncc2)c2cc(C)c(N)c(C)c2)cc(C)c1N"
+    ],
+    "architecture": "linear_two_ended",
+    "verification": "RDKit valence, connected two single-bond endpoints, 4 imide carbonyls, molecular formula = dianhydride + diamine − 2 H2O; structure and positions checked against article.",
+    "evidence": "https://doi.org/10.1098/rsos.190196 | §2.2, Scheme 2 and Scheme 3; PyDPM derived from 2,6-dimethylaniline and pyridine-4-carboxaldehyde; article C22H25N3 independently reproduced in RDKit."
+  },
+  "cheng_2019:PyDPM-ODPA": {
+    "repeat_psmiles": "*c1c(C)cc(C(c2ccncc2)c2cc(C)c(N3C(=O)c4ccc(Oc5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)c(C)c2)cc1C",
+    "monomer_smiles": [
+      "O=C1OC(=O)c2cc(Oc3ccc4c(c3)C(=O)OC4=O)ccc21",
+      "Cc1cc(C(c2ccncc2)c2cc(C)c(N)c(C)c2)cc(C)c1N"
+    ],
+    "architecture": "linear_two_ended",
+    "verification": "RDKit valence, connected two single-bond endpoints, 4 imide carbonyls, molecular formula = dianhydride + diamine − 2 H2O; structure and positions checked against article.",
+    "evidence": "https://doi.org/10.1098/rsos.190196 | §2.2, Scheme 2 and Scheme 3; PyDPM derived from 2,6-dimethylaniline and pyridine-4-carboxaldehyde; article C22H25N3 independently reproduced in RDKit."
+  },
+  "cheng_2019:PyDPM-6FDA": {
+    "repeat_psmiles": "*c1c(C)cc(C(c2ccncc2)c2cc(C)c(N3C(=O)c4ccc(C(c5ccc6c(c5)C(=O)N(*)C6=O)(C(F)(F)F)C(F)(F)F)cc4C3=O)c(C)c2)cc1C",
+    "monomer_smiles": [
+      "O=C1OC(=O)c2cc(C(c3ccc4c(c3)C(=O)OC4=O)(C(F)(F)F)C(F)(F)F)ccc21",
+      "Cc1cc(C(c2ccncc2)c2cc(C)c(N)c(C)c2)cc(C)c1N"
+    ],
+    "architecture": "linear_two_ended",
+    "verification": "RDKit valence, connected two single-bond endpoints, 4 imide carbonyls, molecular formula = dianhydride + diamine − 2 H2O; structure and positions checked against article.",
+    "evidence": "https://doi.org/10.1098/rsos.190196 | §2.2, Scheme 2 and Scheme 3; PyDPM derived from 2,6-dimethylaniline and pyridine-4-carboxaldehyde; article C22H25N3 independently reproduced in RDKit."
+  }
+}

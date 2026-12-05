@@ -1,0 +1,1039 @@
+{
+  "dsc": 76,
+  "strict": 67,
+  "public": 67,
+  "exact_public": 27,
+  "complete_chain": 0,
+  "chain_attempted": 27,
+  "grid_native": [
+    376.973,
+    4402.64,
+    714
+  ],
+  "grid_sensitivity": [
+    650,
+    3850,
+    714
+  ],
+  "stages": {
+    "stage1_sha256": "68e0ccef8705b687b81dd6ad590be6bac372e107dbda009c694b25dbd11d06f2",
+    "bath_reference_sha256": "0112fd2a2bf2147749385e29cfbf1c8bdd8cee7b998f3d2e45dfb96a285155bc",
+    "catalog_cohort_sha256": "fa6922483b4b4582f163deba10e92212c9db7633bd2c5991f1ca1ba0ebbae2f0",
+    "checkpoint_sha256": "ef43577f2c26c47ea7a795319696b402e3430ff882a65c5fd3415f316e4b3b05",
+    "rdkit": "2026.09.3"
+  },
+  "RDKit": {
+    "status": "ok",
+    "valid_polymer_smiles": 27,
+    "total_polymers": 27,
+    "caution": "SMILES with polymer attachment wildcards give repeat-unit proxies, not whole-chain physical measurements"
+  },
+  "encoder": {
+    "checkpoint_sha256": "ef43577f2c26c47ea7a795319696b402e3430ff882a65c5fd3415f316e4b3b05",
+    "model_config": {
+      "vocab_size": 96,
+      "n_targets": 6,
+      "d_model": 128,
+      "heads": 4,
+      "layers": 2,
+      "ffn": 256,
+      "dropout": 0.15,
+      "max_len": 256
+    },
+    "sequence_mode": "wpsmiles",
+    "embedding_dim": 128,
+    "n_polymers": 27,
+    "proxy_encoding": "Bath SMILES lexical tokens used as proxy for pretrained WPSMILES sequences",
+    "attachment_mode": "indexed",
+    "raw_oov_tokens_before_attachment_conversion": 56,
+    "n_wildcards_converted": 54,
+    "n_missing_or_failed": 0,
+    "failed_polymer_ids": {},
+    "n_oov_polymers": 2,
+    "oov_tokens_total": 2,
+    "n_truncated_polymers": 0,
+    "truncated_polymer_ids": {},
+    "device": "cpu"
+  },
+  "chain": {
+    "pasz_2025:PEF": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pasz_2025:PBF": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "hubina_2024:DAP-0": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "embedding_failed",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 0,
+        "finite": 0,
+        "converged": 0,
+        "topology_conformers": 0,
+        "error": null
+      }
+    ],
+    "pellis_2020:BD1B": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:BD2B": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:BD3A": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:BM1B": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:BM2A": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:BF1B": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:BF2B": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:BF3B": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:D1A": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "pellis_2020:D2A": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "kulyabin_2026:PHMB": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "cheng_2019:PyDPM-BPDA": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "embedding_failed",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 0,
+        "finite": 0,
+        "converged": 0,
+        "topology_conformers": 0,
+        "error": null
+      }
+    ],
+    "cheng_2019:PyDPM-ODPA": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "embedding_failed",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 0,
+        "finite": 0,
+        "converged": 0,
+        "topology_conformers": 0,
+        "error": null
+      }
+    ],
+    "cheng_2019:PyDPM-6FDA": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "embedding_failed",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 0,
+        "finite": 0,
+        "converged": 0,
+        "topology_conformers": 0,
+        "error": null
+      }
+    ],
+    "cowger_2024:PET1_HPU": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "cowger_2024:PS_HPU": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "crosslink_pei_2026:PEI": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "zhu_ppz_2023:PPZ": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "he_phb_2025:PHB-powder": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "gilhooly_pdms_2024:LPDMS-OH": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "ura_pc_2026:PC-plus-specimen1": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "bikiaris_peaz_2025:PEAz": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "bikiaris_peaz_2025:PLLA": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ],
+    "lathira_pbs_2025:PBS": [
+      {
+        "N": 1,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 3,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      },
+      {
+        "N": 5,
+        "status": "ok",
+        "force_field": "MMFF94",
+        "requested": 10,
+        "embedded": 10,
+        "finite": 10,
+        "converged": 10,
+        "topology_conformers": 10,
+        "error": null
+      }
+    ]
+  },
+  "chain_at_least_three_conformers": {
+    "1": 27,
+    "3": 27,
+    "5": 23
+  },
+  "canonical_psmiles": {
+    "pasz_2025:PEF": "*OCCOC(=O)c1ccc(C(*)=O)o1",
+    "pasz_2025:PBF": "*OCCCCOC(=O)c1ccc(C(*)=O)o1",
+    "hubina_2024:DAP-0": "*c1ccc(C(C)(C)c2ccc(C(C)(C)c3ccc(N4C(=O)c5ccc(Oc6ccc7c(c6)C(=O)N(*)C7=O)cc5C4=O)cc3)cc2)cc1",
+    "pellis_2020:BD1B": "*OCc1cccc(COC(=O)CCC(*)=O)c1",
+    "pellis_2020:BD2B": "*OCc1cccc(COC(=O)CCCCC(*)=O)c1",
+    "pellis_2020:BD3A": "*OCc1cccc(COC(=O)CCCCCCCCC(*)=O)c1",
+    "pellis_2020:BM1B": "*OCc1ccc(COC(=O)CCC(*)=O)cc1",
+    "pellis_2020:BM2A": "*OCc1ccc(COC(=O)CCCCC(*)=O)cc1",
+    "pellis_2020:BF1B": "*OCc1ccc(COC(=O)CCC(*)=O)o1",
+    "pellis_2020:BF2B": "*OCc1ccc(COC(=O)CCCCC(*)=O)o1",
+    "pellis_2020:BF3B": "*OCc1ccc(COC(=O)CCCCCCCCC(*)=O)o1",
+    "pellis_2020:D1A": "*OCc1cccc(COC(=O)CCC(*)=O)n1",
+    "pellis_2020:D2A": "*OCc1cccc(COC(=O)CCCCCCCCC(*)=O)n1",
+    "kulyabin_2026:PHMB": "*OCc1ccc(C(*)=O)cc1",
+    "cheng_2019:PyDPM-BPDA": "*c1c(C)cc(C(c2ccncc2)c2cc(C)c(N3C(=O)c4ccc(-c5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)c(C)c2)cc1C",
+    "cheng_2019:PyDPM-ODPA": "*c1c(C)cc(C(c2ccncc2)c2cc(C)c(N3C(=O)c4ccc(Oc5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)c(C)c2)cc1C",
+    "cheng_2019:PyDPM-6FDA": "*c1c(C)cc(C(c2ccncc2)c2cc(C)c(N3C(=O)c4ccc(C(c5ccc6c(c5)C(=O)N(*)C6=O)(C(F)(F)F)C(F)(F)F)cc4C3=O)c(C)c2)cc1C",
+    "cowger_2024:PET1_HPU": "*OCCOC(=O)c1ccc(C(*)=O)cc1",
+    "cowger_2024:PS_HPU": "*CC(*)c1ccccc1",
+    "crosslink_pei_2026:PEI": "*c1cccc(N2C(=O)c3ccc(Oc4ccc(C(C)(C)c5ccc(Oc6ccc7c(c6)C(=O)N(*)C7=O)cc5)cc4)cc3C2=O)c1",
+    "zhu_ppz_2023:PPZ": "*N=P(*)(OCCOCCOCCOC)OCCOCCOCCOC",
+    "he_phb_2025:PHB-powder": "*O[C@@H](C)CC(*)=O",
+    "gilhooly_pdms_2024:LPDMS-OH": "*O[Si](*)(C)C",
+    "ura_pc_2026:PC-plus-specimen1": "*OC(=O)Oc1ccc(C(C)(C)c2ccc(*)cc2)cc1",
+    "bikiaris_peaz_2025:PEAz": "*OCCOC(=O)CCCCCCCC(*)=O",
+    "bikiaris_peaz_2025:PLLA": "*O[C@@H](C)C(*)=O",
+    "lathira_pbs_2025:PBS": "*OCCCCOC(=O)CCC(*)=O"
+  }
+}
