@@ -91,3 +91,9 @@
 - [He 等的 UNSW 原档案](https://doi.org/10.26190/unsworks/30908)：实测纯 PHB 粉末全谱和 DSC Tg −3.06 °C 已核对。不能把接枝 PHB 的熔点或溶剂处理对照的热历史当成另一个合格样本。
 - [Hnatyshyn 等的衣康酸聚合物](https://doi.org/10.5683/SP3/IXFMHA)：有 DSC 原始 .tri，所查公开 .tab 是 GPC 等；未找到纯聚合物的可读数值 FTIR，未计。
 - [Menossi 等的可降解聚酯](https://doi.org/10.5683/SP3/EZTDLI)：公开目录有纯 PBS 和 PHBV 的数值谱文件，也有 DSC 汇总，但谱和 DSC 汇总文件均被存储库标注为受限；未计。已收录的 PBAT 不重复计。
+
+### 新核对：含丁香酚的亚胺网络与备选档案
+
+- [Liguori 等](https://doi.org/10.6092/unibo/amsacta/8895)：新增无填料 Pristine 交联膜；实测 1765 点全谱配作者报告的首次 DSC Tg（约 51 °C）。反应性共聚单体 MEu 区别于先前的纯 DOM–MVL。只变更填料的两个对照不计。
+- [Casado 等](https://doi.org/10.34810/DATA3641)：GLUHEMA70 DG 有可读实测全谱和论文 DSC Tg，但方案把商业 DGEBA 表示为含可变重复数的树脂，不能当作一种确定小分子。未计。
+- [偶氮聚酰亚胺归档](https://doi.org/10.18150/YGIGNN)：摘要提到多种表征，逐一核对公开文件后只有 UV–Vis 系列，找不到可配对的原始 FTIR 和 DSC，未计。

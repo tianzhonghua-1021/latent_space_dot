@@ -320,5 +320,10 @@
     "names": "poly[(R)-3-hydroxybutyrate]",
     "locator": "https://doi.org/10.1002/adsu.202500294 | Materials, Fig. 1 and neat reference in Fig. 9",
     "note": "Biosynthesized neat PHB powder, chemical repeat unit has 2 attachment points; no PVA, cotton, or anhydride graft."
+  },
+  "liguori_2026:DOM-MVL-MEu-pristine": {
+    "names": "4-Formyl-2-methoxyphenyl methacrylate; 2,2′-(ethylenedioxy)bis(ethylamine); 4-allyl-2-methoxyphenyl methacrylate",
+    "locator": "https://doi.org/10.1016/j.jiec.2026.04.045 | Materials and Methods, synthesis of MVL/DOM–MVL/MEu and preparation of free-standing networks, pp. 455–456",
+    "note": "Crosslinked network; no unique linear repeat. MEu is a defined small-molecule reactive diluent/comonomer at 50 wt% of DOM–MVL/MEu solids; original two-building-block DOM–MVL formulation contains no MEu. The photoinitiator is not counted as a monomer."
   }
 }

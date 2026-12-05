@@ -1,0 +1,17 @@
+[
+  {
+    "key": "DOM-MVL-MEu-pristine",
+    "name": "Unfilled DOM–MVL/methacrylated eugenol imine network (Pristine film)",
+    "chemical_identity": "liguori:pristine-cured-DOM-MVL-MEu",
+    "file": "spectra.zip",
+    "archive_member": "Pristine-fractional-transmittance.csv",
+    "ftir_format": "zip_fraction_t",
+    "spectrum_sha256": "a431df3ca78e692c62486ac1e814977ae39307f1b97aee92c92065cedf1d25ed",
+    "pairing": "Same paper and exact unfilled, UV-cured, free-standing Pristine formulation for the ATR-FTIR and DSC. No inference about same physical aliquot; exclude filled controls and uncured resin.",
+    "recipe": "Solvent-free UV network from 4-formyl-2-methoxyphenyl methacrylate (MVL) and 2,2′-(ethylenedioxy)bis(ethylamine) (DOM), reacted to the imine resin DOM–MVL; DOM–MVL:4-allyl-2-methoxyphenyl methacrylate (MEu reactive comonomer) 50:50 by weight. Irgacure 1173 at 4% w/v relative to resin, photoinitiator, not a structural monomer; no silica.",
+    "ftir_locator": "AMS Acta dataset.zip / dataset/ATR-FTIR_data/Films.csv columns A:B, Pristine. 1765 native numeric points at 399.78426–3997.8426 cm⁻¹. Fractional transmittance (including small baseline overshoot above 1), exported without resampling.",
+    "tg_C": 51.0,
+    "tg_locator": "Published pp. 456 and 460, characterization of free-standing films, Fig. 3c (black Pristine) and cited Table S1: author reports around 51 °C from the first DSC heating scan, heat-capacity step half-height. Original numeric file dataset/DSC_data/Pristine.csv. Not recalculated.",
+    "license": "CC BY 4.0 (AMS Acta dataset); named columns exported without numerical change and replotted."
+  }
+]

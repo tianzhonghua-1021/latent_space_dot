@@ -66,3 +66,5 @@
 - **SS-CLCE**：[论文](https://doi.org/10.1038/s41467-025-67905-z)、[原始工作簿](https://pmc-oa-opendata.s3.amazonaws.com/PMC12855833.1/41467_2025_67905_MOESM8_ESM.xlsx)。SS-CLCE 用光固化后的全谱和实测 DSC Tg −12.2 °C 配对；不把未固化低聚物或热老化时间当新材料。四种单体明确。 CC BY-NC-ND 4.0，不重发原文件或派生图。
 
 - **He 等纯 PHB**：[论文](https://doi.org/10.1002/adsu.202500294)、[UNSW 原始数据](https://doi.org/10.26190/unsworks/30908) CC BY 4.0。按纯粉末参考样配对数值 FTIR 和 DSC Tg −3.06 °C；接枝样品不进入严格数。
+
+- **Liguori 等无填料 DOM–MVL/MEu 交联膜**：[论文](https://doi.org/10.1016/j.jiec.2026.04.045)、[AMS Acta 原始数据](https://doi.org/10.6092/unibo/amsacta/8895) CC BY 4.0。原始 Films.csv 的 Pristine 数值列与 DSC 首次升温 Tg（约 51 °C）按配方对齐。

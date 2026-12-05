@@ -51,6 +51,7 @@ C=[
  ('wu_paom_2025', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC12583453.1/41467_2025_64664_MOESM3_ESM.xlsx', 'https://doi.org/10.1038/s41467-025-64664-9', 'NETZSCH DSC 214, heating 5 °C/min; Supplementary Fig. S13A and Table S3'),
  ('ren_ssclce_2026', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC12855833.1/41467_2025_67905_MOESM8_ESM.xlsx', 'https://doi.org/10.1038/s41467-025-67905-z', 'NETZSCH DSC 3500 Sirius, heating/cooling 10 °C/min under N2; Fig. 2d'),
  ('he_phb_2025','https://doi.org/10.26190/unsworks/30908','https://doi.org/10.1002/adsu.202500294','TA Instruments Q20 DSC, second heating, 5 °C/min under N2 (Fig. 8c and section 2.4)'),
+ ('liguori_2026','https://doi.org/10.6092/unibo/amsacta/8895','https://doi.org/10.1016/j.jiec.2026.04.045','TA Instruments Q2000 DSC, first heat, 20 °C/min under N2; author-reported approximate half-height Tg (Fig. 3c and text)'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
