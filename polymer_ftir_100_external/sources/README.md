@@ -61,3 +61,6 @@
 
 - **纯 PPZ**：[Zhu 等论文](https://doi.org/10.1038/s41467-023-40394-8)、[Source Data](https://pmc-oa-opendata.s3.amazonaws.com/PMC10394022.1/41467_2023_40394_MOESM6_ESM.xlsx)；数值谱和 DSC 按 PPZ 同编号相连，配上可复用的重复单元 PSMILES。
 - **螺旋嵌段聚肽**：[Chen 等论文](https://doi.org/10.1038/s41467-025-57784-9)、[原版工作簿](https://pmc-oa-opendata.s3.amazonaws.com/PMC11897142.1/41467_2025_57784_MOESM3_ESM.xlsx)；Figure 2c 全谱、Figure 2d 二次 DSC、Figure 1 单体对应。CC BY-NC-ND，只链接不变的原版数据。
+
+- **PAOM-4**：[论文](https://doi.org/10.1038/s41467-025-64664-9)、[原始工作簿](https://pmc-oa-opendata.s3.amazonaws.com/PMC12583453.1/41467_2025_64664_MOESM3_ESM.xlsx)。PAOM-4 原始 ATR-FTIR 与 DSC Tg 55 °C 确认可配对；三种单体明确。同单体仅改用量的 PAOM-1/2/3 不另计。 CC BY-NC-ND 4.0，不重发原文件或派生图。
+- **SS-CLCE**：[论文](https://doi.org/10.1038/s41467-025-67905-z)、[原始工作簿](https://pmc-oa-opendata.s3.amazonaws.com/PMC12855833.1/41467_2025_67905_MOESM8_ESM.xlsx)。SS-CLCE 用光固化后的全谱和实测 DSC Tg −12.2 °C 配对；不把未固化低聚物或热老化时间当新材料。四种单体明确。 CC BY-NC-ND 4.0，不重发原文件或派生图。

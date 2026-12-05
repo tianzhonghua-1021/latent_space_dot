@@ -305,5 +305,15 @@
     "names": "N-carboxyanhydride of γ-benzyl L-glutamate (BLG-NCA); N-carboxyanhydride of γ-(3-chloropropyl) L-glutamate (ClPLG-NCA); defined triazolyl-ammonium postfunctionalization and TFSI counterion (Fig. 1)",
     "locator": "https://doi.org/10.1038/s41467-025-57784-9 Figure 1 and Supplementary Information §§2.1–2.2",
     "note": "Both chain-forming NCAs and the final side chain are structurally defined; PBLG30-b-PTPLG10/75 differ in block length, not in monomer identities. No salt-added blends or repeated rows."
+  },
+  "wu_paom_2025:PAOM-4": {
+    "names": "Dimethyl furan-2,5-dicarboxylate (DMFD); 1,4-butanediol (BDO); 7,4′-bis(2-hydroxyethoxy)daidzein (DDF-OH, exact structure in Supplementary Fig. S5a). PAOM-4 DDF-OH/DMFD feed molar ratio 10/100; measured incorporation 9.8/100.",
+    "locator": "https://doi.org/10.1038/s41467-025-64664-9 | Supporting Information Fig. S5a and Sec. 1.3",
+    "note": "Defined discrete starting monomers; no fabricated repeat unit. Exact sample-level DSC and FTIR pairing, not necessarily the same physical specimen."
+  },
+  "ren_ssclce_2026:SS-CLCE": {
+    "names": "RM82 (1,4-bis[4-(6-acryloyloxyhexyloxy)benzoyloxy]-2-methylbenzene); LC756 (the isosorbide-derived chiral diacrylate defined by full chemical name and structure in Materials/Fig. 2a); 1,8-octanedithiol (ODT); 3,6-dioxa-1,8-octanedithiol (EDDET).",
+    "locator": "https://doi.org/10.1038/s41467-025-67905-z | Materials and Methods; Fig. 2a; Supplementary Fig. S2",
+    "note": "Defined discrete starting monomers; no fabricated repeat unit. Exact sample-level DSC and FTIR pairing, not necessarily the same physical specimen."
   }
 }

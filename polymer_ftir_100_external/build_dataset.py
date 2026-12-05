@@ -48,6 +48,8 @@ C=[
  ('yang_rotaxane_2022','https://pmc-oa-opendata.s3.amazonaws.com/PMC9636211.1/41467_2022_34286_MOESM3_ESM.zip','https://doi.org/10.1038/s41467-022-34286-6','DSC, second heating, 10 K/min under nitrogen; measured Tg labels in Fig. 3a / Supplementary Fig. 22'),
  ('zhu_ppz_2023', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC10394022.1/41467_2023_40394_MOESM6_ESM.xlsx', 'https://doi.org/10.1038/s41467-023-40394-8', 'Experimental DSC TA Q200, 5 K/min; Figure 3c author label, neat PPZ'),
  ('chen_polypeptide_2025', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC11897142.1/41467_2025_57784_MOESM3_ESM.xlsx', 'https://doi.org/10.1038/s41467-025-57784-9', 'Q2500 DSC, second heating half-height, 10 K/min under N2 (Fig. 2d)'),
+ ('wu_paom_2025', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC12583453.1/41467_2025_64664_MOESM3_ESM.xlsx', 'https://doi.org/10.1038/s41467-025-64664-9', 'NETZSCH DSC 214, heating 5 °C/min; Supplementary Fig. S13A and Table S3'),
+ ('ren_ssclce_2026', 'https://pmc-oa-opendata.s3.amazonaws.com/PMC12855833.1/41467_2025_67905_MOESM8_ESM.xlsx', 'https://doi.org/10.1038/s41467-025-67905-z', 'NETZSCH DSC 3500 Sirius, heating/cooling 10 °C/min under N2; Fig. 2d'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
@@ -140,7 +142,7 @@ def spectrum(path, record):
             raise ValueError('Unexpected named spectrum')
         a[:,1]-=record['plot_offset']
         unit='measured absorbance (a.u.); constant author plot offset removed in local derivatives'
-    elif record.get('ftir_format')=='author_xlsx_unitless_abs_nd':
+    elif record.get('ftir_format') in ('author_xlsx_unitless_abs_nd', 'author_xlsx_pair_nd'):
         from openpyxl import load_workbook
         from openpyxl.utils.cell import column_index_from_string
         from io import BytesIO
@@ -152,19 +154,20 @@ def spectrum(path, record):
             blob=path.read_bytes()
         else:
             with urlopen(url,timeout=60) as response:
-                blob=response.read(8*1024*1024)
-        if hashlib.sha256(blob).hexdigest()!=record['source_sha256']:
+                blob=response.read(record.get('source_bytes',8*1024*1024)+1)
+        if (record.get('source_bytes',len(blob))!=len(blob)
+                or hashlib.sha256(blob).hexdigest()!=record['source_sha256']):
             raise ValueError('Original source workbook changed')
         book=load_workbook(BytesIO(blob),read_only=True,data_only=True)
         lo,hi=map(column_index_from_string,record['ftir_columns'].split(':'))
         rows=list(book[record['ftir_sheet']].iter_rows(min_col=lo,max_col=hi,values_only=True))
         book.close()
-        if rows[0]!=(record['workbook_label'],None):
+        if 'workbook_label' in record and rows[0]!=(record['workbook_label'],None):
             raise ValueError('Wrong spectrum sample')
-        a=np.asarray([r for r in rows[1:] if any(v is not None for v in r)],dtype='<f8')
+        a=np.asarray([r for r in rows[record.get('header_rows',1):] if any(v is not None for v in r)],dtype='<f8')
         if hashlib.sha256(a.tobytes()).hexdigest()!=record['spectrum_sha256']:
             raise ValueError('Unexpected named spectrum')
-        unit='absorbance (arbitrary units), as archived'
+        unit=record.get('raw_unit','absorbance (arbitrary units), as archived')
     elif path.suffix=='.xlsx':
         from openpyxl import load_workbook
         with path.open('rb') as f:

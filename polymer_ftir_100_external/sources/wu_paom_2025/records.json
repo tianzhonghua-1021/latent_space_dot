@@ -1,0 +1,27 @@
+[
+  {
+    "key": "PAOM-4",
+    "name": "PAOM-4 daidzein/furanoate copolyester",
+    "chemical_identity": "dmfd-bdo-ddf-oh-polyester",
+    "file": "original_source.xlsx",
+    "ftir_format": "author_xlsx_pair_nd",
+    "ftir_sheet": "Fig. S6B",
+    "ftir_columns": "G:H",
+    "header_rows": 0,
+    "source_bytes": 24906124,
+    "source_sha256": "b8642d8026a7a56daadb4751c30c310e89dd85d4390844377eb145a5e48ed208",
+    "spectrum_sha256": "6de19719edf4fcfb82d4e24224e6b50866c4d51d55aee6973e4827c1fea581af",
+    "ftir_locator": "Fig. S6B G:H, 7469 numerical points 399.6747–4000.1230 cm⁻¹. Fourth/bottom curve (PAOM-4) identified by series order and plotted legend/offset. Original transmittance in arbitrary units with published vertical offset retained.",
+    "tg_C": 55.0,
+    "tg_locator": "Source Data Fig. S13A G:H, DSC heating; Supplementary Table S3 explicitly reports PAOM-4 Tg=55 °C.",
+    "recipe": "Dimethyl furan-2,5-dicarboxylate (DMFD); 1,4-butanediol (BDO); 7,4′-bis(2-hydroxyethoxy)daidzein (DDF-OH, exact structure in Supplementary Fig. S5a). PAOM-4 DDF-OH/DMFD feed molar ratio 10/100; measured incorporation 9.8/100.",
+    "structure_level": "Exact named small-molecule reactants; no unique two-ended repeat PSMILES assigned.",
+    "license": "CC BY-NC-ND 4.0; original publisher workbook linked; no public derived spectra",
+    "local_derivatives_only": true,
+    "remote_original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12583453.1/41467_2025_64664_MOESM3_ESM.xlsx",
+    "n_points": 7469,
+    "wn_min": 399.6747,
+    "wn_max": 4000.123,
+    "raw_unit": "transmittance (arbitrary units; published vertical offset retained)"
+  }
+]

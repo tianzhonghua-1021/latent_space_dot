@@ -1,0 +1,27 @@
+[
+  {
+    "key": "SS-CLCE",
+    "name": "SS-CLCE photocured cholesteric liquid-crystal elastomer",
+    "chemical_identity": "rm82-lc756-odt-eddet-ssclce",
+    "file": "original_source.xlsx",
+    "ftir_format": "author_xlsx_pair_nd",
+    "ftir_sheet": "Supplementary Fig. 2",
+    "ftir_columns": "F:G",
+    "header_rows": 1,
+    "source_bytes": 7041846,
+    "source_sha256": "0da9b83a9b07532d7b9b5c9e198e52bfbdfe700793a10c184d348baa5a92eba8",
+    "spectrum_sha256": "96d447d01d811d8599eacf2cf3e349735f4d2326c3414231d1929ee25e38e12f",
+    "ftir_locator": "Supplementary Fig. 2 F:G, 7260 numerical points 500.4372–4000.1230 cm⁻¹. Second transmittance pair (pink Polymer curve, post-photopolymerization), matching Figure S2c, including the weaker 812 cm⁻¹ band relative to the oligomer.",
+    "tg_C": -12.2,
+    "tg_locator": "Figure 2d, second heating data E:F in the source sheet; the authors explicitly give SS-CLCE Tg = −12.2 °C. This is not its melting, crystallization, or liquid-crystal transition.",
+    "recipe": "RM82 (1,4-bis[4-(6-acryloyloxyhexyloxy)benzoyloxy]-2-methylbenzene); LC756 (the isosorbide-derived chiral diacrylate defined by full chemical name and structure in Materials/Fig. 2a); 1,8-octanedithiol (ODT); 3,6-dioxa-1,8-octanedithiol (EDDET).",
+    "structure_level": "Exact named small-molecule reactants; no unique two-ended repeat PSMILES assigned.",
+    "license": "CC BY-NC-ND 4.0; original publisher workbook linked; no public derived spectra",
+    "local_derivatives_only": true,
+    "remote_original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12855833.1/41467_2025_67905_MOESM8_ESM.xlsx",
+    "n_points": 7260,
+    "wn_min": 500.4372,
+    "wn_max": 4000.123,
+    "raw_unit": "transmittance (arbitrary units), as archived"
+  }
+]
