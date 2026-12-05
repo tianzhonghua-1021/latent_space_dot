@@ -54,6 +54,7 @@ C=[
  ('liguori_2026','https://doi.org/10.6092/unibo/amsacta/8895','https://doi.org/10.1016/j.jiec.2026.04.045','TA Instruments Q2000 DSC, first heat, 20 °C/min under N2; author-reported approximate half-height Tg (Fig. 3c and text)'),
  ('gilhooly_pdms_2024','https://doi.org/10.5522/04/26371144.v1','https://doi.org/10.1039/d4lp00163j','TA DSC2500 in helium, 10 °C/min; paper Supplementary Table S6, second cooling/heating cycle'),
  ('ura_pc_2026','https://doi.org/10.5281/zenodo.23808798','https://doi.org/10.5281/zenodo.23808798','Mettler Toledo DSC 3, second heating at 10 K/min; specimen-specific measured midpoint (Table S2)'),
+ ('bikiaris_peaz_2025','https://doi.org/10.5281/zenodo.15235199','https://doi.org/10.1039/D5MA00014A','PerkinElmer Pyris Diamond DSC, nitrogen, heating at 20 °C/min after melt quench (Table 2)'),
 ]
 GRID=np.arange(650.,3850.1,5.)
 MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}

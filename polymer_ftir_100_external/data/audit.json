@@ -1,10 +1,10 @@
 {
-  "verified": 105,
+  "verified": 106,
   "goal": 101,
-  "goal_count": 63,
+  "goal_count": 65,
   "goal_metric": "ftir_tg_structure_cohort.dsc.has_psmiles_or_defined_monomers",
-  "verified_sources": 45,
-  "remaining": 38,
+  "verified_sources": 46,
+  "remaining": 36,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 3,
@@ -23,7 +23,7 @@
     "cheng_2019": 4,
     "zeng_2026": 2,
     "anisko_2025": 1,
-    "staiano_2026": 2,
+    "staiano_2026": 1,
     "bai_2018": 3,
     "florekova_2026": 1,
     "lu_2026": 2,
@@ -51,12 +51,13 @@
     "he_phb_2025": 1,
     "liguori_2026": 1,
     "gilhooly_pdms_2024": 1,
-    "ura_pc_2026": 1
+    "ura_pc_2026": 1,
+    "bikiaris_peaz_2025": 2
   },
-  "repeat_unit_smiles": 28,
+  "repeat_unit_smiles": 29,
   "by_property": {
-    "Tg": 72,
-    "Tm": 11,
+    "Tg": 74,
+    "Tm": 13,
     "swelling_4h": 1,
     "Td10": 18,
     "Td50": 13,
@@ -72,7 +73,7 @@
     "Mw": 2,
     "Mz": 2,
     "oxidation_induction_time": 1,
-    "Tc_peak_cooling_5Kmin": 2,
+    "Tc_peak_cooling_5Kmin": 1,
     "Tm_PEO_segment": 1,
     "Tm_PA_segment": 1,
     "Tg_hard_domain": 1,
@@ -81,22 +82,22 @@
   },
   "ftir_tg_structure_cohort": {
     "dsc": {
-      "all_tg": 72,
-      "repeat_unit_psmiles": 20,
+      "all_tg": 74,
+      "repeat_unit_psmiles": 22,
       "named_monomers_or_precursors": 50,
       "not_resolved": 2,
-      "has_structure": 70,
+      "has_structure": 72,
       "named_polymeric_precursor_only": 7,
-      "has_psmiles_or_defined_monomers": 63
+      "has_psmiles_or_defined_monomers": 65
     },
     "dsc_or_dma": {
-      "all_tg": 73,
-      "repeat_unit_psmiles": 20,
+      "all_tg": 75,
+      "repeat_unit_psmiles": 22,
       "named_monomers_or_precursors": 51,
       "not_resolved": 2,
-      "has_structure": 71,
+      "has_structure": 73,
       "named_polymeric_precursor_only": 7,
-      "has_psmiles_or_defined_monomers": 64
+      "has_psmiles_or_defined_monomers": 66
     }
   },
   "raw_spectra_available_for_all_rows": true,
@@ -113,8 +114,8 @@
   ],
   "includes_local_only_derivatives": false,
   "with_some_columns": {
-    "full_ftir": 96,
-    "fine_ftir": 96,
+    "full_ftir": 97,
+    "fine_ftir": 97,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

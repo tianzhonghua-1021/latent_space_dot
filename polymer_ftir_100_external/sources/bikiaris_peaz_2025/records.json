@@ -1,0 +1,36 @@
+[
+  {
+    "key": "PEAz",
+    "name": "Neat poly(ethylene azelate)",
+    "smiles": "*OCCOC(=O)CCCCCCCC(*)=O",
+    "file": "spectra.zip",
+    "archive_member": "PEAz.csv",
+    "ftir_format": "zip_abs_csv",
+    "spectrum_sha256": "42f617e9093f3b82f9bf71c9db17ae371a1f20549a2ffa1883d6af226c1c8780",
+    "pairing": "Same named neat homopolyester PEAz in authors’ attributed FTIR and DSC workbook tabs; common physical aliquot not established.",
+    "recipe": "Linear homopolyester from ethylene glycol and azelaic acid (nonanedioic acid), neat without PLA.",
+    "ftir_locator": "Zenodo 15235199 FTIR.xlsx, PEAz A:B; 3682 original points 450.38622–4000.43264 cm⁻¹. Baseline-corrected absorbance as archived.",
+    "tg_C": -53.2,
+    "tg_locator": "Materials Advances Table 2, neat PEAz, quenched column: measured Tg -53.2 °C. Zenodo 15235199 DSC.xlsx, PEAz C:D, 20 °C/min heating after quench.",
+    "tm_C": 42.3,
+    "tm_locator": "Materials Advances Table 2, quenched neat PEAz row: DSC Tm 42.3 °C.",
+    "license": "CC BY 4.0; original individual trace values exported without resampling or smoothing."
+  },
+  {
+    "key": "PLLA",
+    "name": "Neat poly(L-lactide) (PLLA, as synthesized)",
+    "smiles": "*O[C@@H](C)C(=O)*",
+    "file": "spectra.zip",
+    "archive_member": "PLA.csv",
+    "ftir_format": "zip_abs_csv",
+    "spectrum_sha256": "6c324782688431d0c4af1dbf5fa41da40a2a5513e99b2b2ab23edcd8dd70de08",
+    "pairing": "Same named neat homopolyester PLA in authors’ attributed FTIR and DSC workbook tabs; common physical aliquot not established.",
+    "recipe": "Linear neat PLLA from ring-opening polymerization of L-lactide, no ethylene azelate, filler or modifying comonomer.",
+    "ftir_locator": "Zenodo 15235199 FTIR.xlsx, PLA A:B; 3682 original points 450.38622–4000.43264 cm⁻¹. Baseline-corrected absorbance as archived; published PLA trace is vertically offset, as in workbook.",
+    "tg_C": 56.2,
+    "tg_locator": "Materials Advances Table 2, neat PLA, quenched column: measured Tg 56.2 °C. Zenodo 15235199 DSC.xlsx, PLA C:D, 20 °C/min heating after quench.",
+    "tm_C": 173.3,
+    "tm_locator": "Materials Advances Table 2, quenched neat PLA row: DSC Tm 173.3 °C.",
+    "license": "CC BY 4.0; original individual trace values exported without resampling or smoothing."
+  }
+]

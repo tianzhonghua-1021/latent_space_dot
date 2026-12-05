@@ -72,3 +72,5 @@
 - **Gilhooly-Finn 等线性端羟基 PDMS**：[论文](https://doi.org/10.1039/d4lp00163j)、[UCL 原始数据](https://doi.org/10.5522/04/26371144.v1)，CC BY-NC-SA 4.0。只收未交联未共混的 LPDMS-OH；FTIR、DSC 同名，Tg −124 °C 取自补表 S6。
 
 - **Ura 等双酚 A 型聚碳酸酯纤维**：[数值数据](https://doi.org/10.5281/zenodo.23808798) CC BY 4.0。PC+ specimen 1 的全谱与 DSC 同编号；结构对应该研究使用的 [链结构图](https://doi.org/10.1021/acsnano.1c01437)。
+
+- **Bikiaris 等：PEAz 与线性 PLLA**：[论文](https://doi.org/10.1039/D5MA00014A)，[FTIR 与 DSC 源工作簿](https://doi.org/10.5281/zenodo.15235199)，CC BY 4.0。用纯 PLLA 的完整配对替换 Staiano 的旧线性对照；原始报告不混合标签。

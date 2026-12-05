@@ -335,5 +335,15 @@
     "names": "Bisphenol A polycarbonate",
     "locator": "https://doi.org/10.5281/zenodo.23808798 | Fig. 3A–F reuse note in source-figures README; https://doi.org/10.1021/acsnano.1c01437 | Fig. 3A–B",
     "note": "Current dataset Fig. 3A–F reuses the PC chain structural and XPS assignment panels from Ura et al. ACS Nano 2021 (https://doi.org/10.1021/acsnano.1c01437, Fig. 3). This explicitly models the BPA carbonate repeat; current Tg and spectra come only from Zenodo PC+ specimen 1, not the 2021 samples. Current lot/grade not inferred from that reference."
+  },
+  "bikiaris_peaz_2025:PEAz": {
+    "names": "Neat poly(ethylene azelate)",
+    "locator": "https://doi.org/10.1039/D5MA00014A | Materials and Methods, Scheme 1 / Fig. 2 and neat rows of Table 2",
+    "note": "Linear homopolyester from ethylene glycol and azelaic acid (nonanedioic acid), neat without PLA."
+  },
+  "bikiaris_peaz_2025:PLLA": {
+    "names": "Neat poly(L-lactide) (PLLA, as synthesized)",
+    "locator": "https://doi.org/10.1039/D5MA00014A | Materials and Methods, Scheme 1 / Fig. 2 and neat rows of Table 2",
+    "note": "Linear neat PLLA from ring-opening polymerization of L-lactide, no ethylene azelate, filler or modifying comonomer."
   }
 }
