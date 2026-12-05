@@ -269,5 +269,16 @@
     "names": "tetrakis(4-(phenylthio)phenyl)silane",
     "locator": "https://doi.org/10.1021/jacs.1c09884, main Figs. 2–4 and SI §§3–4 and Table S7 (https://pmc-oa-opendata.s3.amazonaws.com/PMC8704200.1/ja1c09884_si_001.pdf)",
     "note": "Different aromatic network node, not post-treatment or changed ratio. No DSC Tg assigned."
+  },
+  "crosslink_pei_2026:PEI": {
+    "names": "Bisphenol A dianhydride (BPADA); meta-phenylenediamine (mPD)",
+    "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13774466/, Methods and Fig. 2g; commercial-grade repeating units documented in Table 1 of https://patents.google.com/patent/EP4444786B1/en",
+    "note": "Exact producer grade assigned to BPADA–mPD; the DSC value is the study measurement, not a typical supplier value."
+  },
+  "crosslink_pei_2026:xPEI-5": {
+    "names": "Ultem 1000 polyetherimide precursor and the study-defined 6Bx molecular crosslinker",
+    "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13774466/, Methods and Fig. 2g; commercial-grade repeating units documented in Table 1 of https://patents.google.com/patent/EP4444786B1/en",
+    "note": "Chemically new network, not a different concentration of the same network. Left out of strict count because it was made from a polymeric precursor; no new claim about every bond in network.",
+    "named_polymeric_precursor_only": true
   }
 }

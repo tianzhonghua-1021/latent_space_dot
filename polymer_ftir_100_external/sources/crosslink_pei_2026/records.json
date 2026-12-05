@@ -1,0 +1,34 @@
+[
+  {
+    "key": "PEI",
+    "name": "Pristine polyetherimide (Ultem 1000, BPADA–mPD)",
+    "chemical_identity": "bpada-meta-pd-linear-pei",
+    "file": "spectra.zip",
+    "archive_member": "PEI.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "8792c3a50134af6eebe19b6035353cce165f76a4a6bc5fcc48374eccad9e225e",
+    "ftir_locator": "Figshare data.zip / data/SI.xls / S11 / B:C; Transmittance_PEI; full experimental mid-IR. Values above 100% retained as recorded.",
+    "tg_C": 215.3,
+    "tg_locator": "data/Figure2.xls / sheet 2g / named Pristine PEI, 215.3 °C, from experimental DSC; measured trace data/SI.xls / S17 / C:D.",
+    "recipe": "Ultem 1000 pristine film (no added crosslinker).",
+    "pairing": "Same study, matched named pristine PEI formulation/state; not asserted to be the same film specimen.",
+    "license": "CC BY 4.0 for separately registered Figshare dataset; DataCite versioned rights",
+    "structure_level": "Grade-specific linear repeated chemistry known, monomers named"
+  },
+  {
+    "key": "xPEI-5",
+    "name": "Covalently crosslinked polyetherimide (xPEI, 5 wt% 6Bx)",
+    "chemical_identity": "bpada-meta-pd-pei-6bx-covalent-network",
+    "file": "spectra.zip",
+    "archive_member": "xPEI-5.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "22181536c80d4bc65c1da06f15b2e620f805ceb3c150d8a3510ff25bdc530fbe",
+    "ftir_locator": "Figshare data.zip / data/SI.xls / S11 / D:E; Transmittance_PEI+6Bx (5 wt%), 150 °C; full experimental mid-IR. Values above 100% retained as recorded.",
+    "tg_C": 217.8,
+    "tg_locator": "data/Figure2.xls / sheet 2g / named xPEI, 217.8 °C, from experimental DSC; measured trace data/SI.xls / S17 / E:F.",
+    "recipe": "Ultem 1000 film with 5 wt% of the study-defined 6Bx, fully heat-crosslinked; not the solvent-drying-only 110 °C control.",
+    "pairing": "Same study, matched named 5 wt% fully crosslinked xPEI formulation/state; not asserted to be the same film specimen.",
+    "license": "CC BY 4.0 for separately registered Figshare dataset; DataCite versioned rights",
+    "structure_level": "Covalent network from a commercial polymeric precursor; no unique PSMILES"
+  }
+]

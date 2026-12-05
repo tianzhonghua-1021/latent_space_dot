@@ -54,3 +54,5 @@
 - **Ma 等聚酰亚胺纤维**：[原始档案](https://doi.org/10.17632/djp2fs8x64.1) CC BY-NC 3.0；取三组亚胺化态。分别按 PPD=POP-0%、ODA=POP-100%、ODA/PPD=POP-20% 连接原始 TGA，计算 10% 失重温度，不把分解热流当 Tg。
 
 - **五种聚芳基硫醚**：[原始工作簿](https://doi.org/10.5281/zenodo.8116794) CC BY 4.0；[论文](https://doi.org/10.1021/jacs.1c09884) 和[补充材料](https://pmc-oa-opendata.s3.amazonaws.com/PMC8704200.1/ja1c09884_si_001.pdf)。入库 P1–P5 as synthesized；谱来自 FiguresS16toS22，面积见 Table S12，Td10 从 FigureS38 的氮气实测质量曲线计算。
+
+- **PEI 与共价交联 PEI**：[Figshare 原数据](https://doi.org/10.6084/m9.figshare.33439756.v1)，[登记的 CC BY 4.0](https://api.datacite.org/dois/10.6084/m9.figshare.33439756.v1)；[论文](https://doi.org/10.1038/s41467-026-78724-1)。S11 数值红外、S17 DSC 原始曲线及 Figure 2g 精确 Tg 对应。原始 Ultem 1000 的 [生产商专利表 1](https://patents.google.com/patent/EP4444786B1/en) 明确 BPADA–mPD；交联网络不作为严格三项。
