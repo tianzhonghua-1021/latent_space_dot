@@ -1,8 +1,8 @@
 {
-  "verified": 74,
+  "verified": 76,
   "goal": 100,
-  "verified_sources": 29,
-  "remaining": 26,
+  "verified_sources": 30,
+  "remaining": 24,
   "bath_rows": 0,
   "source_counts": {
     "pasz_2025": 3,
@@ -33,7 +33,8 @@
     "cowger_2024": 7,
     "goeschl_2025": 1,
     "goeschl_lcm_2024": 5,
-    "anagwu_2025": 1
+    "anagwu_2025": 1,
+    "kohlan_2024": 2
   },
   "repeat_unit_smiles": 24,
   "by_property": {
@@ -58,7 +59,8 @@
     "Tm_PEO_segment": 1,
     "Tm_PA_segment": 1,
     "Tg_hard_domain": 1,
-    "storage_modulus_near_25C": 5
+    "storage_modulus_near_25C": 5,
+    "storage_modulus_initial_timesweep": 2
   },
   "ftir_tg_structure_cohort": {
     "dsc": {
@@ -89,8 +91,8 @@
   ],
   "includes_local_only_derivatives": false,
   "with_some_columns": {
-    "full_ftir": 70,
-    "fine_ftir": 70,
+    "full_ftir": 72,
+    "fine_ftir": 72,
     "rdkit": 2,
     "polymer": 2,
     "chain": 2

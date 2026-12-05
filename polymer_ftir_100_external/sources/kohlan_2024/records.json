@@ -1,0 +1,46 @@
+[
+  {
+    "key": "ADH",
+    "name": "Aldehyde-functionalized hyaluronic acid network crosslinked with adipic dihydrazide",
+    "chemical_identity": "kohlan-2024:aldehyde-HA-hydrazone",
+    "file": "spectra.zip",
+    "archive_member": "HA 13% 3% ADH 100.csv",
+    "ftir_format": "zip_abs_csv",
+    "spectrum_sha256": "b759c5758ead529c6d682c1c616edd1fcd2faf03117dd8bdd4c48080559674a4",
+    "ftir_locator": "Raw_data.zip/HA 13% 3% ADH 100.ASC / #DATA, source ASCII absorbance; SHA-256 7f7c3fa6c1b200f500e718af8a4c3da96b7f20df8d1125ba22128cf6915a8bbc",
+    "recipe": "Crosslinked aldehyde-modified hyaluronic acid hydrogel; distinct hydrazone bonds via adipic dihydrazide. Representative reference formulation, not same morphology between IR and rheology.",
+    "pairing": "Same named reference formulation and crosslinker in original supplementary files; not the same physical specimen",
+    "license": "CC BY 4.0",
+    "extra_properties": [
+      {
+        "property": "storage_modulus_initial_timesweep",
+        "value": 526.1,
+        "unit": "Pa",
+        "method": "Measured parallel-plate oscillatory rheology, 37 °C, 10 Hz; median first 20 points of first time sweep, G-prime derived by OpenReadout 0.4.0 from original instrument signals",
+        "locator": "Raw_data.zip/HA 13% 3% + ADH 100 (2023-06-08) (134).tri; instrument Sample Name HA 13% 3% + ADH 100; first of the serial self-healing-protocol sweeps used as initial reference only; original SHA-256 2c06c4b231432b2e37537841566aa0e4c650133ca17c1152fc339cdca6fc3ebb; derived supporting ADH_first_time_sweep.csv"
+      }
+    ]
+  },
+  {
+    "key": "PDO",
+    "name": "Aldehyde-functionalized hyaluronic acid network crosslinked with propanediyl-bis(hydroxylamine) dihydrochloride",
+    "chemical_identity": "kohlan-2024:aldehyde-HA-oxime",
+    "file": "spectra.zip",
+    "archive_member": "HA 50% 1% PDO 100.csv",
+    "ftir_format": "zip_abs_csv",
+    "spectrum_sha256": "28ec11d992b240e51e1b64dfb0ded00a9ac8641cecb3ab4cd8717b029115f587",
+    "ftir_locator": "Raw_data.zip/HA 50% 1% PDO 100.ASC / #DATA, source ASCII absorbance; SHA-256 f349732ae926fe87dd98dc7593b6852ef087ccc09f72444a133e537b12e1880f",
+    "recipe": "Crosslinked aldehyde-modified hyaluronic acid hydrogel; distinct oxime bonds via propanediyl-bis(hydroxylamine) dihydrochloride. Representative reference formulation, not same morphology between IR and rheology.",
+    "pairing": "Same named reference formulation and crosslinker in original supplementary files; not the same physical specimen",
+    "license": "CC BY 4.0",
+    "extra_properties": [
+      {
+        "property": "storage_modulus_initial_timesweep",
+        "value": 117.1,
+        "unit": "Pa",
+        "method": "Measured parallel-plate oscillatory rheology, 37 °C, 10 Hz; median first 20 points of first time sweep, G-prime derived by OpenReadout 0.4.0 from original instrument signals",
+        "locator": "Raw_data.zip/HA 50% 1% PDO ref  (2023-06-20) (173).tri; instrument Sample Name HA 50% 1% PDO ref; first of the serial self-healing-protocol sweeps used as initial reference only; original SHA-256 efc0473e70f6200bdaee699e582726f99d11e06a343c07876daeec3ea0337c86; derived supporting PDO_first_time_sweep.csv"
+      }
+    ]
+  }
+]
