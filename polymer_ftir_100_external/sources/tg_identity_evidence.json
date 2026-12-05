@@ -330,5 +330,10 @@
     "names": "α,ω-Dihydroxy-poly(dimethylsiloxane)",
     "locator": "https://doi.org/10.1039/d4lp00163j | SI Materials, Scheme S1, Table S1 and Fig. S5",
     "note": "Defined linear [–Si(CH3)2–O–] backbone with hydroxyl end groups; ends documented separately from the repeat-unit PSMILES. Not the borate-crosslinked product."
+  },
+  "ura_pc_2026:PC-plus-specimen1": {
+    "names": "Bisphenol A polycarbonate",
+    "locator": "https://doi.org/10.5281/zenodo.23808798 | Fig. 3A–F reuse note in source-figures README; https://doi.org/10.1021/acsnano.1c01437 | Fig. 3A–B",
+    "note": "Current dataset Fig. 3A–F reuses the PC chain structural and XPS assignment panels from Ura et al. ACS Nano 2021 (https://doi.org/10.1021/acsnano.1c01437, Fig. 3). This explicitly models the BPA carbonate repeat; current Tg and spectra come only from Zenodo PC+ specimen 1, not the 2021 samples. Current lot/grade not inferred from that reference."
   }
 }

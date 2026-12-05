@@ -70,3 +70,5 @@
 - **Liguori 等无填料 DOM–MVL/MEu 交联膜**：[论文](https://doi.org/10.1016/j.jiec.2026.04.045)、[AMS Acta 原始数据](https://doi.org/10.6092/unibo/amsacta/8895) CC BY 4.0。原始 Films.csv 的 Pristine 数值列与 DSC 首次升温 Tg（约 51 °C）按配方对齐。
 
 - **Gilhooly-Finn 等线性端羟基 PDMS**：[论文](https://doi.org/10.1039/d4lp00163j)、[UCL 原始数据](https://doi.org/10.5522/04/26371144.v1)，CC BY-NC-SA 4.0。只收未交联未共混的 LPDMS-OH；FTIR、DSC 同名，Tg −124 °C 取自补表 S6。
+
+- **Ura 等双酚 A 型聚碳酸酯纤维**：[数值数据](https://doi.org/10.5281/zenodo.23808798) CC BY 4.0。PC+ specimen 1 的全谱与 DSC 同编号；结构对应该研究使用的 [链结构图](https://doi.org/10.1021/acsnano.1c01437)。

@@ -1,0 +1,17 @@
+[
+  {
+    "key": "PC-plus-specimen1",
+    "name": "Bisphenol A polycarbonate, positively electrospun (PC+ specimen 1)",
+    "smiles": "*OC(=O)Oc1ccc(C(C)(C)c2ccc(*)cc2)cc1",
+    "file": "spectra.zip",
+    "archive_member": "PC+_specimen1_FTIR.csv",
+    "ftir_format": "zip_abs_csv",
+    "spectrum_sha256": "c2c0bda34a19ff13c507b82a6266a8bffc1a5b5e495ab22ba54388420f0e8a0b",
+    "ftir_locator": "Zenodo 23808798 / 05_FTIR.zip / 05_FTIR/raw/PC+_specimen1_FTIR.csv; author export, 7469 numerical absorbance points at 399.6748–4000.123 cm⁻¹; no smoothing, normalization or interpolation.",
+    "tg_C": 142.9,
+    "tg_locator": "Zenodo 23808798 / 06_DSC.zip / 06_DSC/raw/PC+_specimen1_DSC.txt, Tg_evaluation_per_specimen.csv material PC+, specimen 1, heating 2: midpoint 142.9 °C. Cross-check source Table S2. Do not use the average of the PC+ group or the raw pellet control.",
+    "pairing": "Same named unfilled, as-spun PC+ specimen 1 in both original author archives; no equivalence assumed to raw pellets, opposite polarity, or other specimen numbers.",
+    "recipe": "Single polycarbonate as-spun fiber-mat formulation. Current dataset Fig. 3A–F reuses the PC chain structural and XPS assignment panels from Ura et al. ACS Nano 2021 (https://doi.org/10.1021/acsnano.1c01437, Fig. 3). This explicitly models the BPA carbonate repeat; current Tg and spectra come only from Zenodo PC+ specimen 1, not the 2021 samples. Current lot/grade not inferred from that reference.",
+    "license": "CC BY 4.0; byte-identical selected author CSV and a replotted PNG."
+  }
+]
