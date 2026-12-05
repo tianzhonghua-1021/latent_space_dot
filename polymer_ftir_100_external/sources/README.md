@@ -34,3 +34,7 @@
 - **Du 等：β-月桂烯共聚物（2）**：[Borealis 原始档案](https://doi.org/10.5683/SP3/0ZYXDP)，CC BY-NC-ND 4.0；[论文](https://doi.org/10.1002/pi.6767) §§2–3、图 3B。未交联的嵌段共聚物和统计共聚物是独立合成、已有实验表征的两种链架构，不是同一种链换配比。实测 DSC Tg 分别为软段 −62 °C（硬段 +52 °C 单列）和 −11 °C；不使用 Fox 估算。ZIP 内原始谱文件未经修改，公开派生特征保留为空。
 
 - **Cowger 等，共 7 种（含 PET 代表样替换）**：[实测归档](https://doi.org/10.5281/zenodo.7772572)，CC BY-NC 4.0；[论文](https://doi.org/10.1007/s00216-024-05127-w) Sample preparation 段；[原试剂盒 DSC 技术说明](https://www.hpu.edu/cncs/cmdr/img/polymerkit1.0_marketingbrochure.pdf)。从作者发布的 ATR plate 2 明确命名的数值行提取原波数（399.2773–3996.632 cm⁻¹）和吸光度，不改变数值。通过 cell_information.csv 的同一 Plate/Cell 追到 HPU 编号，再从 library_metadata.csv 的同一编号读取 Tg/Tm。原归档未给出 DSC 的升温程序，不填猜测值。ABS 与 EVA 不编造唯一重复单元；商业添加物未作独立排查。PET 改以同一 HPU 编号下同时有实测 FTIR、DSC Tg 和 Tm 的样本作代表；Perret 的 DR1 谱和 Tm 原记录仍保留在 perret_2021_pet 目录作为同化学结构的独立数据，不与 PET1_HPU 混用，也不重复计数。
+
+- **Paszkiewicz 等新增 epNR 原料**：[CC BY 4.0 仪器数据](https://doi.org/10.5281/zenodo.18923448)原封保存 eK.dpt。对照论文图 5(c) 和 §2.2/§3.3，谱中的 837、876、1377、1448、2856、2920、2962 cm⁻¹ 特征和环氧化天然橡胶一致；第二次升温的 DSC 文件指向同一原料，论文报告约 −23 °C。只计一个独立原料，不计未能确定共价身份的混配材料。原始全谱保留约 2361 cm⁻¹ 处对背景敏感的峰，实际建模时可比较遮挡该段的结果。
+
+- **Göschl 等：BPLC–CHTT 网络**：[TU Wien v2 数据](https://doi.org/10.48436/hpa43-sqq64) CC BY 4.0，[论文](https://doi.org/10.1038/s41467-025-64092-9) 和 [补表 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC12528444.1/41467_2025_64092_MOESM1_ESM.pdf)。用 v2 工作簿原始 ATR-IR 工作表 J:K（80 °C 晶态、未额外后固化、重复测量 2），对同配方和加工状态的首次 DSC 升温。Tg 17 °C，Tm 143 °C。不同温度和不同后固化条件不另计。

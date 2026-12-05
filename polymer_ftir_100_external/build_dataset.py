@@ -35,9 +35,10 @@ C=[
  ('du_2025','https://doi.org/10.5683/SP3/YFANDE','https://doi.org/10.3390/polym17233125','DSC, second heating half-height at 10 K/min under N2'),
  ('du_myrcene_2025', 'https://doi.org/10.5683/SP3/0ZYXDP', 'https://doi.org/10.1002/pi.6767', 'DSC second heating, 15 K/min under nitrogen, half-height analysis (TRIOS)'),
  ('cowger_2024', 'https://doi.org/10.5281/zenodo.7772572', 'https://doi.org/10.1007/s00216-024-05127-w', 'HPU Polymer Kit 1.0 DSC (TRIOS); run parameters unavailable in public sample metadata'),
+ ('goeschl_2025','https://doi.org/10.48436/hpa43-sqq64','https://doi.org/10.1038/s41467-025-64092-9','DSC, first heating; Supplementary Note 4 and Table 3'),
 ]
 GRID=np.arange(650.,3850.1,5.)
-MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c'}
+MD5={'PEF.dpt':'70a52c159d24cef7f2f0821c2caa5c0d','PBF_F.dpt':'5865f7e5be8d348a6fa1cea696380e9c','eK.dpt':'c0f509579c6555681b8fde0967aba02f'}
 DPT=re.compile(r'^([+\-]?\d+\.\d+)\.([+\-]?\d+\.\d+)(?:\s*)$')
 def spectrum(path, record):
     if record.get('ftir_format')=='perkinelmer_asc_t':

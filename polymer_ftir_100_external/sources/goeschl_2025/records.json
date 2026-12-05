@@ -1,0 +1,20 @@
+[
+  {
+    "key": "BPLC-CHTT-80",
+    "name": "BPLC–CHTT thiol–ene network (printed crystalline at 80 °C)",
+    "chemical_identity": "goeschl_2025:BPLC-CHTT",
+    "file": "spectra.zip",
+    "archive_member": "printed_80_before_postcure_atr_rep2.csv",
+    "ftir_format": "zip_percent_t",
+    "spectrum_sha256": "1e8ba7bcf769c8ee69c1f74cbf2c0ca6e56e8da47ae24932444cf7d96f448a6b",
+    "ftir_locator": "Raw Data.xlsx / Double bond conversion ATR-IR / J:K / Printed 80 °C before post-curing, specimen 2, % transmittance",
+    "tg_C": 17,
+    "tm_C": 143,
+    "tg_locator": "Supplementary Table 3, Printed crystalline 80 °C (not post-cured); DSC sheet first heating block AL:AN / temperature AM and heat flow AN; Tg 17 °C",
+    "tm_locator": "Supplementary Table 3, Printed crystalline 80 °C (not post-cured); DSC sheet first heating block AL:AN / temperature AM and heat flow AN; Tm 143 °C",
+    "license": "CC BY 4.0",
+    "structure_level": "Defined monomers in a three-dimensional network, no periodic linear PSMILES",
+    "pairing": "Same study and explicitly named 80 °C printed crystalline state without post-curing; separate specimens",
+    "recipe": "BPLC alkene and CHTT thiol network. Other cure temperatures and post-cure states of the same composition are not counted."
+  }
+]

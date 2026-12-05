@@ -1,4 +1,32 @@
 [
-  {"key":"PEF","name":"Poly(ethylene 2,5-furandicarboxylate)","smiles":"*OCCOC(=O)c1ccc(C(*)=O)o1","file":"PEF.dpt","tg_C":86.7,"tm_C":null},
-  {"key":"PBF","name":"Poly(butylene 2,5-furandicarboxylate)","smiles":"*OCCCCOC(=O)c1ccc(C(*)=O)o1","file":"PBF_F.dpt","tg_C":36.2,"tm_C":169.0}
+  {
+    "key": "PEF",
+    "name": "Poly(ethylene 2,5-furandicarboxylate)",
+    "smiles": "*OCCOC(=O)c1ccc(C(*)=O)o1",
+    "file": "PEF.dpt",
+    "tg_C": 86.7,
+    "tm_C": null
+  },
+  {
+    "key": "PBF",
+    "name": "Poly(butylene 2,5-furandicarboxylate)",
+    "smiles": "*OCCCCOC(=O)c1ccc(C(*)=O)o1",
+    "file": "PBF_F.dpt",
+    "tg_C": 36.2,
+    "tm_C": 169.0
+  },
+  {
+    "key": "epNR",
+    "name": "Epoxidized natural rubber (as-received epNR reference)",
+    "chemical_identity": "pasz_2025:epoxidized-natural-polyisoprene",
+    "file": "eK.dpt",
+    "spectrum_sha256": "50ba445b2ccb1a98deebdc697769254014c4e1d87cd624b9518ddfe47053c495",
+    "ftir_locator": "eK.dpt; neat epNR in Materials 18, 4040, §2.2 and Fig. 6; original Zenodo MD5 c0f509579c6555681b8fde0967aba02f",
+    "tg_C": -23,
+    "tg_locator": "Article §3.3, second heating, reported around −23 °C; instrument file ExpDat_Kauczuk epox_2gie grzanie.txt (NETZSCH 204 F1, ID Kauczuk epox); archive MD5 1d7248ce660fa92fc03f6f61a2e1a94b",
+    "license": "CC BY 4.0",
+    "pairing": "Same study and as-received epNR reference; separate FTIR and DSC specimens",
+    "structure_level": "Known parent monomer and covalent partial epoxidation, no single repeat sequence",
+    "recipe": "Unblended epNR reference. Isoprene-derived natural rubber, partially epoxidized along backbone; no assumed periodic epoxide distribution. A narrow background-sensitive band near 2361 cm−1 is retained in the raw FTIR."
+  }
 ]

@@ -151,5 +151,15 @@
     "names": "Styrene",
     "locator": "databasedata/library_metadata.csv / Number=PS_HPU; https://doi.org/10.1007/s00216-024-05127-w, Sample preparation; independent HPU kit technical document: https://www.hpu.edu/cncs/cmdr/img/polymerkit1.0_marketingbrochure.pdf",
     "note": "Two-ended repeat unit from explicit reference material identity; not a candidate material ID match."
+  },
+  "pasz_2025:epNR": {
+    "names": "Isoprene (2-methylbuta-1,3-diene)",
+    "locator": "https://doi.org/10.3390/ma18174040 / §§2.1–2.2 and Figure 5(c), covalent structure of epoxidized natural rubber",
+    "note": "Parent monomer is identified; partial epoxidation in backbone, no single periodic PSMILES. As-received polymer reference, not polyester blend."
+  },
+  "goeschl_2025:BPLC-CHTT-80": {
+    "names": "1,1′-[1,1′-biphenyl]-4,4′-diyl di-10-undecenoate (BPLC); 1,2,4-cyclohexanetriethanethiol (CHTT)",
+    "locator": "https://doi.org/10.48436/hpa43-sqq64 recipe and https://doi.org/10.1038/s41467-025-64092-9, Figure 1 and Methods",
+    "note": "Same two network-forming monomers across print states; temperature or post-curing do not add new entries."
   }
 }
